@@ -1,1 +1,20 @@
-Welcome to the TerrainControll wiki!
+**Terrain Control** is a flexible world generator for [Bukkit](http://bukkit.org/). It is a Bukkit-oriented fork of R-T-B's [PhoenixTerrainMod](http://www.minecraftforum.net/topic/789087-phoenixterrainmod-may-be-coming-back/), which itself is a successor to Bucyruss' [BiomeTerrainMod](http://code.google.com/p/biometerrainmod/).
+
+## Overview
+
+Terrain Control grants you ultimate control over your Minecraft world's terrain and the objects which populate it, from diamond-crusted depths to snow-capped mountains. With Terrain Control, you can:
+
+* Adjust the **ratio of land to ocean** and the **size of continents**
+* Control **global and per-biome terrain parameters**
+* Tweak settings for Minecraft's built-in biomes and **your own custom biomes**
+* Fine-tune **resource distribution** to your taste
+* Enable or disable Minecraft's villages, strongholds and abandoned mines
+* Revert to Minecraft 1.7's terrain generator to continue expanding your legacy worlds
+
+To learn more, check out **[[all of Terrain Control's features|Features]]!**
+
+## Useful Links
+
+* **[Terrain Control's home](http://dev.bukkit.org/server-mods/terrain-control/)** on BukkitDev
+* [Source code](https://github.com/Wickth/TerrainControll) on GitHub
+* [Issue tracker](https://github.com/Wickth/TerrainControll/issues) on GitHub
