@@ -1,8 +1,11 @@
 Looking for guidance on how to achieve a certain look, or hunting for inspiration? Check out these common Terrain Control use cases.
 
+* [One Giant Biome](#one-giant-biome)
+* [Diamond-Rich Mountains](#diamond-rich-mountains)
+
 ## Shaping Your World
 
-### One Giant Biome
+### <a name="wiki-one-giant-biome"></a> One Giant Biome
 
 Want an all-desert world? It's easier than you might think!
 
@@ -13,3 +16,24 @@ The setting to pay attention to here is `NormalBiomes`—simply remove all other
     NormalBiomes:Desert
     LandRarity:100
     IceRarity:100
+
+## Populating Your World
+
+### <a name="wiki-diamond-rich-mountains"></a> Diamond-Rich Mountains
+
+Here, we'll give snowy mountains a relatively higher density of diamond ore.
+
+#### Ice MountainsBiomeConfig.ini
+
+We'll adjust a few numbers in the resource queue for this one. Ores are distributed using the `Ore(Block,Size,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource...])` directive, where:
+
+* `Block` is the [block ID](http://www.minecraftwiki.net/wiki/Data_values) (or name) to distribute
+* `Size` is the average size, in blocks, of each generated ore vein
+* `Frequency` is the number of veins to generate per chunk
+* `Rarity` is the percentage chance of each vein actually being placed
+* `MinAltitude` and `MaxAltitude` are the vertical bounds of the ore distribution
+* `BlockSource` is one or more block IDs (or names) which the ore is allowed to replace
+
+Thus, in `Ice MountainsBiomeConfig.ini`, we have:
+
+    Ore(DIAMOND_ORE,11,7,85,0,32,STONE)
