@@ -13,6 +13,14 @@ Terrain Control grants you ultimate control over your Minecraft world's terrain 
 
 To learn more, check out **[[all of Terrain Control's features|Features]]!**
 
+## Learn
+
+Want to learn how to craft your own world? Check out the following resources to get a handle on Terrain Control's configuration.
+
+* The **[[Examples]]** page explains common use-cases
+* Khoorn explains **[how Terrain Control's layer system works](http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation/)**
+* An **[explanation of the BO2 file format](https://github.com/Wickth/TerrainControll/blob/master/bo2spec.txt)** from Terrain Control's repository
+
 ## Useful Links
 
 * **[Terrain Control's home](http://dev.bukkit.org/server-mods/terrain-control/)** on BukkitDev
