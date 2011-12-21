@@ -1,4 +1,4 @@
-**Terrain Control** is a flexible world generator for [Bukkit](http://bukkit.org/). It is a Bukkit-oriented fork of R-T-B's [PhoenixTerrainMod](http://www.minecraftforum.net/topic/789087-phoenixterrainmod-may-be-coming-back/), which itself is a successor to Bucyruss' [BiomeTerrainMod](http://code.google.com/p/biometerrainmod/).
+**Terrain Control** is a flexible world generator for [Bukkit](http://bukkit.org/). It is a Bukkit-oriented fork of R-T-B's [PhoenixTerrainMod](http://www.minecraftforum.net/topic/789087-phoenixterrainmod-may-be-coming-back/), which itself is a successor to Bucyruss' [BiomeTerrainMod](http://code.google.com/p/biometerrainmod/). Terrain Control is maintained by [Khoorn](http://dev.bukkit.org/profiles/Khoorn/) (known as [Wickth](https://github.com/Wickth) on GitHub).
 
 ## Overview
 
