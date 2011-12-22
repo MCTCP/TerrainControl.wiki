@@ -7,6 +7,8 @@ Looking for guidance on how to achieve a certain look, or hunting for inspiratio
 
 ### <a name="wiki-one-giant-biome"></a> One Giant Biome
 
+![Gobicraft](http://i.imgur.com/qSb4y.png)
+
 Want an all-desert world? It's easier than you might think!
 
 #### WorldConfig.ini
