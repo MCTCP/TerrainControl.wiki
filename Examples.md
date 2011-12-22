@@ -23,6 +23,8 @@ The setting to pay attention to here is `NormalBiomes`—simply remove all other
 
 ### <a name="wiki-diamond-rich-mountains"></a> Diamond-Rich Mountains
 
+![A Steve's Best Friend](http://i.imgur.com/Y5Aal.png)
+
 Here, we'll give snowy mountains a relatively higher density of diamond ore.
 
 #### Ice MountainsBiomeConfig.ini
