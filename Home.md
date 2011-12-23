@@ -22,7 +22,7 @@ Want to learn how to craft your own world? Check out the following resources to 
 * An **[explanation of the BO2 file format](https://github.com/Wickth/TerrainControll/blob/master/bo2spec.txt)** from Terrain Control's repository
 
 ### How to customize your TerrainControl Settings
-
+The TerrainControl plugin works with a number of different txt files to store settings. The current setup allows for the separate configuration and addition of biomes as well as custom objects to be generated with the world. The world generation can be customized as well which happens in a separate file entirely. 
 Here follows an overview over the different files used to customize the TerrainControl plugin running on your Bukkit server.
 
 * Customize existing and add new biomes to TerrainControl via the **[[BiomeConfigs]]**.
