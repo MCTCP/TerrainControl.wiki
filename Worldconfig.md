@@ -206,7 +206,49 @@ In the following, the settings of the file will each be explained in detail.
 > Minimum and maximum time in seconds for growing custom tree from sapling./
 
 ### Cave Variables
+`caveRarity:7`
+
+`caveFrequency:40`
+
+`caveMinAltitude:8`
+
+`caveMaxAltitude:128`
+
+`individualCaveRarity:25`
+
+`caveSystemFrequency:1`
+
+`caveSystemPocketChance:0`
+
+`caveSystemPocketMinSize:0`
+
+`caveSystemPocketMaxSize:4`
+
+`evenCaveDistribution:false`
 
 ### Canyon Variables
+`canyonRarity:2`
+
+`canyonMinAltitude:20`
+
+`canyonMaxAltitude:68`
+
+`canyonMinLength:84`
+
+`canyonMaxLength:112`
+
+`canyonDepth:3.0`
 
 ### Old Biome Generator Variables
+
+`oldBiomeSize:1.5`
+
+`minMoisture:0.0`
+
+`maxMoisture:1.0`
+
+`minTemperature:0.0`
+
+`maxTemperature:1.0`
+
+> This generator works only with old terrain generator!
