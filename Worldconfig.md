@@ -26,8 +26,11 @@ In the following, the settings of the file will each be explained in detail.
 `GenerationDepth:10`
 
 > Main value for generation. Bigger value increase zoom. All sizes must be smaller than this.
+
 > So if you want big biome object you must set size of object near 0 
+
 > If you want small object you must set size of object near GenerationDepth
+
 > Also small values (about 1-2) and big values (about 20) may affect generator performance
 
 `LandRarity:97`
@@ -83,11 +86,98 @@ In the following, the settings of the file will each be explained in detail.
 `CustomBiomes:`
 
 > List of ALL custom biomes.
+
 > Example: 
->   CustomBiomes:TestBiome1, BiomeTest2
+
+> CustomBiomes:TestBiome1, BiomeTest2
+
 > This will add two biomes and generate biome config files
 
 ### Terrain Generator
+
+`WaterLevel:64`
+
+> Set water level. Every empty block under this level will be fill water or another block from WaterBlock
+
+`WaterBlock:9`
+
+> BlockId used as water in WaterLevel
+
+`IceBlock:79`
+
+> BlockId used as ice
+
+`MaxAverageHeight:0.0`
+
+> If this value is greater than 0, then it will affect how much, on average, the terrain will rise before leveling off when it begins to increase in elevation.
+
+> If the value is less than 0, then it will cause the terrain to either increase to a lower height before leveling out or decrease in height if the value is a large enough negative.
+
+`MaxAverageDepth:0.0`
+
+> If this value is greater than 0, then it will affect how much, on average, the terrain (usually at the ottom of the ocean) will fall before leveling off when it begins to decrease in elevation. 
+
+> If the value is less than 0, then it will cause the terrain to either fall to a lesser depth before leveling out or increase in height if the value is a large enough negative.
+
+`FractureHorizontal:0.0`
+
+> Can increase (values greater than 0) or decrease (values less than 0) how much the landscape is fractured horizontally.
+
+`FractureVertical:0.0`
+
+> Can increase (values greater than 0) or decrease (values less than 0) how much the landscape is fractured vertically.
+
+> Positive values will lead to large cliffs/overhangs, floating islands, and/or a cavern world depending on other settings.
+
+`Volatility1:0.0`
+
+`Volatility2:0.0`
+
+> Another type of noise. This noise is independent from biomes. The larger the values the more chaotic/volatile landscape generation becomes.
+
+> Setting the values to negative will have the opposite effect and make landscape generation calmer/gentler.
+
+`VolatilityWeight1:0.5`
+
+`VolatilityWeight2:0.45`
+
+> Adjust the weight of the corresponding volatility settings. This allows you to change how prevalent you want either of the volatility settings to be in the terrain.
+
+`DisableBiomeHeight:false`
+
+> Disable all noises except Volatility1 and Volatility2. Also disable default block chance from height.
+
+`CustomHeightControl:0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0`
+
+> List of custom height factor, 17 double entries, each entire control of about 7 blocks height from down. Positive entry - better chance of spawn blocks, negative - smaller
+
+> Values which affect your configuration may be found only experimental. That may be very big, like ~3000.0 depends from height
+
+> Example:
+
+> CustomHeightControl:0.0,-2500.0,0.0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+
+> Make empty layer above bedrock layer. 
+
+`RemoveSurfaceStone:false`
+
+> Attempts to replace all surface stone with biome surface block
+
+`DisableBedrock:false`
+
+> Disable bottom of map bedrock generation
+
+`CeilingBedrock:false`
+
+> Enable ceiling of map bedrock generation
+
+`FlatBedrock:false`
+
+> Make bottom layer of bedrock flat
+
+`BedrockobBlock:7`
+
+> BlockId used as bedrock
 
 ### Map Objects
 
