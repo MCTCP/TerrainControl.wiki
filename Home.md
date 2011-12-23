@@ -21,6 +21,12 @@ Want to learn how to craft your own world? Check out the following resources to 
 * Khoorn explains **[how Terrain Control's layer system works](http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation/)**
 * An **[explanation of the BO2 file format](https://github.com/Wickth/TerrainControll/blob/master/bo2spec.txt)** from Terrain Control's repository
 
+### How to customize your TerrainControl Settings
+
+Here follows an overview over the different files used to customize the TerrainControl plugin running on your Bukkit server.
+
+* Customize and add new biomes to TerrainControl via the **[[BiomeConfigs]]**.
+
 ## Useful Links
 
 * **[Terrain Control's home](http://dev.bukkit.org/server-mods/terrain-control/)** on BukkitDev
