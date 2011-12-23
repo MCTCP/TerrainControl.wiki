@@ -180,8 +180,30 @@ In the following, the settings of the file will each be explained in detail.
 > BlockId used as bedrock
 
 ### Map Objects
+`StrongholdsEnabled:true`
+
+`VillagesEnabled:true`
+
+`MineshaftsEnabled:true`
 
 ### BOB Objects Variables
+`CustomObjects:true`
+
+> Enable/disable custom objects
+
+`objectSpawnRatio:2`
+
+> Number of attempts for place rep chunk
+
+`DenyObjectsUnderFill:false`
+
+> Deny custom objects underFill even it enabled in objects 
+
+`CustomTreeMinTime:60`
+
+`CustomTreeMaxTime:600`
+
+> Minimum and maximum time in seconds for growing custom tree from sapling./
 
 ### Cave Variables
 
