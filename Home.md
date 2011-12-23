@@ -25,7 +25,9 @@ Want to learn how to craft your own world? Check out the following resources to 
 
 Here follows an overview over the different files used to customize the TerrainControl plugin running on your Bukkit server.
 
-* Customize and add new biomes to TerrainControl via the **[[BiomeConfigs]]**.
+* Customize existing and add new biomes to TerrainControl via the **[[BiomeConfigs]]**.
+* Add and remove custom objects from the world generation via the **[[BOBPlugins]]**.
+* Create your own custom objects to be generated in the world using the **[BBOB Application](http://faskerstudio.com/minecraft/BBOB/)**.
 
 ## Useful Links
 
