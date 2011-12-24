@@ -30,6 +30,14 @@ Here follows an overview over the different files used to customize the TerrainC
 * Create your own custom objects to be generated in the world using the **[BBOB Application](http://faskerstudio.com/minecraft/BBOB/)**.
 * Customize your world generation via the **[[WorldConfig]]**.
 
+### The most requested "world-types" and how to achieve them
+This section will detail how to achieve some of the most frequently asked for "world-types".
+
+* How to achieve a **[[Skylands|HowTo_Skylands]]**-type map.
+* How to achieve a **[[Ocean World|HowTo_OceanWorld]]**-type map.
+* How to achieve a **[[Hell|HowTo_Hell]]**-type map.
+* How to achieve a **[[Canyons|HowTo_Canyons]]**-type map.
+
 ## Useful Links
 
 * **[Terrain Control's home](http://dev.bukkit.org/server-mods/terrain-control/)** on BukkitDev
