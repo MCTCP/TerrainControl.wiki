@@ -6,13 +6,13 @@ In the following, the settings of the file will each be explained in detail.
 ### WorldConfig.ini
 `ModeTerrain:Normal`
 
-> Possible terrain modes : Normal, OldGenerator, TerrainTest, NotGenerate, Default
+> These are different generators that can be used to generate your terrain.
 
-> * Normal - use all features
-> * OldGenerator - generate land like 1.7.3 generator
-> * TerrainTest - generate only terrain without any resources
-> * NotGenerate - generate empty chunks
-> * Default - use default Notch terrain generator
+> * Normal - This mode uses all the futures of the terrain generator, like the one in vanilla Minecraft.
+> * OldGenerator - This generator will generate the terrain in the way the Minecraft 1.7.3 terrain generator created it.
+> * TerrainTest - This generator creates terrain normally but no resources.
+> * NotGenerate - This setting will create empty chunks of terrain.
+> * Default - This generator creates default Notch terrain. ***Needs further elaboration!***
 
 `ModeBiome:Normal`
 
