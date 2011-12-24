@@ -12,15 +12,15 @@ In the following, the settings of the file will each be explained in detail.
 > * OldGenerator - This generator will generate the terrain in the way the Minecraft 1.7.3 terrain generator created it.
 > * TerrainTest - This generator creates terrain normally but no resources.
 > * NotGenerate - This setting will create empty chunks of terrain.
-> * Default - This generator creates default Notch terrain. ***Needs further elaboration!***
+> * Default - This generator creates default Notch terrain. ***Needs further elaboration! Does this mean that the mod's settings are ignored?***
 
 `ModeBiome:Normal`
 
-> Possible biome modes : Normal, OldGenerator, Default
+> Here you can define how Biomes are to be generated. The following settings are available:
 
-> * Normal - use all features
-> * OldGenerator - generate biome like 1.7.3 generator
-> * Default - use default Notch biome generator
+> * Normal - Uses all TerrainControl features.
+> * OldGenerator - Generates Biomes like in Minecraft 1.7.3 .
+> * Default - Means the default Biome generator of vanilla Minecraft will be used. ***Is this correct?***
 
 ### Biome Generator
 `GenerationDepth:10`
