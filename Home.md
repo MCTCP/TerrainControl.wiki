@@ -41,5 +41,5 @@ This section will detail how to achieve some of the most frequently asked for "w
 ## Useful Links
 
 * **[Terrain Control's home](http://dev.bukkit.org/server-mods/terrain-control/)** on BukkitDev
-* [Source code](https://github.com/Wickth/TerrainControll) on GitHub
-* [Issue tracker](https://github.com/Wickth/TerrainControll/issues) on GitHub
+* [Source code](https://github.com/Wickth/TerrainControl) on GitHub
+* [Issue tracker](https://github.com/Wickth/TerrainControl/issues) on GitHub
