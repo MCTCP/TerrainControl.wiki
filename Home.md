@@ -1,4 +1,4 @@
-**Terrain Control** is a flexible world generator for [Bukkit](http://bukkit.org/). It is a Bukkit-oriented fork of R-T-B's [PhoenixTerrainMod](http://www.minecraftforum.net/topic/789087-phoenixterrainmod-may-be-coming-back/), which itself is a successor to Bucyruss' [BiomeTerrainMod](http://code.google.com/p/biometerrainmod/). Terrain Control is maintained by [Khoorn](http://dev.bukkit.org/profiles/Khoorn/) (known as [Wickth](https://github.com/Wickth) on GitHub).
+**Terrain Control** is a flexible world generator for [Bukkit](http://bukkit.org/). It is a Bukkit-oriented fork of R-T-B's [PhoenixTerrainMod](http://www.minecraftforum.net/topic/313991-phoenixterrainmod/), which itself is a successor to Bucyruss' [BiomeTerrainMod](http://www.minecraftforum.net/topic/71565-biometerrain-mod/) ([view on Google code](http://code.google.com/p/biometerrainmod/)). Terrain Control is maintained by [Khoorn](http://dev.bukkit.org/profiles/Khoorn/) (known as [Wickth](https://github.com/Wickth) on GitHub).
 
 ## Overview
 
@@ -20,6 +20,7 @@ Want to learn how to craft your own world? Check out the following resources to 
 * The **[[Examples]]** page explains common use-cases
 * Khoorn explains **[how Terrain Control's layer system works](http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation/)**
 * An **[explanation of the BO2 file format](https://github.com/Wickth/TerrainControll/blob/master/bo2spec.txt)** from Terrain Control's repository
+* Two tutorials written by mysource: **[tutorial 1](http://kartwork.de/annocraft2165/html/tutorial.html)** and **[tutorial 2](http://kartwork.de/tutorial/)**.
 
 ### How to customize your TerrainControl Settings
 The TerrainControl plugin works with a number of different txt files to store settings. The current setup allows for the separate configuration and addition of biomes as well as custom objects to be generated with the world. The world generation can be customized as well which happens in a separate file entirely. 
@@ -43,3 +44,4 @@ This section will detail how to achieve some of the most frequently asked for "w
 * **[Terrain Control's home](http://dev.bukkit.org/server-mods/terrain-control/)** on BukkitDev
 * [Source code](https://github.com/Wickth/TerrainControl) on GitHub
 * [Issue tracker](https://github.com/Wickth/TerrainControl/issues) on GitHub
+* [Known issues+workarounds](http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/) on BukkitDev
