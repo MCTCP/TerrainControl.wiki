@@ -1,7 +1,7 @@
-The *WorldConfig.ini* is one of the settings file used by the TerrainControl plugin. It controls the overall world generation like the Biome Generator, Terrain Generator and Map Objects amongst others.
+The *WorldConfig.ini* is one of the settings file used by the TerrainControl plugin. It controls the overall world generation.
 
 ## Overview of the WorldConfig.ini
-In the following, the settings of the file will each be explained in detail.
+On the following page the settings of this file will each be explained in detail. Please note that some of the options are now moved to the settings file of the biome (biomes/ _BiomeName_ BiomeConfig). If you can´t find some of the settings in the WorldConfig.ini, look there.
 
 ### WorldConfig.ini
 `ModeTerrain:Normal`
@@ -35,11 +35,11 @@ In the following, the settings of the file will each be explained in detail.
 
 `LandRarity:97`
 
-> Land rarity from 100 to 1. If you set smaller than 90 and LandSize near 0 beware Big oceans.
+> Land rarity from 100 to 1. If you set this to something smaller than 90 and LandSize to something near 0 beware the big oceans...
 
 `LandSize:0`
 
-> Land size from 0 to GenerationDepth.
+> Land size from 0 to GenerationDepth. Making LandSize larger will make the size of the land smaller.
 
 `LandFuzzy:6`
 
@@ -47,19 +47,23 @@ In the following, the settings of the file will each be explained in detail.
 
 `IceRarity:90`
 
-> Ice areas rarity from 100 to 1. If you set smaller than 90 and IceSize near 0 beware ice world
+> Ice areas rarity from 100 to 1. If you set this to someting smaller than 90 and IceSize to something near 0 beware an snow/ice world...
 
 `IceSize:3`
 
-> Ice area size from 0 to GenerationDepth.
+> Ice area size from 0 to GenerationDepth. Making IceSize larger will make the size of the areas where the IceBiomes spawn smaller. 
 
 `FrozenRivers:true`
 
+> Make the rivers flowing trough an IceBiome frozen. By default, Taiga is a normal biome (not an IceBiome!), so rivers flowing trough taigas are not frozen, even if you set this to true.
+
 `FrozenOcean:true`
+
+> Make the oceans near an IceBiome frozen. By default, Taiga is a normal biome (not an IceBiome!), so oceans near taigas are not frozen, even if you set this to true.
 
 `RiverRarity:4`
 
-> River rarity.Must be from 0 to GenerationDepth.
+> River rarity. Must be from 0 to GenerationDepth.
 
 `RiverSize:0`
 
@@ -67,7 +71,7 @@ In the following, the settings of the file will each be explained in detail.
 
 `RiversEnabled:true`
 
-`NormalBiomes:Desert,Forest,Extreme Hills,Swampland,Plains,Taiga`
+`NormalBiomes:Desert,Forest,Extreme Hills,Swampland,Plains,Taiga,Jungle`
 
 > Biomes which used in normal biome algorithm. Biome name is case sensitive.
 
@@ -75,37 +79,37 @@ In the following, the settings of the file will each be explained in detail.
 
 > Biomes which used in ice biome algorithm. Biome name is case sensitive.
 
-`IsleBiomes:MushroomIsland`
+`IsleBiomes:MushroomIsland,TaigaHills,JungleHills,ForestHills`
 
-> Biomes which used as isles. You must set IsleInBiome in biome config for each biome here. Biome name is case sensitive.
+> Biomes which used as isles. Biome name is case sensitive. Inside the biome config of the biome you can decide in which biome this isle should spawn. Please note that the Hills-biomes are actually 'islands' inside a biome. Jeb_ has done this in 1.1 to make the terrain generator more interesting: players were complaining that the biomes were too flat.
 
-`BorderBiomes:MushroomIslandShore`
+`BorderBiomes:MushroomIslandShore,Beach,ExtremeHillsEdge`
 
-> Biomes which used as borders. You must set BiomeIsBorder in biome config for each biome here. Biome name is case sensitive.
+> Biomes that are used as borders. Biome name is case sensitive. In the biome config of the biome you can specify next to which biome this border should spawn. You can also set there next to which biome this border should **not** spawn.
 
 `CustomBiomes:`
 
-> List of ALL custom biomes.
+> List of **all** custom biomes. This will make Terrain Control generate/use the BiomeConfig file for the biomes here. Biomes listed here must now be listed in NormalBiomes, IceBiomes, IsleBiomes or BorderBiomes to let them generate.
 
 > Example: 
 
-> CustomBiomes:TestBiome1, BiomeTest2
+> CustomBiomes:TestBiome1, TestBiome2
 
-> This will add two biomes and generate biome config files
+> This will add two biomes and generate biome config files. You can now add TestBiome1 and TestBiome2 to one of the biome lists to let them actually spawn.
 
 ### Terrain Generator
 
 `WaterLevel:64`
 
-> Set water level. Every empty block under this level will be fill water or another block from WaterBlock
+> Set water level. Every empty block under this level will be flooded with the WaterBlock (see below).
 
 `WaterBlock:9`
 
-> BlockId used as water in WaterLevel
+> Block id used as water in WaterLevel. 9 is water, 11 is lava. Other block ids can be found [on the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values).
 
 `IceBlock:79`
 
-> BlockId used as ice
+> Block id used as ice. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for other possible values.
 
 `MaxAverageHeight:0.0`
 
@@ -141,23 +145,23 @@ In the following, the settings of the file will each be explained in detail.
 
 `VolatilityWeight2:0.45`
 
-> Adjust the weight of the corresponding volatility settings. This allows you to change how prevalent you want either of the volatility settings to be in the terrain.
+> Adjusts the weight of the corresponding volatility settings. This allows you to change how prevalent you want either of the volatility settings to be in the terrain.
 
 `DisableBiomeHeight:false`
 
-> Disable all noises except Volatility1 and Volatility2. Also disable default block chance from height.
+> Disables all noises except Volatility1 and Volatility2. Disables default block chance from height: normally lower areas are filled with stone and higher areas are air. If you set this to true, you will get a Nether-like world.
 
 `CustomHeightControl:0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0`
 
-> List of custom height factor, 17 double entries, each entire control of about 7 blocks height from down. Positive entry - better chance of spawn blocks, negative - smaller
+> List of custom height factor, 17 double entries, each entire control of about 7 blocks height from down. Positive entry - better chance of spawn blocks, negative - smaller. You can for example make underground caves or floating islands with this.
 
-> Values which affect your configuration may be found only experimental. That may be very big, like ~3000.0 depends from height
+> Values which affect your configuration can only be found by experimenting. Values may be very high or very low, like ~3000.0 depends from height
 
 > Example:
 
 > CustomHeightControl:0.0,-2500.0,0.0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 
-> Make empty layer above bedrock layer. 
+> Make empty layer above bedrock layer. Looks like some underground cave.
 
 `RemoveSurfaceStone:false`
 
@@ -177,7 +181,7 @@ In the following, the settings of the file will each be explained in detail.
 
 `BedrockobBlock:7`
 
-> BlockId used as bedrock
+> BlockId used as bedrock. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for possible values.
 
 ### Map Objects
 `StrongholdsEnabled:true`
