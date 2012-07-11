@@ -78,6 +78,7 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 ##Biome visual settings
 > Warning: these settings will only work for clients with the single player version of TerrainControl installed!
+
 `SkyColor:0x7ba5ff`
 
 `WaterColor:0xffffff`
