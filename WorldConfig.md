@@ -19,8 +19,8 @@ On the following page the settings of this file will each be explained in detail
 > Here you can define how Biomes are to be generated. The following settings are available:
 
 > * Normal - Uses all TerrainControl features.
-> * OldGenerator - Generates Biomes like in Minecraft 1.7.3 .
-> * Default - Means the default Biome generator of vanilla Minecraft will be used. ***Is this correct?***
+> * OldGenerator - Generates biomes like in Minecraft 1.7.3 .
+> * Default - Means the default biome generator of vanilla Minecraft will be used.
 
 ### Biome Generator
 `GenerationDepth:10`
@@ -33,9 +33,17 @@ On the following page the settings of this file will each be explained in detail
 
 > Also small values (about 1-2) and big values (about 20) may affect generator performance
 
+`GenerationDepth:100`
+
+> Max biome rarity from 1 to infinity. By default this is 100, but you can raise it for fine-grained control, or to create biomes with a chance of occurring smaller than 1/100.
+
 `LandRarity:97`
 
-> Land rarity from 100 to 1. If you set this to something smaller than 90 and LandSize to something near 0 beware the big oceans...
+> Land rarity from 100 to 1. Set it to 100 to completely disable oceans. Comparing LandRarity:100 with LandRarity:97 gives this result:
+
+![Comparing...](http://i.imgur.com/52zzm.png)
+
+> As you can see the oceans are completely gone with LandRarity:100.
 
 `LandSize:0`
 
@@ -47,7 +55,9 @@ On the following page the settings of this file will each be explained in detail
 
 `IceRarity:90`
 
-> Ice areas rarity from 100 to 1. If you set this to someting smaller than 90 and IceSize to something near 0 beware an snow/ice world...
+> Ice areas rarity from 100 to 1. Comparing IceRarity:90 with IceRarity:97 gives this result:
+
+![Comparing...](http://i.imgur.com/5CFVQ.png)
 
 `IceSize:3`
 
@@ -71,19 +81,21 @@ On the following page the settings of this file will each be explained in detail
 
 `RiversEnabled:true`
 
+> Enable or disable rivers. If you want rivers in just some biomes, set this to true and disable the rivers in the biome config instead.
+
 `NormalBiomes:Desert,Forest,Extreme Hills,Swampland,Plains,Taiga,Jungle`
 
 > Biomes which used in normal biome algorithm. Biome name is case sensitive.
 
-`IceBiomes:Ice Plains,Ice Mountains`
+`IceBiomes:Ice Plains`
 
 > Biomes which used in ice biome algorithm. Biome name is case sensitive.
 
-`IsleBiomes:MushroomIsland,TaigaHills,JungleHills,ForestHills`
+`IsleBiomes:MushroomIsland,Ice Mountains,DesertHills,ForestHills,TaigaHills,River,JungleHills`
 
 > Biomes which used as isles. Biome name is case sensitive. Inside the biome config of the biome you can decide in which biome this isle should spawn. Please note that the Hills-biomes are actually 'islands' inside a biome. Jeb_ has done this in 1.1 to make the terrain generator more interesting: players were complaining that the biomes were too flat.
 
-`BorderBiomes:MushroomIslandShore,Beach,ExtremeHillsEdge`
+`BorderBiomes:MushroomIslandShore,Beach,Extreme Hills Edge`
 
 > Biomes that are used as borders. Biome name is case sensitive. In the biome config of the biome you can specify next to which biome this border should spawn. You can also set there next to which biome this border should **not** spawn.
 
@@ -97,11 +109,40 @@ On the following page the settings of this file will each be explained in detail
 
 > This will add two biomes and generate biome config files. You can now add TestBiome1 and TestBiome2 to one of the biome lists to let them actually spawn.
 
+### Biome Image Generator Variables
+`ImageMode:Repeat`
+
+> Possible modes when generator outside image boundaries: Repeat, ContinueNormal, FillEmpty
+
+>  Repeat - repeat image
+
+>  ContinueNormal - continue normal generation
+
+>  FillEmpty - fill by biome in "ImageFillBiome settings"
+
+`ImageFile:map.png`
+
+> Source png file for FromImage biome mode.
+
+`ImageFillBiome:Ocean`
+
+> Biome name for fill outside image boundaries with FillEmpty mode.
+
+`ImageXOffset:0`
+`ImageZOffset:0`
+
+> Shifts map position from x=0 and z=0 coordinates.
+
 ### Terrain Generator
+`WorldHeightBits:7`
 
-`WaterLevel:64`
+> The height of the world. WorldHeightBits:7 = 2^7 blocks high = 128 blocks high. WorldHeightBits:8 = 2^8 blocks high = 256 blocks high. 
 
-> Set water level. Every empty block under this level will be flooded with the WaterBlock (see below).
+`WaterLevelMax:64`
+
+`WaterLevelMin:0`
+
+> Set water level. Every empty block between this levels will be flooded with the WaterBlock (see below). Caves are exempt.
 
 `WaterBlock:9`
 
@@ -110,18 +151,6 @@ On the following page the settings of this file will each be explained in detail
 `IceBlock:79`
 
 > Block id used as ice. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for other possible values.
-
-`MaxAverageHeight:0.0`
-
-> If this value is greater than 0, then it will affect how much, on average, the terrain will rise before leveling off when it begins to increase in elevation.
-
-> If the value is less than 0, then it will cause the terrain to either increase to a lower height before leveling out or decrease in height if the value is a large enough negative.
-
-`MaxAverageDepth:0.0`
-
-> If this value is greater than 0, then it will affect how much, on average, the terrain (usually at the ottom of the ocean) will fall before leveling off when it begins to decrease in elevation. 
-
-> If the value is less than 0, then it will cause the terrain to either fall to a lesser depth before leveling out or increase in height if the value is a large enough negative.
 
 `FractureHorizontal:0.0`
 
@@ -132,36 +161,6 @@ On the following page the settings of this file will each be explained in detail
 > Can increase (values greater than 0) or decrease (values less than 0) how much the landscape is fractured vertically.
 
 > Positive values will lead to large cliffs/overhangs, floating islands, and/or a cavern world depending on other settings.
-
-`Volatility1:0.0`
-
-`Volatility2:0.0`
-
-> Another type of noise. This noise is independent from biomes. The larger the values the more chaotic/volatile landscape generation becomes.
-
-> Setting the values to negative will have the opposite effect and make landscape generation calmer/gentler.
-
-`VolatilityWeight1:0.5`
-
-`VolatilityWeight2:0.45`
-
-> Adjusts the weight of the corresponding volatility settings. This allows you to change how prevalent you want either of the volatility settings to be in the terrain.
-
-`DisableBiomeHeight:false`
-
-> Disables all noises except Volatility1 and Volatility2. Disables default block chance from height: normally lower areas are filled with stone and higher areas are air. If you set this to true, you will get a Nether-like world.
-
-`CustomHeightControl:0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0`
-
-> List of custom height factor, 17 double entries, each entire control of about 7 blocks height from down. Positive entry - better chance of spawn blocks, negative - smaller. You can for example make underground caves or floating islands with this.
-
-> Values which affect your configuration can only be found by experimenting. Values may be very high or very low, like ~3000.0 depends from height
-
-> Example:
-
-> CustomHeightControl:0.0,-2500.0,0.0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-
-> Make empty layer above bedrock layer. Looks like some underground cave.
 
 `RemoveSurfaceStone:false`
 
@@ -190,6 +189,17 @@ On the following page the settings of this file will each be explained in detail
 
 `MineshaftsEnabled:true`
 
+### World visual settings
+> Warning this section will work only for clients with single version of TerrainControl
+
+WorldFog:0xc0d8ff
+
+> World fog color
+
+WorldNightFog:0x0b0d17
+
+> World night fog color
+
 ### BOB Objects Variables
 `CustomObjects:true`
 
@@ -212,23 +222,39 @@ On the following page the settings of this file will each be explained in detail
 ### Cave Variables
 `caveRarity:7`
 
+> TerrainControl attempts once per chunk to create a cave or cave system. This is chance of success on that attempt.
+
 `caveFrequency:40`
+
+> If successful, it tries to add this many caves in that chunk. The actual number of caves is much lower. Input of 40 tends to result in 5-6 caves or cave systems starting per chunk.
 
 `caveMinAltitude:8`
 
 `caveMaxAltitude:128`
 
+> Altitude of the caves.
+
 `individualCaveRarity:25`
+
+> Chance that any cave made during " caveFrequency" will generate without a connecting cave or system. Will also attempt to create a pocket - a higher than normal density of cave systems nearby, however no guarantee of connecting to it.
 
 `caveSystemFrequency:1`
 
+> Number of attempts during " caveFreqency" to start a system instead of continuing a single cave. Warning: high values cause extremely slow world generation and lag.
+
 `caveSystemPocketChance:0`
+
+> Adds additional attempts for cave pocket after "individualCaveRarity" attempts.
 
 `caveSystemPocketMinSize:0`
 
 `caveSystemPocketMaxSize:4`
 
+> When triggered using caveSystemPocketChange, overrides "caveFrequency"
+
 `evenCaveDistribution:false`
+
+> Turns off the whole cave randomizer = CAVES EVERYWHERE!
 
 ### Canyon Variables
 `canyonRarity:2`
@@ -245,6 +271,8 @@ On the following page the settings of this file will each be explained in detail
 
 ### Old Biome Generator Variables
 
+> This generator works only with the old terrain generator!
+
 `oldBiomeSize:1.5`
 
 `minMoisture:0.0`
@@ -254,5 +282,3 @@ On the following page the settings of this file will each be explained in detail
 `minTemperature:0.0`
 
 `maxTemperature:1.0`
-
-> This generator works only with old terrain generator!
