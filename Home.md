@@ -17,31 +17,30 @@ To learn more, check out **[[all of Terrain Control's features|Features]]!**
 
 Want to learn how to craft your own world? Check out the following resources to get a handle on Terrain Control's configuration.
 
-* The **[[Examples]]** page explains common use-cases
-* Khoorn explains **[how Terrain Control's layer system works](http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation/)**
-* An **[explanation of the BO2 file format](https://github.com/Wickth/TerrainControll/blob/master/bo2spec.txt)** from Terrain Control's repository
-* Two tutorials written by mysource: **[tutorial 1](http://kartwork.de/annocraft2165/html/tutorial.html)** and **[tutorial 2](http://kartwork.de/tutorial/)**.
-
-### How to customize your TerrainControl Settings
+### The configuration files explained
 The TerrainControl plugin works with a number of different txt files to store settings. The current setup allows for the separate configuration and addition of biomes as well as custom objects to be generated with the world. The world generation can be customized as well which happens in a separate file entirely. 
-Here follows an overview over the different files used to customize the TerrainControl plugin running on your Bukkit server.
+Here follows an overview over the different files used to customize the TerrainControl plugin.
 
 * Customize existing and add new biomes to TerrainControl via the **[[BiomeConfigs]]**.
 * Add and remove custom objects from the world generation via the **[[BOBPlugins]]**.
 * Create your own custom objects to be generated in the world using the **[BBOB Application](http://faskerstudio.com/minecraft/BBOB/)**.
 * Customize your world generation via the **[[WorldConfig]]**.
 
-### The most requested "world-types" and how to achieve them
-This section will detail how to achieve some of the most frequently asked for "world-types".
+### Tutorials
+This section will detail how to achieve some of the most frequently asked for "world-types". If you have made a tutorial, please add it here.
 
-* How to achieve a **[[Skylands|HowTo_Skylands]]**-type map.
-* How to achieve a **[[Ocean World|HowTo_OceanWorld]]**-type map.
-* How to achieve a **[[Hell|HowTo_Hell]]**-type map.
-* How to achieve a **[[Canyons|HowTo_Canyons]]**-type map.
+* [General tutorial](http://kartwork.de/annocraft2165/html/tutorial.html) *by mysource*.
+* [Effect of the seed on a map and working with higher (y>128) worlds](http://kartwork.de/tutorial/) *by mysource*.
+* [How Terrain Control's layer system works](http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation/) *by Khoorn*.
+* How to achieve a **[[Skylands|HowTo_Skylands]]**-type map. (requested)
+* How to achieve a **[[Ocean World|Tutorials-Creating-an-oceanworld]]**-type map.
+* How to achieve a **[[Hell|HowTo_Hell]]**-type map. (requested)
+* How to achieve a **[[Canyons|HowTo_Canyons]]**-type map. (requested)
 
 ## Useful Links
 
 * **[Terrain Control's home](http://dev.bukkit.org/server-mods/terrain-control/)** on BukkitDev
 * [Source code](https://github.com/Wickth/TerrainControl) on GitHub
 * [Issue tracker](https://github.com/Wickth/TerrainControl/issues) on GitHub
-* [Known issues+workarounds](http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/) on BukkitDev
+* [Known issues+workarounds](http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/) on BukkitDev *by mysource*
+* An [specification of the BO2 file format](https://github.com/Wickth/TerrainControl/blob/master/bo2spec.txt) from Terrain Control's repository
