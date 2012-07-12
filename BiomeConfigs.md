@@ -24,7 +24,11 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 ##Terrain Generator Variables
 `BiomeHeight:0.1`
 
+> The height of the biome. 2.0 and -2.0 are currently bugged: the transition with other biomes looks strange.
+
 `BiomeVolatility:0.3`
+
+> How hilly the biome is.
 
 `MaxAverageHeight:0.0`
 
@@ -34,7 +38,7 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 `MaxAverageDepth:0.0`
 
-> If this value is greater than 0, then it will affect how much, on average, the terrain (usually at the ottom of the ocean) will fall before leveling off when it begins to decrease in elevation. 
+> If this value is greater than 0, then it will affect how much, on average, the terrain (usually at the bottom of the ocean) will fall before leveling off when it begins to decrease in elevation. 
 
 > If the value is less than 0, then it will cause the terrain to either fall to a lesser depth before leveling out or increase in height if the value is a large enough negative.
 
@@ -64,22 +68,36 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 > Example:
 
-> CustomHeightControl:0.0,-2500.0,0.0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+> CustomHeightControl:0.0,-2500.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 
-> Makes empty layer above bedrock layer. Looks like some underground cave.
+> Makes empty layer above bedrock layer. Looks like an underground cave.
+> You can also create skylands with this if you set first 8 values to something near -2500.0.
 
 `SurfaceBlock:2`
 
+> Surface block id of the biome. Most biomes use grass (id=2) as surface block. See the [Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for the possible block ids.
+
 `GroundBlock:3`
+
+> Ground block of the biome. Most biomes use dirt (id=3) as ground block.
 
 `ReplacedBlocks:None`
 
+> With this setting, you can replace some blocks. 
+> 1=57 will replace all stone (id=1) with diamond blocks (id=57).
+> 1=57(80-100) will replace all stone with diamond blocks, but only between layer 80 and 100. ***Are layers 80 and 100 included?***
+> You can combine multiple rules using a "," . For example, if I want to replace all grass (id=2) with mycelium (id=110) between layers 100 and 256 and replace all stone with diamond blocks, I would write 2=110(110-256),1=57
+
 `disableNotchPonds:false`
+
+> Set this to true to disable [this](http://www.minecraftwiki.net/wiki/Generated_Structures#Lakes) kind of lakes.
 
 ##Biome visual settings
 > Warning: these settings will only work for clients with the single player version of TerrainControl installed!
 
-`SkyColor:0x7ba5ff`
+> These colors are hexadecimal colors. [Here](http://www.computerhope.com/htmcolor.htm) you could find a lot of possible values, but remember that you have to replace the # with 0x (so #7ba5ff is 0x7ba5ff).
+
+`SkyColor:0x7ba5ff` 
 
 `WaterColor:0xffffff`
 
@@ -112,12 +130,21 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 ##Mob spawning
 `spawnMonstersAddDefaults:true`
 
+> Set this to true to spawn the normal monsters for this biome and the monsters listed at spawnMonsters.
+> Set this to false to spawn only the monsters listed at spawnMonsters.
+
 `spawnMonsters:[]`
 
 `spawnCreaturesAddDefaults:true`
 
+> Set this to true to spawn the normal creatures (pigs, sheeps, cows, etc.) and the creatures listed at spawnCreatures.
+> Set this to false to spawn only the creatures listed at spawnCreatures.
+
 `spawnCreatures:[]`
 
 `spawnWaterCreaturesAddDefaults:true`
+
+> Set this to true to spawn the water creatures (just the squid) and the water creatures listed at spawnWaterCreatures.
+> Set this to false to spawn only the water creatures listed at spawnWaterCreatures.
 
 `spawnWaterCreatures:[]`
