@@ -31,6 +31,8 @@ This section will detail how to achieve some of the most frequently asked for "w
 
 * [General tutorial](http://kartwork.de/annocraft2165/html/tutorial.html) *by mysource*.
 * [Effect of the seed on a map and working with higher (y>128) worlds](http://kartwork.de/tutorial/) *by mysource*.
+* [How to achieve certain world styles](http://kartwork.de/tutorial/html/world_styles.html) *by mysource*
+* [How to create a map by image](http://kartwork.de/tutorial/html/map_by_image.html) *by mysource*
 * [How Terrain Control's layer system works](http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation/) *by Khoorn*.
 * How to achieve a **[[Skylands|HowTo_Skylands]]**-type map. (requested)
 * How to achieve a **[[Ocean World|Tutorials-Creating-an-oceanworld]]**-type map.
