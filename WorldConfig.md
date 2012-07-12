@@ -1,7 +1,7 @@
 The *WorldConfig.ini* is one of the settings file used by the TerrainControl plugin. It controls the overall world generation.
 
 ## Overview of the WorldConfig.ini
-On the following page the settings of this file will each be explained in detail. Please note that some of the options are now moved to the settings file of the biome (biomes/ _BiomeName_ BiomeConfig). If you can´t find some of the settings in the WorldConfig.ini, look there.
+On the following page the settings of this file will each be explained in detail.
 
 ### WorldConfig.ini
 `ModeTerrain:Normal`
@@ -12,14 +12,15 @@ On the following page the settings of this file will each be explained in detail
 > * OldGenerator - This generator will generate the terrain in the way the Minecraft 1.7.3 terrain generator created it.
 > * TerrainTest - This generator creates terrain normally but no resources.
 > * NotGenerate - This setting will create empty chunks of terrain.
-> * Default - This generator creates default Notch terrain. ***Needs further elaboration! Does this mean that the mod's settings are ignored?***
+> * Default - This generator creates default Notch terrain. Except the biomes, all the mod settings are ignored.
 
 `ModeBiome:Normal`
 
 > Here you can define how Biomes are to be generated. The following settings are available:
 
 > * Normal - Uses all TerrainControl features.
-> * OldGenerator - Generates biomes like in Minecraft 1.7.3 .
+> * FromImage - get biomes from image file. See 'Biome Image Generator Variables' below for more information.
+> * OldGenerator - Generates biomes like in Minecraft 1.7.3.
 > * Default - Means the default biome generator of vanilla Minecraft will be used.
 
 ### Biome Generator
@@ -154,7 +155,9 @@ On the following page the settings of this file will each be explained in detail
 
 `FractureHorizontal:0.0`
 
-> Can increase (values greater than 0) or decrease (values less than 0) how much the landscape is fractured horizontally.
+> Can increase (values greater than 0) or decrease (values less than 0) how much the landscape is fractured horizontally. Comparing different values in a Extreme Hills biome gives this result:
+
+![Comparing...](http://i.imgur.com/8MAVU.png)
 
 `FractureVertical:0.0`
 
