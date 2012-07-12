@@ -46,3 +46,4 @@ This section will detail how to achieve some of the most frequently asked for "w
 * [Issue tracker](https://github.com/Wickth/TerrainControl/issues) on GitHub
 * [Known issues+workarounds](http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/) on BukkitDev *by mysource*
 * An [specification of the BO2 file format](https://github.com/Wickth/TerrainControl/blob/master/bo2spec.txt) from Terrain Control's repository
+* A [chatroom](http://us7.chatzy.com/87388628496904), made by [cukli](http://dev.bukkit.org/server-mods/terrain-control/forum/39493-terrain-control-live-chatroom/#p1)
