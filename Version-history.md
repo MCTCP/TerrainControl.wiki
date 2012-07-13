@@ -1,6 +1,7 @@
-From new to old:
+On this page you could read how the plugin expanded over time. Starting as a single player mod for Minecraft Alpha that could only modify the biome sizes it grow to what is it now. The plugin has been abandoned multiple times, but always some other author took over the project (and renamed it).
 
-# Terrain Control age (by Khoorn)
+# Terrain Control
+Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added.
 
 ##2.1.8
 
@@ -100,7 +101,9 @@ From new to old:
 * Replace blocks now have height settings
 * Many small fixes.
 
-# Phoenix Terrain Mod 
+# Phoenix Terrain Mod
+
+Somewhere around Minecraft Beta 1.4, R-T-B renamed the project to Phoenix Terrain Mod. I couldn't find a changelog for this versions yet. Because of a death in his family when Minecraft Beta 1.8 was released he did not have enough time to update it to the completely new terrain generator of 1.8. But luckily Khoorn had the already ported the project to Bukkit (first as a mod, later as a plugin) some time ago, and he updated the Bukkit version to Beta 1.8. [Here](http://forums.bukkit.org/threads/wgen-phoenixterrainmod-v0-8-2-now-bobs-spawn-from-saplings-1060.28520/) is a link to the original thread, and [here](http://dev.bukkit.org/server-mods/phoenix-terrain/) to the project on BukkitDev. Below is a changelog of the Bukkit version.
 
 ## 0.9.6
 
@@ -113,9 +116,9 @@ From new to old:
 
 * Fix NoClass bug.
 
-## 0.9.4
+## 0.9.2
 
-* Fix for 1.8 added additional 
+* Fix for 1.8 added additional
 * Water and lava source fix. 
 * Spawn villages on water fix. 
 * Half trees fix ( except big trees) 
@@ -189,4 +192,112 @@ without height factor.
 
 * Convert older bukkit version to be a plugin.
 
+# BiomeTerrain Mod
 
+During Minecraft Alpha, Bucyruss developed the mod that would once become Terrain Control. After version 3 he renamed the project to BiomeTeraain Mod. Multiplayer support was added in version 10. Read the original topic [here](http://www.minecraftforum.net/topic/71565-biometerrain-mod-v112-3-125-smp-updated/). When Minecraft Beta was released, Bucyruss disappeared and R-T-B [took over the project](http://www.minecraftforum.net/topic/127432-v14-01-biometerrainmod-update-re-read-readme/). I couldn't find the version history for R-T-B's updates, but below are all versions by Bucyruss.
+
+## 11.2_3 (SSP only)
+
+* Fixed bug with saplings that caused crashes
+
+## 11.2_2 (SSP only)
+
+* Fixed more bugs that were causing crashing, fixed "n must be positive errors", added option to disable the new ponds
+
+## 11.2_1 (SSP only)
+
+* Fixed bugs that were causing crashing
+
+## 11.2
+
+* SSP: Updated to work with 12/3 client update to 1.2.6
+* SMP: Updated to work with 12/3 and incorporate bug fixes from SSP updates
+
+## 11.1_1 (SMP only)
+
+* Fixed error that caused no caves to be generated
+
+## 11.1 
+
+* Fixed an error that was causing a crash when using v10.x setting file.
+
+## 11.0
+
+* Updated to work with client 1.2.4_x and esrver 0.2.6_x. 
+* Fixes missing ice desert biome, added replace block, hell deposits, cloud height/thickness, some cave options, and plugin to Shockah's mod loader.
+
+## 10.2
+
+* Biome tree truncation at top of world fixed (hopefully), waterless desert confirmed working, fixed SSP not updating biome sizes, additional checks against altitude conflicts
+
+## 10.1
+
+* Updated to work with client 1.2.3 _01 and server 0.2.5.
+
+## 10 
+
+* Complete rewrite of the mod, added SMP support, add clay and dungeon spawning settings, saplings can grown into biome trees, underground lakes in air option, ice biome added back, and fixed error with block placement, spawning location, underground lakes in air, missing deposit settings, missing lava pool section in setting file, players spawning underground (hopefully), ice desert missing from nearest neighbor algorithm, water/lava sources not updating.
+
+## 9.1
+
+* Fixed cactus generation, fixed clay swamps, added first revision of savanna trees.
+
+## 9
+
+* Added snow and ice threshold settings, replace ice with lava, min and max lava formation levels, rewrote the underground lake code and added settings for it, global and desert cacti densities, spawning settings for flowers, mushrooms, reeds, pumpkins, cacti, and water and lava sources.
+
+## 8.1
+
+* Fixed biomeTrees not working and added an option to remove bedrock
+
+## 8
+
+* Added Drakona Marble Mod support, clay swamps, remove surface stone, replace all water with lava
+
+## 7
+
+* Added grass/dirt -> sand for deserts, muddy swamps, muddy swamp size, convert bedrock to obsidian, landscape fracturing, and underground resource controls (inspired by Cadde's mod)
+
+## 6.2
+
+* Recompiled with JDK1.5, fixed a minor error with the desertDirt setting, and removed support for ice deserts due to a conflict in the biome class
+
+## 6.1
+
+* Updated to work with 1.2.2
+
+## 6
+
+* Added flat and guaranteed bedrock from Cadde's mod and biome trees from Wickity's mod (semi-temporary until I get some time to make my own biome tree mod)
+
+## 5
+
+* Added alternate ore distribution and underground lakes from Cadde's mod. Fixed volatility weights
+
+## 4
+
+* Added water level, average max height/depth, volatility parameters, tree densities, waterless deserts (thanks Wickity), and desert dirt
+
+# Biome mod age
+
+During Minecraft Alpha, Bucyruss developed the mod that would once become Terrain Control. The mod was single player only, and at first the only thing it did was controlling the biome sizes. Read the original topic [here](http://www.minecraftforum.net/topic/71565-biometerrain-mod-v112-3-125-smp-updated/). 
+
+## 3.2a
+
+* Fixed snow in inappropriate biome problem
+
+## 3.1a
+
+* Fixed to work with update from 11/5
+
+## 3a
+
+* Added ability to change moisture and temperature
+
+## 2a
+
+* Use of a biome settings file to modify biome size (unique to each world)
+
+## 1a
+
+* Use of a field on options.txt to modify biome size
