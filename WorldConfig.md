@@ -64,17 +64,17 @@ On the following page the settings of this file will each be explained in detail
 
 `IceSize:3`
 
-> Ice area size from 0 to GenerationDepth. Making IceSize larger will make the size of the areas where the IceBiomes spawn larger, but rarer:
+> Ice area size from 0 to GenerationDepth. Making IceSize smaller will make the size of the areas where the IceBiomes spawn larger, but rarer:
 
 ![Comparing...](http://i.imgur.com/I5Dbm.png)
 
 `FrozenRivers:true`
 
-> Make the rivers flowing trough an IceBiome frozen. By default, Taiga is a normal biome (not an IceBiome!), so rivers flowing trough taigas are not frozen, even if you set this to true.
+> Make the rivers flowing trough an IceBiome frozen. By default, Taiga is by default added as a NormalBiome (not an IceBiome!), so rivers flowing trough taigas are not frozen, even if you set this to true.
 
 `FrozenOcean:true`
 
-> Make the oceans near an IceBiome frozen. By default, Taiga is a normal biome (not an IceBiome!), so oceans near taigas are not frozen, even if you set this to true.
+> Make the oceans near an IceBiome frozen. By default, Taiga is by default added as a NormalBiome (not an IceBiome!), so oceans near taigas are not frozen, even if you set this to true.
 
 `RiverRarity:4`
 
@@ -82,11 +82,13 @@ On the following page the settings of this file will each be explained in detail
 
 `RiverSize:0`
 
-> River size from 0 to GenerationDepth - RiverRarity
+> River size from 0 to GenerationDepth - RiverRarity. Making this larger will make the rivers larger, without affecting how much rivers will spawn.
+
+![Comparing...](http://i.imgur.com/z5x4F.png)
 
 `RiversEnabled:true`
 
-> Enable or disable rivers. If you want rivers in just some biomes, set this to true and disable the rivers in the biome config instead.
+> Enable or disable rivers. If you just want rivers in some biomes, set this to true and disable the rivers in the biome config instead.
 
 `NormalBiomes:Desert,Forest,Extreme Hills,Swampland,Plains,Taiga,Jungle`
 
