@@ -52,7 +52,9 @@ On the following page the settings of this file will each be explained in detail
 
 `LandFuzzy:6`
 
-> Make land more fuzzy and make lakes. Must be from 0 to GenerationDepth - LandSize
+> Generates more lakes at the edge of the continent. As a side effect, the continent will also get a bit larger. Must be from 0 to GenerationDepth - LandSize
+
+![Comparing...](http://i.imgur.com/lQXiJ.png)
 
 `IceRarity:90`
 
@@ -62,7 +64,9 @@ On the following page the settings of this file will each be explained in detail
 
 `IceSize:3`
 
-> Ice area size from 0 to GenerationDepth. Making IceSize larger will make the size of the areas where the IceBiomes spawn smaller. 
+> Ice area size from 0 to GenerationDepth. Making IceSize larger will make the size of the areas where the IceBiomes spawn larger, but rarer:
+
+![Comparing...](http://i.imgur.com/I5Dbm.png)
 
 `FrozenRivers:true`
 
