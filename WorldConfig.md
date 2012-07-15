@@ -26,7 +26,11 @@ On the following page the settings of this file will each be explained in detail
 ### Biome Generator
 `GenerationDepth:10`
 
-> Main value for generation. Bigger value increase zoom. All sizes must be smaller than this.
+> Main value for generation. Bigger values 'zoom in', so that the biomes get larger: 
+
+![Comparing...](http://i.imgur.com/nygAb.png)
+
+> All sizes must be smaller than this.
 
 > So if you want big biome object you must set size of object near 0 
 
@@ -34,7 +38,9 @@ On the following page the settings of this file will each be explained in detail
 
 > Also small values (about 1-2) and big values (about 20) may affect generator performance
 
-`GenerationDepth:100`
+> A tutorial (by thedeadlytao) about GenerationDepth, LandSize and LandRarity can be found [here](http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/).
+
+`BiomeRarityScale:100`
 
 > Max biome rarity from 1 to infinity. By default this is 100, but you can raise it for fine-grained control, or to create biomes with a chance of occurring smaller than 1/100.
 
@@ -161,15 +167,17 @@ On the following page the settings of this file will each be explained in detail
 
 `FractureHorizontal:0.0`
 
-> Can increase (values greater than 0) or decrease (values less than 0) how much the landscape is fractured horizontally. Comparing different values in a Extreme Hills biome gives this result:
-
-![Comparing...](http://i.imgur.com/8MAVU.png)
+> Can increase (values greater than 0) or decrease (values less than 0) how much the landscape is fractured horizontally.
 
 `FractureVertical:0.0`
 
 > Can increase (values greater than 0) or decrease (values less than 0) how much the landscape is fractured vertically.
 
 > Positive values will lead to large cliffs/overhangs, floating islands, and/or a cavern world depending on other settings.
+
+> A comparisation of FractureHorizontal and FractureVertical:
+
+![Comparing](http://i.imgur.com/2pd8k.jpg)
 
 `RemoveSurfaceStone:false`
 
@@ -199,7 +207,7 @@ On the following page the settings of this file will each be explained in detail
 `MineshaftsEnabled:true`
 
 ### World visual settings
-> Warning this section will work only for clients with single version of TerrainControl
+> Warning: values in this section will work only for clients with single player version of TerrainControl
 
 WorldFog:0xc0d8ff
 
