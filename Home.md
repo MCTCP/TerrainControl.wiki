@@ -22,7 +22,7 @@ The TerrainControl plugin works with a number of different txt files to store se
 Here follows an overview over the different files used to customize the TerrainControl plugin.
 
 * Customize existing and add new biomes to TerrainControl via the **[[BiomeConfigs]]**.
-* Add and remove custom objects from the world generation via the **[[BOB Objects]]**.
+* Add and remove custom objects from the world generation via the **[[BO2 Objects]]**.
 * Customize your world generation via the **[[WorldConfig]]**.
 
 ### Tutorials
