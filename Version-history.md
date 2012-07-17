@@ -3,11 +3,26 @@ On this page you could read how the plugin expanded over time. Starting as a sin
 # Terrain Control
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added.
 
+##2.2 (development version)
+
+* Some improvements for tc map command - support coordinates ( Thanks raegenhere )
+* Map command rotation 0° is now considered north ( Thanks raegenhere )
+* Fixed: BO2 random rotation not working for east ( Thanks raegenhere )
+* Fixed: commands did not select right world
+* SSP version now requires ModLoader ( and works with other ModLoader mods of course )
+* Some small fixes in SSP version.
+
+[Download (singleplayer+multiplayer)](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/#p12)
+
 ##2.1.8
 
 * Added new biome generation mode. Now you can generate biomes from png image map.
 * Fix NPE custom ores.
 * Updated SSP version to 1.2.5.
+
+[Download (multiplayer)](http://dev.bukkit.org/server-mods/terrain-control/files/12-terrain-control-v2-1-8/)
+
+[Download (singleplayer)](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v2.1.8.zip)
 
 ##2.1.7
 
@@ -278,7 +293,7 @@ During Minecraft Alpha, Bucyruss developed the mod that would once become Terrai
 
 * Added water level, average max height/depth, volatility parameters, tree densities, waterless deserts (thanks Wickity), and desert dirt
 
-# Biome mod age
+# Biome mod
 
 During Minecraft Alpha, Bucyruss developed the mod that would once become Terrain Control. The mod was single player only, and at first the only thing it did was controlling the biome sizes. Read the original topic [here](http://www.minecraftforum.net/topic/71565-biometerrain-mod-v112-3-125-smp-updated/). 
 
