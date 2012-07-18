@@ -134,6 +134,9 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
     Liquid(LAVA,10,100,8,128,STONE)
 
 ##Mob spawning
+
+> These settings only work for custom biomes! [(source)](http://dev.bukkit.org/server-mods/terrain-control/forum/39843-need-help-spawning-giants-mobs/#p3)
+
 `spawnMonstersAddDefaults:true`
 
 > Set this to true to spawn the normal monsters for this biome and the monsters listed at spawnMonsters.
