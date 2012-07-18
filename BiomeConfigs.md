@@ -24,7 +24,13 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 ##Terrain Generator Variables
 `BiomeHeight:0.1`
 
-> The height of the biome. 2.0 and -2.0 are currently bugged: the transition with other biomes looks strange.
+> The height of the biome. 0.0 is half of map height.
+
+![Comparing...](http://i.imgur.com/ffpQY.png)
+
+> -2.0 is currently (last checked in 2.1.8) bugged: only the bedrock generates.
+
+![Biome Height Bug](http://i.imgur.com/dNZuZ.png)
 
 `BiomeVolatility:0.3`
 
