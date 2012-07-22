@@ -28,21 +28,23 @@ Here follows an overview over the different files used to customize the TerrainC
 ### Tutorials
 Here you can find tutorials for Terrain Control. Most of them are hosted somewhere else and not on this wiki. If you have made a tutorial, please add it here.
 
-* [General tutorial](http://kartwork.de/annocraft2165/html/tutorial.html) *by mysource*.
-* [Effect of the seed on a map and working with higher (y>128) worlds](http://kartwork.de/tutorial/) *by mysource*.
+* [General tutorial](http://kartwork.de/annocraft2165/html/tutorial.html) *by mysource*
+* [Effect of the seed on a map and working with higher (y>128) worlds](http://kartwork.de/tutorial/) *by mysource*
 * [How to achieve certain world styles](http://kartwork.de/tutorial/html/world_styles.html) *by mysource*
 * [How to create a map by image](http://kartwork.de/tutorial/html/map_by_image.html) *by mysource*
-* [How Terrain Control's layer system works](http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation/) *by Khoorn*.
+* [How Terrain Control's layer system works](http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation/) *by Khoorn*
 * [Cave variables explained](http://dev.bukkit.org/server-mods/terrain-control/forum/38018-cave-variables-explained/) *by thedeadlytao*
 * [GenerationDepth and LandSize/Rarity Explained](http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/) *by thedeadlytao*
-* How to achieve a **[[Skylands|HowTo_Skylands]]**-type map. (requested)
-* How to achieve a **[[Ocean World|Tutorials-Creating-an-oceanworld]]**-type map.
-* How to achieve a **[[Hell|HowTo_Hell]]**-type map. (requested)
-* How to achieve a **[[Canyons|HowTo_Canyons]]**-type map. (requested)
+* [[Some examples|Examples]]
+* How to achieve a **[[Skylands|HowTo_Skylands]]**-type map (requested)
+* How to achieve a **[[Ocean World|Tutorials-Creating-an-oceanworld]]**-type map
+* How to achieve a **[[Hell|HowTo_Hell]]**-type map (requested)
+* How to achieve a **[[Canyons|HowTo_Canyons]]**-type map (requested)
 
 ## Useful Links
 
 * **[Terrain Control's home](http://dev.bukkit.org/server-mods/terrain-control/)** on BukkitDev
+* [Forum](http://dev.bukkit.org/server-mods/terrain-control/forum/) on BukkitDev
 * [Source code](https://github.com/Wickth/TerrainControl) on GitHub
 * [Issue tracker](https://github.com/Wickth/TerrainControl/issues) on GitHub
 * [Known issues+workarounds](http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/) on BukkitDev
