@@ -1,11 +1,11 @@
-Looking for guidance on how to achieve a certain look, or hunting for inspiration? Check out these common Terrain Control use cases.
+Looking for guidance on how to achieve a certain look, or hunting for inspiration? Check out these common Terrain Control use cases. Mysource has made some other examples [over here](http://kartwork.de/tutorial/html/world_styles.html).
 
 * [One Giant Biome](#one-giant-biome)
 * [Diamond-Rich Mountains](#diamond-rich-mountains)
 
 ## Shaping Your World
 
-### One Giant Biome
+###<a name="wiki-one-giant-biome"></a> One Giant Biome
 
 ![Gobicraft](http://i.imgur.com/qSb4y.png)
 
