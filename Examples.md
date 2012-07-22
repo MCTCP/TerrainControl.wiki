@@ -5,7 +5,7 @@ Looking for guidance on how to achieve a certain look, or hunting for inspiratio
 
 ## Shaping Your World
 
-### <a name="wiki-one-giant-biome"></a> One Giant Biome
+### One Giant Biome
 
 ![Gobicraft](http://i.imgur.com/qSb4y.png)
 
@@ -13,11 +13,11 @@ Want an all-desert world? It's easier than you might think!
 
 #### WorldConfig.ini
 
-The setting to pay attention to here is `NormalBiomes`—simply remove all other biomes from the list and leave only the one you'd like. Depending on the biome you use, you might want to make the world one huge endless continent by setting `LandRarity:100` and get rid of all ice with `IceRarity:100`.
+The setting to pay attention to here is `NormalBiomes`—simply remove all other biomes from the list and leave only the one you'd like. Depending on the biome you use, you might want to make the world one huge endless continent by setting `LandRarity:100` and get rid of all ice with `IceRarity:0`.
 
     NormalBiomes:Desert
     LandRarity:100
-    IceRarity:100
+    IceRarity:0
 
 ## Populating Your World
 
