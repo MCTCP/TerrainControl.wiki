@@ -3,6 +3,28 @@ On this page you could read how the plugin expanded over time. Starting as a sin
 # Terrain Control
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added.
 
+
+##2.2.2 (development version)
+
+* Some update network protocol
+* Added new option - replace biome after all generations done. Check biome configs file.
+
+[Thread on forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/)
+
+[Download for singleplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2.2dev.zip)
+
+[Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.2dev.jar)
+
+##2.2.1 (development version)
+
+* Added water levels and blocks to biome files, so now you may use different water levels for each biome.
+
+[Thread on forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/)
+
+[Download for singleplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2.1dev.zip)
+
+[Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.1dev.jar)
+
 ##2.2 (development version)
 
 * Some improvements for tc map command - support coordinates ( Thanks raegenhere )
@@ -12,7 +34,11 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * SSP version now requires ModLoader ( and works with other ModLoader mods of course )
 * Some small fixes in SSP version.
 
-[Download (singleplayer+multiplayer)](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/#p12)
+[Thread on forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/)
+
+[Download for singleplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2dev.zip)
+
+[Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v2.2dev.jar)
 
 ##2.1.8
 
@@ -20,9 +46,9 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * Fix NPE custom ores.
 * Updated SSP version to 1.2.5.
 
-[Download (multiplayer)](http://dev.bukkit.org/server-mods/terrain-control/files/12-terrain-control-v2-1-8/)
+[Download for singleplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v2.1.8.zip)
 
-[Download (singleplayer)](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v2.1.8.zip)
+[Download for multiplayer](http://dev.bukkit.org/server-mods/terrain-control/files/12-terrain-control-v2-1-8/)
 
 ##2.1.7
 
