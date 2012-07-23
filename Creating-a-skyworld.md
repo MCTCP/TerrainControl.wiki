@@ -1,0 +1,28 @@
+In this tutorial, I will explain how to make a Skylands world.
+
+## Making a plains world
+For simplicity, we are going to remove all biomes except Plains. Later in this tutorial we will bring some of them back. Open the [[WorldConfig.ini file|WorldConfig]]. Set LandRarity to 100 to get rid of the Oceans and set IceRarity to 1 to get rid of the ice. Remove all IsleBiomes and remove all BorderBiomes. Remove also all NormalBiomes except Plains. Set RiversEnabled to false. Make sure that you have a world with only Plains. (Don't forget to delete the previous world every time you make changes to the config files!)
+
+![Plains](http://i.imgur.com/Qmzi2.png)
+
+## Remove the ground
+Now we are going to remove most of the ground. Set (in WorldConfig.ini) DisableBedrock to true to remove the bedrock layers. Set WaterLevelMax to 0 to get rid of the water. Disable the strongholds and mineshafts using StrongholdsEnabled:false and MineshaftsEnabled:true, otherwise we would get strange floating stuctures.
+
+Go to the PlainsBiomeConfig.ini and set CustomHeightControl to -2500.0,-2500.0,-2500.0,-2500.0,-2500.0,-2500.0,-2500.0,-1500.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0. This removes all blocks below y=64. Now we have a floating plains biome.
+
+![Floating Plains](http://i.imgur.com/eMmJc.png)
+
+I also made the biome a bit more hilly by setting Volatility1 to 1.0, VolatilityWeight1 to 1.0
+VolatilityWeight2 to 0.0.
+
+![Floating Hilly Plains](http://i.imgur.com/drIGf.png)
+
+## Other biomes
+Now we are going to bring the Forest biome back. Of course, you could also use another biome. Add Forest to the NormalBiomes in WorldConfig.ini. Set CustomHeightControl to -2500.0,-2500.0,-2500.0,-2500.0,-2500.0,-2500.0,-2500.0,-1500.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0 in ForestBiomeConfig.ini, just like you did with the plains biome. I also made the Forest biome have mountains using BiomeVolatility:0.5. You could add any other biome that you want, but remember to set CustomHeightControl to -2500.0,-2500.0,-2500.0,-2500.0,-2500.0,-2500.0,-2500.0,-1500.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0.
+
+![Final result](http://i.imgur.com/nJoKm.png)
+
+If you have any problems, you can [download the result](http://dl.dropbox.com/u/23288978/terraincontrol/skylands.zip).
+
+
+
