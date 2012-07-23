@@ -36,10 +36,10 @@ Here you can find tutorials for Terrain Control. Most of them are hosted somewhe
 * [Cave variables explained](http://dev.bukkit.org/server-mods/terrain-control/forum/38018-cave-variables-explained/) *by thedeadlytao*
 * [GenerationDepth and LandSize/Rarity Explained](http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/) *by thedeadlytao*
 * [[Some examples|Examples]]
-* How to achieve a **[[Skylands|HowTo_Skylands]]**-type map (requested)
-* How to achieve a **[[Ocean World|Tutorials-Creating-an-oceanworld]]**-type map
-* How to achieve a **[[Hell|HowTo_Hell]]**-type map (requested)
-* How to achieve a **[[Canyons|HowTo_Canyons]]**-type map (requested)
+* How to achieve a **[[Skylands|Creating-a-skyworld]]**-type map
+* How to achieve a **[[Ocean World|Creating-an-oceanworld]]**-type map
+* How to achieve a **[[Hell|Creating-a-hellworld]]**-type map (requested)
+* How to achieve a **[[Canyons|Creating-a-canyonsworld]]**-type map (requested)
 
 ## Useful Links
 
