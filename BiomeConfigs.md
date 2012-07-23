@@ -21,6 +21,12 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 `BiomeWetness:0.4`
 
+`ReplaceToBiomeName:`
+
+> ***New in [2.2.2](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-2-dev)*** Replace this biome to specified after the terrain has generated. Warning: this will cause saplings, colors, rainfall and mob spawning to work as in specified biome. For example, if you have set ReplaceToBiomeName to Jungle inside SwamplandBiomeConfig, the swamp biome will have the colors, rainfall and mobs of a jungle.
+
+> This doesn't affect the initial generation. If you set ReplaceToBiomeName to Ice Plains for a Jungle, the Jungle won't be covered with snow initially. However, snow will fall in this biome, so during the first storm, snow will cover this biome.
+
 ##Terrain Generator Variables
 `BiomeHeight:0.1`
 
@@ -87,6 +93,24 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 > Ground block of the biome. Most biomes use dirt (id=3) as ground block.
 
+`UseWorldWaterLevel:true`
+
+> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** Set this to true to use the WaterLevelMax, WaterLevelMin, WaterBlock and IceBlock of this biome (see below). Set this this to false to use the WaterLevelMax, WaterLevelMin, WaterBlock and IceBlock inside the [[WorldConfig]].
+
+`WaterLevelMax:64`
+
+`WaterLevelMin:0`
+
+> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** Set water level. Every empty block under this level will be fill water or another block from WaterBlock. Only works if UseWorldWaterLevel is set to false.
+
+`WaterBlock:9`
+
+> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** BlockId used as water in WaterLevel.
+
+`IceBlock:79`
+
+> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** BlockId used as ice.
+
 `ReplacedBlocks:None`
 
 > With this setting, you can replace some blocks. 
@@ -112,6 +136,9 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 `FoliageColor:0xffffff`
 
 ##Resources
+
+> This is the default resources queue of the forest biome.
+
     UnderGroundLake(50,60,2,5,0,50)
     Dungeon(8,100,0,128)
     Ore(DIRT,32,20,100,0,128,STONE)
@@ -126,9 +153,10 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
     UnderWaterOre(SAND,7,4,100,DIRT,GRASS)
     UnderWaterOre(CLAY,4,1,100,DIRT,CLAY)
     CustomObject()
-    Plant(RED_ROSE,4,100,0,128,GRASS,DIRT,SOIL)
-    Plant(YELLOW_FLOWER,4,100,0,128,GRASS,DIRT,SOIL)
-    Grass(LONG_GRASS,1,20,100,GRASS,DIRT)
+    Tree(10,Forest,20,BigTree,10,Tree,100)
+    Plant(RED_ROSE,2,100,0,128,GRASS,DIRT,SOIL)
+    Plant(YELLOW_FLOWER,2,100,0,128,GRASS,DIRT,SOIL)
+    Grass(LONG_GRASS,1,15,100,GRASS,DIRT)
     Plant(PUMPKIN,1,3,0,128,GRASS)
     Liquid(WATER,20,100,8,128,STONE)
     Liquid(LAVA,10,100,8,128,STONE)
