@@ -40,6 +40,7 @@ Here you can find tutorials for Terrain Control. Most of them are hosted somewhe
 * How to achieve a **[[Ocean World|Creating-an-oceanworld]]**-type map
 * How to achieve a **[[Hell|Creating-a-hellworld]]**-type map (requested)
 * How to achieve a **[[Canyons|Creating-a-canyonsworld]]**-type map (requested)
+* [[Tekkit (or other mods) and Terrain Control|Tekkit]] *by bootswithdefer*
 
 ## Useful Links
 
