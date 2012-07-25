@@ -16,12 +16,24 @@ Ore(140.6,8,5,100,0,32,STONE)
 Ore(247,7,8,100,0,64,STONE)
 ```
 
-### Block IDs
+### Redpower Block IDs
 
-* 243 - IC2 Rubber Tree Wood
-* 242 - IC2 Rubber Tree Leaves
-* 143 - Redpower Rubber Wood
+* 140 - Ruby Ore
+* 140.1 - Emerald Ore
+* 140.2 - Sapphire Ore
+* 140.3 - Silver Ore
+* 140.4 - Tin Ore (do not use with IC2)
+* 140.5 - Copper Ore (do not use with IC2)
+* 140.6 - Tungsten Ore
+* 140.7 - Nikkolite Ore
 * 141 - Redpower Rubber Leaves
+* 142 - Marble
+* 143 - Redpower Rubber Wood
+
+### IndustrialCraft2 Block IDs
+
+* 242 - IC2 Rubber Tree Leaves
+* 243 - IC2 Rubber Tree Wood
 
 ### Caveats/ToDo
 
