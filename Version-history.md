@@ -3,6 +3,18 @@ On this page you could read how the plugin expanded over time. Starting as a sin
 #<a name="wiki-tc"></a>Terrain Control
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added.
 
+##<a name="wiki-tc-2-2-3-dev"></a>2.2.3 (development version)
+
+* Update to 1.3.1 minecraft.
+* Added emerald ore to defaults.
+* Added option for pyramids.
+* Removed "disableNotchPonds" and added SmallLake resource for replace that.
+
+[Thread on forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/)
+
+[Download for singleplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2.3dev.zip
+
+[Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.3dev.jar)
 
 ##<a name="wiki-tc-2-2-2-dev"></a>2.2.2 (development version)
 
