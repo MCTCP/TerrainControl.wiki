@@ -12,7 +12,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Thread on forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/)
 
-[Download for singleplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2.3dev.zip
+[Download for singleplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2.3dev.zip)
 
 [Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.3dev.jar)
 
