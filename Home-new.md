@@ -2,8 +2,8 @@
   <tr>
     <th colspan="3">Terrain Control Wiki</th>
   </tr>
-  <tr>
-    <td colspan="2" width="600" valign="top">
+  <tr valign="top">
+    <td colspan="2">
 Terrain Control grants you ultimate control over your Minecraft world's terrain and the objects which populate it, from diamond-crusted depths to snow-capped mountains. It is a fork of R-T-B's <a href="http://www.minecraftforum.net/topic/313991-phoenixterrainmod/">PhoenixTerrainMod</a>, which itself is a successor to Bucyruss' <a href="http://www.minecraftforum.net/topic/71565-biometerrain-mod/">BiomeTerrainMod</a> (<a href="http://code.google.com/p/biometerrainmod/">view on Google code</a>). Terrain Control is maintained by <a href="http://dev.bukkit.org/profiles/Khoorn/">Khoorn</a> (known as <a href="https://github.com/Wickth">Wickth</a> on GitHub).
 
 With Terrain Control, you can:
@@ -17,26 +17,24 @@ With Terrain Control, you can:
   <li>Revert to Minecraft 1.7's terrain generator to continue expanding your legacy worlds</li>
 </ul>
     </td>
-    <td>
+    <td width="200">
 <h3>Download</h3>
 Installation instructions<br />
 <a href="https://github.com/Wickth/TerrainControl/wiki/Version-history">Version history</a>
 
 <h4>Stable versions:</h4>
 
-2.1.8 for singleplayer 1.2.5
-<br />
-2.1.8 for multiplayer 1.2.5
+<a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v2.1.8.zip">2.1.8 for singleplayer 1.2.5</a><br />
+<a href="http://dev.bukkit.org/server-mods/terrain-control/files/12-terrain-control-v2-1-8/">2.1.8 for multiplayer 1.2.5</a>
 
 <h4>Development versions:</h4>
 
-2.2.3 for singleplayer 1.3.1
-<br />
-2.2.3 for multiplayer 1.3.1
+<a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2.3dev.zip">2.2.3 for singleplayer 1.3.1</a><br />
+<a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.3dev.jar">2.2.3 for multiplayer 1.3.1</a>
 
     </td>
   </tr>
-  <tr>
+  <tr valign="top">
     <td>
 <h3>Useful links</h3>
 <a href="http://dev.bukkit.org/server-mods/terrain-control/">Terrain Control's home on BukkitDev</a><br />
