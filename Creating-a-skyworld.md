@@ -1,12 +1,12 @@
-In this tutorial, I will explain how to make a Skylands world.
+This tutorial will explain how to make a Skylands world. CustomHeightControl is used to remove most of the ground. A number of other features also has to be disabled, like the bedrock and the underground mineshafts.
 
 ## Making a plains world
-For simplicity, we are going to remove all biomes except Plains. Later in this tutorial we will bring some of them back. Open the [[WorldConfig.ini file|WorldConfig]]. Set LandRarity to 100 to get rid of the Oceans and set IceRarity to 1 to get rid of the ice. Remove all IsleBiomes and remove all BorderBiomes. Remove also all NormalBiomes except Plains. Set RiversEnabled to false. Make sure that you have a world with only Plains. (Don't forget to delete the previous world every time you make changes to the config files!)
+For simplicity, we are going to remove all biomes except Plains. Later in this tutorial we will bring some of them back. Open the [[WorldConfig.ini file|WorldConfig]]. Set LandRarity to 100 to get rid of the Oceans and set IceRarity to 1 to get rid of the ice. Remove all IsleBiomes and remove all BorderBiomes. Remove also all NormalBiomes except Plains. Set RiversEnabled to false. Test the world to make sure that you have a world with only Plains. (Don't forget to delete the previous world region files every time you make changes to the config files!)
 
 ![Plains](http://i.imgur.com/Qmzi2.png)
 
 ## Remove the ground
-Now we are going to remove most of the ground. Set (in WorldConfig.ini) DisableBedrock to true to remove the bedrock layers. Set WaterLevelMax to 0 to get rid of the water. Disable the strongholds and mineshafts using StrongholdsEnabled:false and MineshaftsEnabled:true, otherwise we would get strange floating stuctures.
+Now we are going to remove most of the ground. Set (in WorldConfig.ini) DisableBedrock to true to remove the bedrock layers. Set WaterLevelMax to 0 to get rid of the water. (The small ponds in the resource queue still generate. Feel free to remove them.) Disable the strongholds and mineshafts using StrongholdsEnabled:false and MineshaftsEnabled:false, otherwise we would get strange floating stuctures.
 
 Go to the PlainsBiomeConfig.ini and set CustomHeightControl to -2500.0,-2500.0,-2500.0,-2500.0,-2500.0,-2500.0,-2500.0,-1500.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0. This removes all blocks below y=64. Now we have a floating plains biome.
 
