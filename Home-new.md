@@ -1,6 +1,6 @@
 <table>
-  <tr>
-    <th colspan="3">Terrain Control Wiki</th>
+  <tr valign="top">
+    <td halign="center" colspan="3">Terrain Control Wiki</td>
   </tr>
   <tr valign="top">
     <td colspan="2">
@@ -37,18 +37,42 @@ Installation instructions<br />
   <tr valign="top">
     <td>
 <h3>Useful links</h3>
-<a href="http://dev.bukkit.org/server-mods/terrain-control/">Terrain Control's home on BukkitDev</a><br />
-<a href="http://dev.bukkit.org/server-mods/terrain-control/forum/">Forum on BukkitDev</a><br />
-<a href="https://github.com/Wickth/TerrainControl">Source code on GitHub</a><br />
-<a href="https://github.com/Wickth/TerrainControl/issues">Issue tracker on GitHub</a><br />
-<a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/">Known issues+workarounds on BukkitDev</a><br />
-<a href="http://us7.chatzy.com/87388628496904">A chatroom</a>, made by <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/39493-terrain-control-live-chatroom/#p1">cukli</a><br />
+<ul>
+  <li><strong><a href="http://dev.bukkit.org/server-mods/terrain-control/">Terrain Control's home</a></strong> on BukkitDev</li>
+  <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/">Forum</a> on BukkitDev</li>
+  <li><a href="https://github.com/Wickth/TerrainControl">Source code</a> on GitHub</li>
+  <li><a href="https://github.com/Wickth/TerrainControl/issues">Issue tracker</a> on GitHub</li>
+  <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/">Known issues+workarounds</a> on BukkitDev</li>
+  <li>A <a href="http://us7.chatzy.com/87388628496904">chatroom</a>, made by <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/39493-terrain-control-live-chatroom/#p1">cukli</a></li>
+</ul>
     </td>
     <td>
 <h3>Tutorials</h3>
+<ul>
+  <li><a href="http://kartwork.de/annocraft2165/html/tutorial.html">General tutorial</a> <em>by mysource</em></li>
+  <li><a href="http://kartwork.de/tutorial/">Effect of the seed on a map and working with higher (y&gt;128) worlds</a> <em>by mysource</em></li>
+  <li><a href="http://kartwork.de/tutorial/html/world_styles.html">How to achieve certain world styles</a> <em>by mysource</em></li>
+  <li><a href="http://kartwork.de/tutorial/html/map_by_image.html">How to create a map by image</a> <em>by mysource</em></li>
+  <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation/">How Terrain Control's layer system works</a> <em>by Khoorn</em></li>
+  <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38018-cave-variables-explained/">Cave variables explained</a> <em>by thedeadlytao</em></li>
+  <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/">GenerationDepth and LandSize/Rarity Explained</a> <em>by thedeadlytao</em></li>
+  <li><a class="internal present" href="/Wickth/TerrainControl/wiki/Examples">Some examples</a></li>
+  <li>How to achieve a <strong><a href="/Wickth/TerrainControl/wiki/Creating-a-skyworld">Skylands</a></strong>-type map</li>
+  <li>How to achieve a <strong><a href="/Wickth/TerrainControl/wiki/Creating-an-oceanworld">Ocean World</a></strong>-type map</li>
+  <li>How to achieve a <strong><a class="internal absent" href="/Wickth/TerrainControl/wiki/Creating-a-hellworld">Hell</a></strong>-type map (requested)</li>
+  <li>How to achieve a <strong><a class="internal absent" href="/Wickth/TerrainControl/wiki/Creating-a-canyonsworld">Canyons</a></strong>-type map (requested)</li>
+  <li><a class="internal present" href="/Wickth/TerrainControl/wiki/Tekkit">Tekkit (or other mods) and Terrain Control</a> <em>by bootswithdefer</em></li>
+</ul>
     </td>
     <td>
 <h3>Configuration files</h3>
+<ul>
+  <li><a href="https://github.com/Wickth/TerrainControl/wiki/WorldConfig">WorldConfig</a></li>
+  <li><a href="https://github.com/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a></li>
+  <li><a href="https://github.com/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a></li>
+</ul>
     </td>
   </tr>
 </table>
+
+<div align="right"><small><em>Want to help? See the <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/40856-terrain-control-wiki-remake/">wiki thread</a> on the forums!</em></small></div>
