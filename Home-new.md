@@ -1,6 +1,6 @@
 <table>
   <tr valign="top">
-    <td halign="center" colspan="3">Terrain Control Wiki</td>
+    <th align="center" colspan="3"><font size="4">Terrain Control Wiki</font></th>
   </tr>
   <tr valign="top">
     <td colspan="2">
@@ -19,8 +19,8 @@ With Terrain Control, you can:
     </td>
     <td width="200">
 <h3>Download</h3>
-Installation instructions<br />
-<a href="https://github.com/Wickth/TerrainControl/wiki/Version-history">Version history</a>
+<a href="Installation-instructions">Installation instructions</a><br />
+<a href="Version-history">Version history</a>
 
 <h4>Stable versions:</h4>
 
