@@ -13,7 +13,7 @@ With Terrain Control, you can:
   <li>Control global and per-biome terrain parameters</li>
   <li>Tweak settings for Minecraft's built-in biomes and your own custom biomes</li>
   <li>Fine-tune resource distribution to your taste</li>
-  <li>Enable or disable Minecraft's villages, strongholds and abandoned mines</li>
+  <li>Enable or disable Minecraft's villages, strongholds, pyramids and abandoned mines</li>
   <li>Revert to Minecraft 1.7's terrain generator to continue expanding your legacy worlds</li>
 </ul>
     </td>
