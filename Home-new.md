@@ -16,6 +16,7 @@ With Terrain Control, you can:
   <li>Enable or disable Minecraft's villages, strongholds, pyramids and abandoned mines</li>
   <li>Revert to Minecraft 1.7's terrain generator to continue expanding your legacy worlds</li>
 </ul>
+To learn more, check out <a href="Features"><strong>all of Terrain Control's features</strong></a>!
     </td>
     <td width="200">
 <h3>Download</h3>
