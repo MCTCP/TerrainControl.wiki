@@ -64,13 +64,13 @@ On the following page the settings of this file will each be explained in detail
 
 `IceRarity:90`
 
-> Ice areas rarity from 100 to 1. Comparing IceRarity:90 with IceRarity:97 gives this result:
+> Ice areas rarity from 100 to 1. This setting controls the rarity of the IceBiomes. It doesn't control the NormalBiomes that have a low temperature, like Taiga in the default settings. Comparing IceRarity:90 with IceRarity:97 gives this result:
 
 ![Comparing...](http://i.imgur.com/5CFVQ.png)
 
 `IceSize:3`
 
-> Ice area size from 0 to GenerationDepth. Making IceSize smaller will make the size of the areas where the IceBiomes spawn larger, but rarer:
+> Ice area size from 0 to GenerationDepth. Making IceSize smaller will make the size of the areas where the IceBiomes spawn larger, but rarer. It doesn't control the NormalBiomes that have a low temperature, like Taiga in the default settings. Comparing IceSize:3 with IceSize:1 gives this result:
 
 ![Comparing...](http://i.imgur.com/I5Dbm.png)
 
