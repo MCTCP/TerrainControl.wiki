@@ -1,52 +1,79 @@
-**Terrain Control** is a flexible world generator for [Bukkit](http://bukkit.org/). It is a Bukkit-oriented fork of R-T-B's [PhoenixTerrainMod](http://www.minecraftforum.net/topic/313991-phoenixterrainmod/), which itself is a successor to Bucyruss' [BiomeTerrainMod](http://www.minecraftforum.net/topic/71565-biometerrain-mod/) ([view on Google code](http://code.google.com/p/biometerrainmod/)). Terrain Control is maintained by [Khoorn](http://dev.bukkit.org/profiles/Khoorn/) (known as [Wickth](https://github.com/Wickth) on GitHub).
+<table>
+  <tr valign="top">
+    <th align="center" colspan="3"><font size="4">Terrain Control Wiki</font></th>
+  </tr>
+  <tr valign="top">
+    <td colspan="2">
+Terrain Control grants you ultimate control over your Minecraft world's terrain and the objects which populate it, from diamond-crusted depths to snow-capped mountains. It is a fork of R-T-B's <a href="http://www.minecraftforum.net/topic/313991-phoenixterrainmod/">PhoenixTerrainMod</a>, which itself is a successor to Bucyruss' <a href="http://www.minecraftforum.net/topic/71565-biometerrain-mod/">BiomeTerrainMod</a> (<a href="http://code.google.com/p/biometerrainmod/">view on Google code</a>). Terrain Control is maintained by <a href="http://dev.bukkit.org/profiles/Khoorn/">Khoorn</a> (known as <a href="https://github.com/Wickth">Wickth</a> on GitHub).
 
-## Overview
+With Terrain Control, you can:
 
-Terrain Control grants you ultimate control over your Minecraft world's terrain and the objects which populate it, from diamond-crusted depths to snow-capped mountains. With Terrain Control, you can:
+<ul>
+  <li>Adjust the ratio of land to ocean and the size of continents</li>
+  <li>Control global and per-biome terrain parameters</li>
+  <li>Tweak settings for Minecraft's built-in biomes and your own custom biomes</li>
+  <li>Fine-tune resource distribution to your taste</li>
+  <li>Enable or disable Minecraft's villages, strongholds, pyramids and abandoned mines</li>
+  <li>Revert to Minecraft 1.7's terrain generator to continue expanding your legacy worlds</li>
+</ul>
+To learn more, check out <a href="Features"><strong>all of Terrain Control's features</strong></a>!
+    </td>
+    <td width="200">
+<h3>Download</h3>
+<a href="Installation-instructions">Installation instructions</a><br />
+<a href="Version-history">Version history</a>
 
-* Adjust the **ratio of land to ocean** and the **size of continents**
-* Control **global and per-biome terrain parameters**
-* Tweak settings for Minecraft's built-in biomes and **your own custom biomes**
-* Fine-tune **resource distribution** to your taste
-* Enable or disable Minecraft's villages, strongholds and abandoned mines
-* Revert to Minecraft 1.7's terrain generator to continue expanding your legacy worlds
+<h4>Stable versions:</h4>
 
-To learn more, check out **[[all of Terrain Control's features|Features]]!**
+<a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v2.1.8.zip">2.1.8 for singleplayer 1.2.5</a><br />
+<a href="http://dev.bukkit.org/server-mods/terrain-control/files/12-terrain-control-v2-1-8/">2.1.8 for multiplayer 1.2.5</a>
 
-## Learn
+<h4>Development versions:</h4>
 
-Want to learn how to craft your own world? Check out the following resources to get a handle on Terrain Control's configuration.
+<a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2.3dev.zip">2.2.3 for singleplayer 1.3.1</a><br />
+<a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.3dev.jar">2.2.3 for multiplayer 1.3.1</a>
 
-### The configuration files explained
-The TerrainControl plugin works with a number of different txt files to store settings. The current setup allows for the separate configuration and addition of biomes as well as custom objects to be generated with the world. The world generation can be customized as well which happens in a separate file entirely. 
-Here follows an overview over the different files used to customize the TerrainControl plugin.
+    </td>
+  </tr>
+  <tr valign="top">
+    <td>
+<h3>Useful links</h3>
+<ul>
+  <li><strong><a href="http://dev.bukkit.org/server-mods/terrain-control/">Terrain Control's home</a></strong> on BukkitDev</li>
+  <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/">Forum</a> on BukkitDev</li>
+  <li><a href="https://github.com/Wickth/TerrainControl">Source code</a> on GitHub</li>
+  <li><a href="https://github.com/Wickth/TerrainControl/issues">Issue tracker</a> on GitHub</li>
+  <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/">Known issues+workarounds</a> on BukkitDev</li>
+  <li>A <a href="http://us7.chatzy.com/87388628496904">chatroom</a>, made by <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/39493-terrain-control-live-chatroom/#p1">cukli</a></li>
+</ul>
+    </td>
+    <td>
+<h3>Tutorials</h3>
+<ul>
+  <li><a href="http://kartwork.de/annocraft2165/html/tutorial.html">General tutorial</a> <em>by mysource</em></li>
+  <li><a href="http://kartwork.de/tutorial/">Effect of the seed on a map and working with higher (y&gt;128) worlds</a> <em>by mysource</em></li>
+  <li><a href="http://kartwork.de/tutorial/html/world_styles.html">How to achieve certain world styles</a> <em>by mysource</em></li>
+  <li><a href="http://kartwork.de/tutorial/html/map_by_image.html">How to create a map by image</a> <em>by mysource</em></li>
+  <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation/">How Terrain Control's layer system works</a> <em>by Khoorn</em></li>
+  <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38018-cave-variables-explained/">Cave variables explained</a> <em>by thedeadlytao</em></li>
+  <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/">GenerationDepth and LandSize/Rarity Explained</a> <em>by thedeadlytao</em></li>
+  <li><a class="internal present" href="/Wickth/TerrainControl/wiki/Examples">Some examples</a></li>
+  <li>How to achieve a <strong><a href="/Wickth/TerrainControl/wiki/Creating-a-skyworld">Skylands</a></strong>-type map</li>
+  <li>How to achieve a <strong><a href="/Wickth/TerrainControl/wiki/Creating-an-oceanworld">Ocean World</a></strong>-type map</li>
+  <li>How to achieve a <strong><a class="internal absent" href="/Wickth/TerrainControl/wiki/Creating-a-hellworld">Hell</a></strong>-type map (requested)</li>
+  <li>How to achieve a <strong><a class="internal absent" href="/Wickth/TerrainControl/wiki/Creating-a-canyonsworld">Canyons</a></strong>-type map (requested)</li>
+  <li><a class="internal present" href="/Wickth/TerrainControl/wiki/Tekkit">Tekkit (or other mods) and Terrain Control</a> <em>by bootswithdefer</em></li>
+</ul>
+    </td>
+    <td>
+<h3>Configuration files</h3>
+<ul>
+  <li><a href="https://github.com/Wickth/TerrainControl/wiki/WorldConfig">WorldConfig</a></li>
+  <li><a href="https://github.com/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a></li>
+  <li><a href="https://github.com/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a></li>
+</ul>
+    </td>
+  </tr>
+</table>
 
-* Customize existing and add new biomes to TerrainControl via the **[[BiomeConfigs]]**.
-* Add and remove custom objects from the world generation via the **[[BO2 Objects]]**.
-* Customize your world generation via the **[[WorldConfig]]**.
-
-### Tutorials
-Here you can find tutorials for Terrain Control. Most of them are hosted somewhere else and not on this wiki. If you have made a tutorial, please add it here.
-
-* [General tutorial](http://kartwork.de/annocraft2165/html/tutorial.html) *by mysource*
-* [Effect of the seed on a map and working with higher (y>128) worlds](http://kartwork.de/tutorial/) *by mysource*
-* [How to achieve certain world styles](http://kartwork.de/tutorial/html/world_styles.html) *by mysource*
-* [How to create a map by image](http://kartwork.de/tutorial/html/map_by_image.html) *by mysource*
-* [How Terrain Control's layer system works](http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation/) *by Khoorn*
-* [Cave variables explained](http://dev.bukkit.org/server-mods/terrain-control/forum/38018-cave-variables-explained/) *by thedeadlytao*
-* [GenerationDepth and LandSize/Rarity Explained](http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/) *by thedeadlytao*
-* [[Some examples|Examples]]
-* How to achieve a **[[Skylands|Creating-a-skyworld]]**-type map
-* How to achieve a **[[Ocean World|Creating-an-oceanworld]]**-type map
-* How to achieve a **[[Hell|Creating-a-hellworld]]**-type map (requested)
-* How to achieve a **[[Canyons|Creating-a-canyonsworld]]**-type map (requested)
-* [[Tekkit (or other mods) and Terrain Control|Tekkit]] *by bootswithdefer*
-
-## Useful Links
-
-* **[Terrain Control's home](http://dev.bukkit.org/server-mods/terrain-control/)** on BukkitDev
-* [Forum](http://dev.bukkit.org/server-mods/terrain-control/forum/) on BukkitDev
-* [Source code](https://github.com/Wickth/TerrainControl) on GitHub
-* [Issue tracker](https://github.com/Wickth/TerrainControl/issues) on GitHub
-* [Known issues+workarounds](http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/) on BukkitDev
-* A [chatroom](http://us7.chatzy.com/87388628496904), made by [cukli](http://dev.bukkit.org/server-mods/terrain-control/forum/39493-terrain-control-live-chatroom/#p1)
+<div align="right"><small><em>Want to help? See the <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/40856-terrain-control-wiki-remake/">wiki thread</a> on the forums!</em></small></div>
