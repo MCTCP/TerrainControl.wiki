@@ -16,12 +16,12 @@ With Terrain Control, you can:
   <li>Enable or disable Minecraft's villages, strongholds, pyramids and abandoned mines</li>
   <li>Revert to Minecraft 1.7's terrain generator to continue expanding your legacy worlds</li>
 </ul>
-To learn more, check out <a href="Features"><strong>all of Terrain Control's features</strong></a>!
+To learn more, check out <a href="wiki/Features"><strong>all of Terrain Control's features</strong></a>!
     </td>
     <td width="200">
 <h3>Download</h3>
-<a href="Installation-instructions">Installation instructions</a><br />
-<a href="Version-history">Version history</a>
+<a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation instructions</a><br />
+<a href="/Wickth/TerrainControl/wiki/Version-history">Version history</a>
 
 <h4>Stable versions:</h4>
 
@@ -68,9 +68,9 @@ To learn more, check out <a href="Features"><strong>all of Terrain Control's fea
     <td>
 <h3>Configuration files</h3>
 <ul>
-  <li><a href="https://github.com/Wickth/TerrainControl/wiki/WorldConfig">WorldConfig</a></li>
-  <li><a href="https://github.com/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a></li>
-  <li><a href="https://github.com/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a></li>
+  <li><a href="/Wickth/TerrainControl/wiki/WorldConfig">WorldConfig</a></li>
+  <li><a href="/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a></li>
+  <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a></li>
 </ul>
     </td>
   </tr>
