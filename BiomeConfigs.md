@@ -25,7 +25,7 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 > ***New in [2.2.2](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-2-dev)*** Replace this biome to specified after the terrain has generated. Warning: this will cause saplings, colors, rainfall and mob spawning to work as in specified biome. For example, if you have set ReplaceToBiomeName to Jungle inside SwamplandBiomeConfig, the swamp biome will have the colors, rainfall and mobs of a jungle.
 
-> This doesn't affect the initial generation. If you set ReplaceToBiomeName to Ice Plains for a Jungle, the Jungle won't be covered with snow initially. However, snow will fall in this biome, so during the first storm, snow will cover this biome.
+> This doesn't affect the initial generation. If you set ReplaceToBiomeName to Ice Plains for a Jungle, the Jungle won't be covered with snow initially. However, during storms snow will fall in this biome, so during the first storm, snow will cover this biome.
 
 ##Terrain Generator Variables
 `BiomeHeight:0.1`
@@ -34,7 +34,7 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 ![Comparing...](http://i.imgur.com/ffpQY.png)
 
-> -2.0 is currently (last checked in 2.1.8) bugged: only the bedrock generates.
+> -2.0 is currently (last checked in 2.1.8) bugged: only the water and the bedrock generates.
 
 ![Biome Height Bug](http://i.imgur.com/dNZuZ.png)
 
@@ -70,7 +70,7 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 `DisableBiomeHeight:false`
 
-> Disables all noises except Volatility1 and Volatility2. Disables default block chance from height: normally lower areas are filled with stone and higher areas are air. If you set this to true, you will get a Nether/Skylands-like world.
+> Disables all noises except Volatility1 and Volatility2. Disables default block chance from height: normally lower areas are filled with stone and higher areas are air. If you set this to true, you will get a Nether/Skylands-like world (depending on the values used in CustomHeightControl).
 
 `CustomHeightControl:0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0`
 
@@ -123,17 +123,25 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 > ***Removed as of [2.2.3](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-3-dev). Use the SmallLake resource in the resource queue.*** Set this to true to disable [this](http://www.minecraftwiki.net/wiki/Generated_Structures#Lakes) kind of lakes.
 
 ##Biome visual settings
-> Warning: these settings will only work for clients with the single player version of TerrainControl installed!
+> Warning: these settings will only work for clients with the single player version of Terrain Control installed!
 
-> These colors are hexadecimal colors. [Here](http://www.computerhope.com/htmcolor.htm) you could find a lot of possible values, but remember that you have to replace the # with 0x (so #7ba5ff is 0x7ba5ff).
+> These colors are hexadecimal colors. The first two digits are the red component (from 00 to ff), the third and fourth digit are the green component and the last two digits are the blue component. [Here](http://www.computerhope.com/htmcolor.htm) you could find a lot of possible values, but remember that you have to replace the # with 0x (so #7ba5ff is 0x7ba5ff). Most of these values are multipliers, so that the color you choose gets multiplied with the default color.
 
 `SkyColor:0x7ba5ff` 
 
+> Color for the sky.
+
 `WaterColor:0xffffff`
+
+> Color multiplier for the water.
 
 `GrassColor:0xffffff`
 
+> Color multiplier for the grass blocks. Note that the initial color (without the multiplier) is dependant on the BiomeTemperature and BiomeWetness values.
+
 `FoliageColor:0xffffff`
+
+> Color multiplier for the leaves and the tall grass. Note that the initial color (without the multiplier) is dependant on the BiomeTemperature and BiomeWetness values.
 
 ##Resources
 
@@ -165,7 +173,7 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 > Here all possible resources are explained.
 
-> Most options share the same arguments. `Block` is the block name or id that should generate. `BlockData` is the block data of that block. For block ids and block data, see [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values). `Frequency` is how many times Terrain Control tries to place that resource per chunk. `Rarity` is how many change each attempt has. `MinAltitude` and `MaxAltitude` are the minimum and maximum y-coordinate where the resource should generate. `BlockSource` is the block which the resource needs to generate. For example, ores are generated inside stone, and tall gras is generated on top of grass and dirt.
+> Most options share the same arguments. `Block` is the block name or id that should generate. `BlockData` is the block data of that block. For block ids and block data, see [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values). `Frequency` is how many times Terrain Control tries to place that resource per chunk. `Rarity` is how many change each attempt has. `MinAltitude` and `MaxAltitude` are the minimum and maximum y-coordinate where the resource should generate. `BlockSource` is the block which the resource needs to generate. For example, ores are generated inside stone, and tall gras is generated on top of grass or dirt.
 
 `SmallLake(Block[.BlockData],Frequency,Rarity,MinAltitude,MaxAltitude)`
 
