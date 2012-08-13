@@ -34,6 +34,7 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
       <h3>Tutorials</h3>
 <ul>
 <li><a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation guide</a></li>
+<li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a></li>
 <li><a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image">How to create a world from an image</a> - <em>Beginners</em></li>
 <li><a href="/Wickth/TerrainControl/wiki/Creating-a-randomly-generated-world">How to create a randomly generated world</a> - <em>Intermediate</em></li>
 <li><a href="https://github.com/Wickth/TerrainControl/wiki/Customizing-biomes">How to customize biomes</a> - <em>Advanced</em></li>
