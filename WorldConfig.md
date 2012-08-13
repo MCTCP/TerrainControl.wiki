@@ -200,11 +200,19 @@ On the following page the settings of this file will each be explained in detail
 > BlockId used as bedrock. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for possible values.
 
 ### Map Objects
+> Generate-structures in the server.properties file is ignored by Terrain Control. Use these settings instead.
+
 `StrongholdsEnabled:true`
 
 `VillagesEnabled:true`
 
 `MineshaftsEnabled:true`
+
+`PyramidsEnabled:true`
+
+`NetherFortressEnabled:false`
+
+> Can generate even in the overworld if you set this to true.
 
 ### World visual settings
 > Warning: values in this section will work only for clients with single player version of TerrainControl
