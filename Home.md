@@ -18,7 +18,7 @@ With Terrain Control, you can:
 </ul>
 To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>all of Terrain Control's features</strong></a>!
     </td>
-    <td width="200">
+    <td width="300">
 <h3>Download</h3>
 <a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation instructions</a><br />
 <a href="/Wickth/TerrainControl/wiki/Version-history">Version history</a>
@@ -70,7 +70,7 @@ Configuration files</h3>
   <li><a class="internal present" href="/Wickth/TerrainControl/wiki/Tekkit">Tekkit (or other mods) and Terrain Control</a> <em>by bootswithdefer</em></li>
 </ul>
     </td>
-    <td width="300" colspan="1">
+    <td colspan="1">
 <h3>Useful links</h3>
 <ul>
   <li><strong><a href="http://dev.bukkit.org/server-mods/terrain-control/">Terrain Control's home</a></strong> on BukkitDev</li>
