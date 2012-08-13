@@ -34,10 +34,10 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
       <h3>Tutorials</h3>
 <ul>
 <li><a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation guide</a></li>
-<li>How to create a basic world from image - <em>Beginners</em></li>
-<li>How to create a basic randomly generated world - <em>Intermediate</em></li>
-<li>How to customize biomes - <em>Advanced</em></li>
-<li>BOB Objects - <em>Advanced</em></li>
+<li><a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image">How to create a world from an image</a> - <em>Beginners</em></li>
+<li><a href="">How to create a randomly generated world</a> - <em>Intermediate</em></li>
+<li><a href="">How to customize biomes</a> - <em>Advanced</em></li>
+<li><a href="">BOB Objects</a> - <em>Advanced</em></li>
 </ul>
     </td>
 <td colspan="1">
