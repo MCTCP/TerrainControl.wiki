@@ -3,23 +3,41 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 `BiomeSize:4`
 
->Size of the biome.
+> Size of the biome.
 
 `BiomeRarity:100`
 
 `BiomeColor:0x999900`
 
+> This is the internal color (hexadecimal) for this biome. It doesn't appear anywhere in your world. It is used for two thing:
+
+> * The color in the map created by `/tc map`.
+
+> * If you are generating the biomes by image, this color must **exactly** match this value. Note: most image editors display hexadecimal colors as #****** instead of 0x******.
+
 `BiomeRivers:true`
+
+> Set this to false to disable rivers flowing through this biome.
 
 `IsleInBiome:`
 
+> If, and only if, this biome is added as an isle in the WorldConfig.ini, this setting determines in which biome this biome should spawn. If this is left empty, this biome won't spawn.
+
 `BiomeIsBorder:`
+
+> If, and only if, this biome is added as a border biome in the WorldConfig.ini, this setting determines next to which biome this biome should spawn. If this is left empty, this biome won't spawn.
 
 `NotBorderNear:`
 
+> If, and only if, this biome is added as a border biome in the WorldConfig.ini, this setting determines next to which biome this biome should **not** spawn.
+
 `BiomeTemperature:0.8`
 
+> Biome temperature from 0.0 to 1.0.
+
 `BiomeWetness:0.4`
+
+> Biome wetness from 0.0 to 1.0.
 
 `ReplaceToBiomeName:`
 
@@ -37,6 +55,8 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 > -2.0 is currently (last checked in 2.1.8) bugged: only the water and the bedrock generates.
 
 ![Biome Height Bug](http://i.imgur.com/dNZuZ.png)
+
+> Here you can see that the desert doesn't generate when it's BiomeHeight is set to -2.
 
 `BiomeVolatility:0.3`
 
@@ -101,15 +121,15 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 `WaterLevelMin:0`
 
-> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** Set water level. Every empty block under this level will be fill water or another block from WaterBlock. Only works if UseWorldWaterLevel is set to false.
+> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** Set water level. Every empty block between these levels will be filled with the block from WaterBlock. Only works if UseWorldWaterLevel is set to false.
 
 `WaterBlock:9`
 
-> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** BlockId used as water in WaterLevel.
+> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** BlockId used as water in WaterLevel. Only works if UseWorldWaterLevel is set to false.
 
 `IceBlock:79`
 
-> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** BlockId used as ice.
+> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** BlockId used as ice. Only works if UseWorldWaterLevel is set to false.
 
 `ReplacedBlocks:None`
 
@@ -120,7 +140,7 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 `disableNotchPonds:false`
 
-> ***Removed as of [2.2.3](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-3-dev). Use the SmallLake resource in the resource queue.*** Set this to true to disable [this](http://www.minecraftwiki.net/wiki/Generated_Structures#Lakes) kind of lakes.
+> ***Removed as of [2.2.3](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-3-dev). Use the SmallLake resource in the resource queue.*** Previously: set this to true to disable [this](http://www.minecraftwiki.net/wiki/Generated_Structures#Lakes) kind of lakes.
 
 ##Biome visual settings
 > Warning: these settings will only work for clients with the single player version of Terrain Control installed!
@@ -211,7 +231,7 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 > Generates a plant.
 
-`Grass(Block,BlockData,Frequency,Rarity,BlockSource[,BlockSource2,BlockSource3.....])
+`Grass(Block,BlockData,Frequency,Rarity,BlockSource[,BlockSource2,BlockSource3.....])`
 
 > Generates grass.
 
@@ -229,7 +249,7 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 ##Mob spawning
 
-> These settings only work for custom biomes! [(source)](http://dev.bukkit.org/server-mods/terrain-control/forum/39843-need-help-spawning-giants-mobs/#p3)
+> These settings only work for custom biomes. That's why as of [2.2.4](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-4) these settings don't appear for non-custom biomes.
 
 `spawnMonstersAddDefaults:true`
 
