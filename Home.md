@@ -27,25 +27,33 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
 <a href="http://dev.bukkit.org/server-mods/terrain-control/files/13-terrain-control-v2-2-4/">2.2.4 for multiplayer 1.3.1</a>
 <h4>Dev versions</h4>
 <em>None at the moment.</em>
-
     </td>
   </tr>
   <tr valign="top">
-    <td>
-<h3>Useful links</h3>
+    <td colspan="2">
+      <h3>Tutorials</h3>
 <ul>
-  <li><strong><a href="http://dev.bukkit.org/server-mods/terrain-control/">Terrain Control's home</a></strong> on BukkitDev</li>
-   <li><strong><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/40091-terrain-control-user-interface/">Terrain Control User Interface Thread</a></strong></li>
-  <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/">Forum</a> on BukkitDev</li>
-  <li><a href="https://github.com/Wickth/TerrainControl">Source code</a> on GitHub</li>
-
-  <li><a href="https://github.com/Wickth/TerrainControl/issues">Issue tracker</a> on GitHub</li>
-  <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/">Known issues+workarounds</a> on BukkitDev</li>
-  <li>A <a href="http://us7.chatzy.com/87388628496904">chatroom</a>, made by <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/39493-terrain-control-live-chatroom/#p1">cukli</a></li>
+<li>Installation guide</li>
+<li>How to create a basic world from image - <em>Beginners</em></li>
+<li>How to create a basic randomly generated world - <em>Intermediate</em></li>
+<li>How to customize biomes - <em>Advanced</em></li>
+<li>BOB Objects - <em>Advanced</em></li>
 </ul>
     </td>
-    <td>
-<h3>Tutorials</h3>
+<td colspan="1">
+<h3>Detailed information 
+about 
+Configuration files</h3>
+<ul>
+  <li><a href="/Wickth/TerrainControl/wiki/WorldConfig">WorldConfig</a></li>
+  <li><a href="/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a></li>
+  <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a></li>
+</ul>
+</td>
+  </tr>
+  <tr valign="top">
+    <td colspan="2">
+<h3>More Tutorials (external links)</h3>
 <ul>
   <li><a href="http://kartwork.de/annocraft2165/html/tutorial.html">General tutorial</a> <em>by mysource</em></li>
   <li><a href="http://kartwork.de/tutorial/">Effect of the seed on a map and working with higher (y&gt;128) worlds</a> <em>by mysource</em></li>
@@ -62,14 +70,20 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
   <li><a class="internal present" href="/Wickth/TerrainControl/wiki/Tekkit">Tekkit (or other mods) and Terrain Control</a> <em>by bootswithdefer</em></li>
 </ul>
     </td>
-    <td>
-<h3>Configuration files</h3>
+    <td width="300" colspan="1">
+<h3>Useful links</h3>
 <ul>
-  <li><a href="/Wickth/TerrainControl/wiki/WorldConfig">WorldConfig</a></li>
-  <li><a href="/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a></li>
-  <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a></li>
+  <li><strong><a href="http://dev.bukkit.org/server-mods/terrain-control/">Terrain Control's home</a></strong> on BukkitDev</li>
+   <li><strong><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/40091-terrain-control-user-interface/">Terrain Control User Interface Thread</a></strong></li>
+  <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/">Forum</a> on BukkitDev</li>
+  <li><a href="https://github.com/Wickth/TerrainControl">Source code</a> on GitHub</li>
+
+  <li><a href="https://github.com/Wickth/TerrainControl/issues">Issue tracker</a> on GitHub</li>
+  <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/">Known issues+workarounds</a> on BukkitDev</li>
+  <li>A <a href="http://us7.chatzy.com/87388628496904">chatroom</a>, made by <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/39493-terrain-control-live-chatroom/#p1">cukli</a></li>
 </ul>
     </td>
+
   </tr>
 </table>
 
