@@ -36,8 +36,12 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
 <li><a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation guide</a></li>
 <li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a></li>
 <li><a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image">How to create a world from an image</a> - <em>Beginners</em></li>
-<li><a href="/Wickth/TerrainControl/wiki/Creating-a-randomly-generated-world">How to create a randomly generated world</a> - <em>Intermediate</em></li>
-<li><a href="https://github.com/Wickth/TerrainControl/wiki/Customizing-biomes">How to customize biomes</a> - <em>Advanced</em></li>
+<li><a href="/Wickth/TerrainControl/wiki/Creating-a-randomly-generated-world">How to create a basic randomly generated world</a> - <em>Intermediate</em></li>
+<li><a href="">Basic world customization</a> - <em>Intermediate</em></li>
+<li><a href="https://github.com/Wickth/TerrainControl/wiki/Customizing-biomes">Basic biomes cutomization</a> - <em>intermadiate</em></li>
+<li><a href="">Advanced world customization</a> - <em>Advanced</em></li>
+<li><a href="">Advanced biomes customization</a> - <em>Advanced</em></li>
+<li><a href="">Cave Variables</a> - <em>Advanced</em></li>
 <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a> - <em>Advanced</em></li>
 </ul>
     </td>
