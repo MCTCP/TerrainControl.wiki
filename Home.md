@@ -16,22 +16,17 @@ With Terrain Control, you can:
   <li>Enable or disable Minecraft's villages, strongholds, pyramids and abandoned mines</li>
   <li>Revert to Minecraft 1.7's terrain generator to continue expanding your legacy worlds</li>
 </ul>
-To learn more, check out <a href="wiki/Features"><strong>all of Terrain Control's features</strong></a>!
+To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>all of Terrain Control's features</strong></a>!
     </td>
     <td width="200">
 <h3>Download</h3>
 <a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation instructions</a><br />
 <a href="/Wickth/TerrainControl/wiki/Version-history">Version history</a>
-
-<h4>Stable versions:</h4>
-
-<a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v2.1.8.zip">2.1.8 for singleplayer 1.2.5</a><br />
-<a href="http://dev.bukkit.org/server-mods/terrain-control/files/12-terrain-control-v2-1-8/">2.1.8 for multiplayer 1.2.5</a>
-
-<h4>Development versions:</h4>
-
-<a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2.3dev.zip">2.2.3 for singleplayer 1.3.1</a><br />
-<a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.3dev.jar">2.2.3 for multiplayer 1.3.1</a>
+<h4>Stable versions</h4>
+<a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2.4.zip">2.2.4 for singleplayer 1.3.1</a><br />
+<a href="http://dev.bukkit.org/server-mods/terrain-control/files/13-terrain-control-v2-2-4/">2.2.4 for multiplayer 1.3.1</a>
+<h4>Dev versions</h4>
+<em>None at the moment.</em>
 
     </td>
   </tr>
