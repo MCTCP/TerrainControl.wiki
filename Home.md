@@ -82,7 +82,7 @@ Configuration files</h3>
   <li><a href="https://github.com/Wickth/TerrainControl/issues">Issue tracker</a> on GitHub</li>
   <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/">Known issues+workarounds</a> on BukkitDev</li>
   <li>A <a href="http://us7.chatzy.com/87388628496904">chatroom</a>, made by <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/39493-terrain-control-live-chatroom/#p1">cukli</a></li>
-<li><a href="http://kartwork.de/annocraft2165/html/ready_to_use.html">ready to use world kit</a> <em>by mysource</em></li>
+<li><a href="http://kartwork.de/annocraft2165/html/ready_to_use.html">Ready to use world kit</a> <em>by mysource</em></li>
 </ul>
     </td>
 
