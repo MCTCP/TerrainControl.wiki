@@ -17,7 +17,7 @@ The setting to pay attention to here is `NormalBiomes`—simply remove all other
 
     NormalBiomes:Desert
     LandRarity:100
-    IceRarity:0
+    IceRarity:1
 
 ## Populating Your World
 
