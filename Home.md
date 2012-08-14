@@ -60,13 +60,14 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
   <li><a href="/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a> - <em>Summary</em></li>
   <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a> - <em>Summary</em></li>
   <li><a href="/Wickth/TerrainControl/wiki/Cave-Variables" class="internal absent">Cave Variables</a> - <em>Detailed</em></li>
-  <li><a href="/Wickth/TerrainControl/wiki/" class="internal absent">World Height</a> - <em>Detailed</em></li>
+  <li><a href="/Wickth/TerrainControl/wiki/" class="internal absent">World Height</a> - <em>Detailed</em>
+  <li><a href="/Wickth/TerrainControl/wiki/Tekkit" class="internal present" >Tekkit (or other mods) and TC</a> - <em>by bootswithdefer</em></li></li>
 </ul>
 </td>
   </tr>
   <tr valign="top">
     <td colspan="2">
-<h3>More Tutorials (some external links)</h3>
+<h3>More Information (some external links)</h3>
 <ul>
   <li><a href="http://kartwork.de/annocraft2165/html/tutorial.html">General tutorial</a> <em>by mysource</em></li>
   <li><a href="http://kartwork.de/tutorial/">Effect of the seed on a map and working with higher (y&gt;128) worlds</a> <em>by mysource</em></li>
@@ -77,7 +78,6 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
   <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/">GenerationDepth and LandSize/Rarity Explained</a> <em>by thedeadlytao</em></li>
   <li><a class="internal present" href="/Wickth/TerrainControl/wiki/Examples">Some examples</a></li>
   <li>How to achieve a <strong><a href="/Wickth/TerrainControl/wiki/Creating-a-skyworld">Skylands</a></strong>-type map</li>
-  <li><a class="internal present" href="/Wickth/TerrainControl/wiki/Tekkit">Tekkit (or other mods) and Terrain Control</a> <em>by bootswithdefer</em></li>
 </ul>
     </td>
     <td colspan="1">
