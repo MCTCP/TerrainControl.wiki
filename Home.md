@@ -34,22 +34,27 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
     <td colspan="2">
       <h3>Tutorials</h3>
 <ul>
+<!-- Start -->
 <li><a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation guide</a></li>
 <li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a></li>
-<li><a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image" class="internal absent">How to create a world from an image</a> - <em>Beginners</em></li>
+
+<!-- Beginner -->
+<li><a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image" class="internal absent">How to create a world from an image</a> - <em>Beginners</em></li> <!-- is this really for beginners, with all it's quirks? -->
 <li><a href="/Wickth/TerrainControl/wiki/Creating-a-randomly-generated-world" class="internal absent">How to create a basic randomly generated world</a> - <em>Beginners</em></li>
-<li><a href="" class="internal absent">Basic world customization</a> - <em>Intermediate</em></li>
-<li><a href="/Wickth/TerrainControl/wiki/Customizing-biomes" class="internal absent">Basic biomes cutomization</a> - <em>intermadiate</em></li>
-<li><a href="" class="internal absent">Advanced world customization</a> - <em>Advanced</em></li>
-<li><a href="" class="internal absent">Advanced biomes customization</a> - <em>Advanced</em></li>
-<li><a href="" class="internal absent">Cave Variables</a> - <em>Advanced</em></li>
+
+<!-- Intermediate -->
+<li><a href="/Wickth/TerrainControl/wiki/Basic-world-customization" class="internal absent">Basic world customization</a> - <em>Intermediate</em></li>
+<li><a href="/Wickth/TerrainControl/wiki/Basic-biomes-customization" class="internal absent">Basic biomes customization</a> - <em>Intermediate</em></li>
+
+<!-- Advanced -->
+<li><a href="/Wickth/TerrainControl/wiki/Advanced-world-customization" class="internal absent">Advanced world customization</a> - <em>Advanced</em></li>
+<li><a href="/Wickth/TerrainControl/wiki/Advanced-biomes-customization" class="internal absent">Advanced biomes customization</a> - <em>Advanced</em></li>
+<li><a href="/Wickth/TerrainControl/wiki/Cave-Variables" class="internal absent">Cave Variables</a> - <em>Advanced</em></li>
 <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a> - <em>Advanced</em></li>
 </ul>
     </td>
 <td colspan="1">
-<h3>Detailed information 
-about 
-Configuration files</h3>
+<h3>Detailed information about Configuration files</h3>
 <ul>
   <li><a href="/Wickth/TerrainControl/wiki/WorldConfig">WorldConfig</a></li>
   <li><a href="/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a></li>
