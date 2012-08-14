@@ -3,7 +3,7 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 `BiomeSize:4`
 
-> Size of the biome.
+> [[BiomeSize]]
 
 `BiomeRarity:100`
 
