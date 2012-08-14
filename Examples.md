@@ -1,6 +1,7 @@
 Looking for guidance on how to achieve a certain look, or hunting for inspiration? Check out these common Terrain Control use cases. Mysource has made some other examples [over here](http://kartwork.de/tutorial/html/world_styles.html).
 
 * [One Giant Biome](#one-giant-biome)
+* [Ocean world](#ocean-world)
 * [Diamond-Rich Mountains](#diamond-rich-mountains)
 
 ## Shaping Your World
@@ -11,13 +12,15 @@ Looking for guidance on how to achieve a certain look, or hunting for inspiratio
 
 Want an all-desert world? It's easier than you might think!
 
-#### WorldConfig.ini
-
-The setting to pay attention to here is `NormalBiomes`—simply remove all other biomes from the list and leave only the one you'd like. Depending on the biome you use, you might want to make the world one huge endless continent by setting `LandRarity:100` and get rid of all ice with `IceRarity:0`.
+The setting to pay attention to here is `NormalBiomes` inside the WorldConfig.ini—simply remove all other biomes from the list and leave only the one you'd like. Depending on the biome you use, you might want to make the world one huge endless continent by setting `LandRarity:100` and get rid of all ice with `IceRarity:1`.
 
     NormalBiomes:Desert
     LandRarity:100
     IceRarity:1
+
+###<a name="wiki-ocean-world"></a> Ocean world
+
+The easiest way to create an ocean world is by setting both `LandRarity` and `IceRarity` to 1 in the [[WorldConfig.ini|WorldConfig]]. Your world is now one large ocean, there are no continents anymore. You could also set the water level (`WaterLevelMax`) to something higher to get more water. You can also lower the ocean floor by setting `BiomeHeight` in the [[OceanBiomeConfig.ini|BiomeConfigs]] to something lower (but avoid -2.0, because that value is bugged!).
 
 ## Populating Your World
 
@@ -25,11 +28,7 @@ The setting to pay attention to here is `NormalBiomes`—simply remove all other
 
 ![A Steve's Best Friend](http://i.imgur.com/Y5Aal.png)
 
-Here, we'll give snowy mountains a relatively higher density of diamond ore.
-
-#### Ice MountainsBiomeConfig.ini
-
-We'll adjust a few numbers in the resource queue for this one. Ores are distributed using the `Ore(Block,Size,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource...])` directive, where:
+Here, we'll give snowy mountains a relatively higher density of diamond ore. Open the [[Ice MountainsBiomeConfig.ini|BiomeConfigs]] file. We'll adjust a few numbers in the resource queue for this one. Ores are distributed using the `Ore(Block,Size,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource...])` directive, where:
 
 * `Block` is the [block ID](http://www.minecraftwiki.net/wiki/Data_values) (or name) to distribute
 * `Size` is the average size, in blocks, of each generated ore vein
