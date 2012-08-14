@@ -75,9 +75,6 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
   <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/">GenerationDepth and LandSize/Rarity Explained</a> <em>by thedeadlytao</em></li>
   <li><a class="internal present" href="/Wickth/TerrainControl/wiki/Examples">Some examples</a></li>
   <li>How to achieve a <strong><a href="/Wickth/TerrainControl/wiki/Creating-a-skyworld">Skylands</a></strong>-type map</li>
-  <li>How to achieve a <strong><a href="/Wickth/TerrainControl/wiki/Creating-an-oceanworld">Ocean World</a></strong>-type map</li>
-  <li>How to achieve a <strong><a class="internal absent" href="/Wickth/TerrainControl/wiki/Creating-a-hellworld">Hell</a></strong>-type map (requested)</li>
-  <li>How to achieve a <strong><a class="internal absent" href="/Wickth/TerrainControl/wiki/Creating-a-canyonsworld">Canyons</a></strong>-type map (requested)</li>
   <li><a class="internal present" href="/Wickth/TerrainControl/wiki/Tekkit">Tekkit (or other mods) and Terrain Control</a> <em>by bootswithdefer</em></li>
 </ul>
     </td>
