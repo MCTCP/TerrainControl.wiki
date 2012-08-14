@@ -53,13 +53,13 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
 </ul>
     </td>
 <td colspan="1">
-<h3>Detailed information about Configuration files</h3>
+<h3>Configuration files information</h3>
 <ul>
-  <li><a href="/Wickth/TerrainControl/wiki/WorldConfig">WorldConfig</a></li>
-  <li><a href="/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a></li>
-  <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a></li>
-  <li><a href="/Wickth/TerrainControl/wiki/Cave-Variables" class="internal absent">Cave Variables</a></li>
-  <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a></li>
+  <li><a href="/Wickth/TerrainControl/wiki/WorldConfig">WorldConfig</a> - <em>Summary</em></li>
+  <li><a href="/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a> - <em>Summary</em></li>
+  <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a> - <em>Summary</em></li>
+  <li><a href="/Wickth/TerrainControl/wiki/Cave-Variables" class="internal absent">Cave Variables</a> - <em>Detailed</em></li>
+  <li><a href="/Wickth/TerrainControl/wiki/" class="internal absent">World Height</a> - <em>Detailed</em></li>
 </ul>
 </td>
   </tr>
