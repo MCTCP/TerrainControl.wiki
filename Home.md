@@ -39,10 +39,11 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
 <li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a></li>
 
 <!-- Beginner -->
-<li><a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image" class="internal absent">How to create a world from an image</a> - <em>Beginners</em></li> <!-- is this really for beginners, with all it's quirks? -->
+
 <li><a href="/Wickth/TerrainControl/wiki/Creating-a-randomly-generated-world" class="internal absent">How to create a basic randomly generated world</a> - <em>Beginners</em></li>
 
 <!-- Intermediate -->
+<li><a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image" class="internal absent">How to create a world from an image</a> - <em>Intermediate</em></li>
 <li><a href="/Wickth/TerrainControl/wiki/Basic-world-customization" class="internal absent">Basic world customization</a> - <em>Intermediate</em></li>
 <li><a href="/Wickth/TerrainControl/wiki/Basic-biomes-customization" class="internal absent">Basic biomes customization</a> - <em>Intermediate</em></li>
 
