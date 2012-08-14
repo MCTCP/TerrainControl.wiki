@@ -1,9 +1,21 @@
-The *WorldConfig.ini* is one of the settings file used by the TerrainControl plugin. It controls the overall world generation.
+<a name="wiki-top"></a>The *WorldConfig.ini* is one of the settings file used by the TerrainControl plugin. It controls the overall world generation. On the following page the settings of this file will each be explained in detail.
 
-## Overview of the WorldConfig.ini
-On the following page the settings of this file will each be explained in detail.
+##Jump to
 
-### WorldConfig.ini
+* [Generator modes](#generator-modes)
+* [Biome generator variables](#biome-generator-variables)
+* [Biome image generator variables](#biome-image-generator-variables)
+* [Terrain generator variables](#terrain-generator-variables)
+* [Map objects](#map-objects)
+* [World visual settings](#world-visual-settings)
+* [BO2 objects variables](#bo2-objects-variables)
+* [Cave variables](#cave-variables)
+* [Canyon variables](#canyon-variables)
+* [Old biome generator variables](#old-biome-generator-variables)
+
+##<a name="wiki-generator-modes"></a>Generator modes
+*[Back to top](#top)*
+
 `ModeTerrain:Normal`
 
 > These are different generators that can be used to generate your terrain.
@@ -23,7 +35,9 @@ On the following page the settings of this file will each be explained in detail
 > * OldGenerator - Generates biomes like in Minecraft 1.7.3.
 > * Default - Means the default biome generator of vanilla Minecraft will be used.
 
-### Biome Generator
+##<a name="wiki-biome-generator-variables"></a>Biome Generator Variables
+*[Back to top](#top)*
+
 `GenerationDepth:10`
 
 > Main value for generation. Bigger values 'zoom in', so that the biomes get larger: 
@@ -106,7 +120,7 @@ On the following page the settings of this file will each be explained in detail
 
 `IsleBiomes:MushroomIsland,Ice Mountains,DesertHills,ForestHills,TaigaHills,River,JungleHills`
 
-> Biomes which used as isles. Biome name is case sensitive. Inside the biome config of the biome you can decide in which biome this isle should spawn. Please note that the Hills-biomes are actually 'islands' inside a biome. Jeb_ has done this in 1.1 to make the terrain generator more interesting: players were complaining that the biomes were too flat.
+> Biomes which used as isles. Biome name is case sensitive. Inside the biome config of the biome you can decide in which biome this isle should spawn. Please note that the Hills-biomes are actually 'islands' inside a biome. [Jeb_](/jebox) has done this in Minecraft 1.1 to make the terrain generator more interesting: players were complaining that the biomes were too flat.
 
 `BorderBiomes:MushroomIslandShore,Beach,Extreme Hills Edge`
 
@@ -122,7 +136,9 @@ On the following page the settings of this file will each be explained in detail
 
 > This will add two biomes and generate biome config files. You can now add TestBiome1 and TestBiome2 to one of the biome lists to let them actually spawn.
 
-### Biome Image Generator Variables
+##<a name="wiki-biome-image-generator-variables"></a>Biome Image Generator Variables
+*[Back to top](#top)*
+
 `ImageMode:Repeat`
 
 > Possible modes when generator outside image boundaries: Repeat, ContinueNormal, FillEmpty
@@ -146,7 +162,9 @@ On the following page the settings of this file will each be explained in detail
 
 > Shifts map position from x=0 and z=0 coordinates.
 
-### Terrain Generator
+##<a name="wiki-terrain-generator-variables"></a>Terrain Generator Variables
+*[Back to top](#top)*
+
 `WorldHeightBits:7`
 
 > The height of the world. WorldHeightBits:7 = 2^7 blocks high = 128 blocks high. WorldHeightBits:8 = 2^8 blocks high = 256 blocks high. 
@@ -199,7 +217,9 @@ On the following page the settings of this file will each be explained in detail
 
 > BlockId used as bedrock. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for possible values.
 
-### Map Objects
+##<a name="wiki-map-objects"></a>Map Objects
+*[Back to top](#top)*
+
 > Generate-structures in the server.properties file is ignored by Terrain Control. Use these settings instead.
 
 `StrongholdsEnabled:true`
@@ -214,7 +234,9 @@ On the following page the settings of this file will each be explained in detail
 
 > Can generate even in the overworld if you set this to true.
 
-### World visual settings
+##<a name="wiki-world-visual-settings"></a>World visual settings
+*[Back to top](#top)*
+
 > Warning: values in this section will work only for clients with single player version of TerrainControl
 
 WorldFog:0xc0d8ff
@@ -225,7 +247,9 @@ WorldNightFog:0x0b0d17
 
 > World night fog color
 
-### BOB Objects Variables
+##<a name="wiki-bo2-objects-variables"></a>BO2 Objects Variables
+*[Back to top](#top)*
+
 `CustomObjects:true`
 
 > Enable/disable custom objects
@@ -244,7 +268,9 @@ WorldNightFog:0x0b0d17
 
 > Minimum and maximum time in seconds for growing custom tree from sapling./
 
-### Cave Variables
+##<a name="wiki-cave-variables"></a>Cave Variables
+*[Back to top](#top)*
+
 `caveRarity:7`
 
 > TerrainControl attempts once per chunk to create a cave or cave system. This is chance of success on that attempt.
@@ -281,7 +307,9 @@ WorldNightFog:0x0b0d17
 
 > Turns off the whole cave randomizer = CAVES EVERYWHERE!
 
-### Canyon Variables
+##<a name="wiki-canyon-variables"></a>Canyon Variables
+*[Back to top](#top)*
+
 `canyonRarity:2`
 
 `canyonMinAltitude:20`
@@ -294,7 +322,8 @@ WorldNightFog:0x0b0d17
 
 `canyonDepth:3.0`
 
-### Old Biome Generator Variables
+##<a name="wiki-old-biome-generator-variables"></a>Old Biome Generator Variables
+*[Back to top](#top)*
 
 > This generator works only with the old terrain generator!
 
