@@ -1,7 +1,7 @@
 Here the biome config file is explained. Each biome has it's own config file. You can find the biome config files in /plugins/TerrainControl/worlds/_worldname_/BiomeConfigs.
 
 
-`BiomeSize:4`
+`[[BiomeSize]]:4`
 
 > Size of the biome. Similar to LandSize in the [[WorldConfig.ini|WorldConfig]] it can be set from 0 to GenerationDepth. It is used to change the size of biomes, but does not work on Ocean and River biomes by default. To change the absolute size of all biomes with one setting, change the GenerationDepth value in your [[WorldConfig]].
 
@@ -31,7 +31,7 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 > If, and only if, this biome is added as a border biome in the WorldConfig.ini, this setting determines next to which biome this biome should spawn. If this is left empty, this biome won't spawn.
 
-`NotBorderNear:`
+`[[NotBorderNear]]:`
 
 > If, and only if, this biome is added as a border biome in the WorldConfig.ini, this setting determines next to which biome this biome should **not** spawn. As an example you can set the Beach Biome's NotBorderNear-value to "Swampland" to prevent beaches to be generated between ocean and swampland.
 
