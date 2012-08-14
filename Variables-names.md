@@ -8,4 +8,4 @@ For most of the variables named "SomethingHeight" they work like exponent so the
 
 Also note that some variable have effect on each other. Particularity those of the Biome Generator section. To really see there effect you should use the terrain control user interface and try changing them, You'll see that the user interface will automatically adjust the other linked variable according to your setting so you don't end up with a big ocean of nothing.
 
-remember that this is just a quick note. For more detailed information about variable see the other configuration files information pages.
+Remember that this is just a quick note. For more detailed information about variable see the other configuration files information pages.
