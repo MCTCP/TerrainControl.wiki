@@ -1,9 +1,9 @@
 Here the biome config file is explained. Each biome has it's own config file. You can find the biome config files in /plugins/TerrainControl/worlds/_worldname_/BiomeConfigs.
 
 
-`BiomeSize:4`
+`[[BiomeSize]]:4`
 
-> [[BiomeSize]]
+> Size of the biome.
 
 `BiomeRarity:100`
 
@@ -27,7 +27,7 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 > If, and only if, this biome is added as a border biome in the WorldConfig.ini, this setting determines next to which biome this biome should spawn. If this is left empty, this biome won't spawn.
 
-`NotBorderNear:`
+`[[NotBorderNear]]:`
 
 > If, and only if, this biome is added as a border biome in the WorldConfig.ini, this setting determines next to which biome this biome should **not** spawn.
 
