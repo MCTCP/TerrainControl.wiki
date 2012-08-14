@@ -50,8 +50,6 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
 <!-- Advanced -->
 <li><a href="/Wickth/TerrainControl/wiki/Advanced-world-customization" class="internal absent">Advanced world customization</a> - <em>Advanced</em></li>
 <li><a href="/Wickth/TerrainControl/wiki/Advanced-biomes-customization" class="internal absent">Advanced biomes customization</a> - <em>Advanced</em></li>
-<li><a href="/Wickth/TerrainControl/wiki/Cave-Variables" class="internal absent">Cave Variables</a> - <em>Advanced</em></li>
-<li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a> - <em>Advanced</em></li>
 </ul>
     </td>
 <td colspan="1">
@@ -59,6 +57,8 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
 <ul>
   <li><a href="/Wickth/TerrainControl/wiki/WorldConfig">WorldConfig</a></li>
   <li><a href="/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a></li>
+  <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a></li>
+  <li><a href="/Wickth/TerrainControl/wiki/Cave-Variables" class="internal absent">Cave Variables</a></li>
   <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a></li>
 </ul>
 </td>
