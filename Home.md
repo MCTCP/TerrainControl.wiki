@@ -39,7 +39,6 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
 <li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a> - <em>Essential</em></li>
 
 <!-- Beginner -->
-
 <li><a href="/Wickth/TerrainControl/wiki/Creating-a-randomly-generated-world" class="internal absent">How to create a basic randomly generated world</a> - <em>Beginners</em></li>
 
 <!-- Intermediate -->
@@ -60,8 +59,8 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
   <li><a href="/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a> - <em>Summary</em></li>
   <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a> - <em>Summary</em></li>
   <li><a href="/Wickth/TerrainControl/wiki/Cave-Variables" class="internal absent">Cave Variables</a> - <em>Detailed</em></li>
-  <li><a href="/Wickth/TerrainControl/wiki/" class="internal absent">World Height</a> - <em>Detailed</em>
-  <li><a href="/Wickth/TerrainControl/wiki/Tekkit" class="internal present" >Tekkit or other mods</a> - <em>Other</em></li></li>
+  <li><a href="/Wickth/TerrainControl/wiki/World-Height" class="internal absent">World Height</a> - <em>Detailed</em>
+  <li><a href="/Wickth/TerrainControl/wiki/Tekkit">Tekkit or other mods</a> - <em>Other</em></li></li>
 </ul>
 </td>
   </tr>
@@ -77,7 +76,6 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
   <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38018-cave-variables-explained/">Cave variables explained</a> <em>by thedeadlytao</em></li>
   <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/">GenerationDepth and LandSize/Rarity Explained</a> <em>by thedeadlytao</em></li>
   <li><a class="internal present" href="/Wickth/TerrainControl/wiki/Examples">Some examples</a></li>
-  <li>How to achieve a <strong><a href="/Wickth/TerrainControl/wiki/Creating-a-skyworld">Skylands</a></strong>-type map</li>
 </ul>
     </td>
     <td colspan="1">
