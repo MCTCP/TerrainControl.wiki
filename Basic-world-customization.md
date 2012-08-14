@@ -1,0 +1,1 @@
+***What should be on this page? Removing biomes, continent/ice continent/ocean, maybe isles in biomes, maybe borders next to biomes? BiomeSize and BiomeRarity?***
