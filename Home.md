@@ -61,7 +61,7 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
   <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a> - <em>Summary</em></li>
   <li><a href="/Wickth/TerrainControl/wiki/Cave-Variables" class="internal absent">Cave Variables</a> - <em>Detailed</em></li>
   <li><a href="/Wickth/TerrainControl/wiki/" class="internal absent">World Height</a> - <em>Detailed</em>
-  <li><a href="/Wickth/TerrainControl/wiki/Tekkit" class="internal present" >Tekkit (or other mods) and TC</a> - <em>by bootswithdefer</em></li></li>
+  <li><a href="/Wickth/TerrainControl/wiki/Tekkit" class="internal present" >Tekkit or other mods</a> - <em>Other</em></li></li>
 </ul>
 </td>
   </tr>
