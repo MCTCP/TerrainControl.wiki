@@ -65,7 +65,7 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
   </tr>
   <tr valign="top">
     <td colspan="2">
-<h3>More Tutorials (external links)</h3>
+<h3>More Tutorials (some external links)</h3>
 <ul>
   <li><a href="http://kartwork.de/annocraft2165/html/tutorial.html">General tutorial</a> <em>by mysource</em></li>
   <li><a href="http://kartwork.de/tutorial/">Effect of the seed on a map and working with higher (y&gt;128) worlds</a> <em>by mysource</em></li>
