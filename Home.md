@@ -55,6 +55,7 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
 <td colspan="1">
 <h3>Configuration files information</h3>
 <ul>
+  <li><a href="/Wickth/TerrainControl/wiki/Variables-names">Variable names</a> - <em>Quick Note</em></li>
   <li><a href="/Wickth/TerrainControl/wiki/WorldConfig">WorldConfig</a> - <em>Summary</em></li>
   <li><a href="/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a> - <em>Summary</em></li>
   <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a> - <em>Summary</em></li>
