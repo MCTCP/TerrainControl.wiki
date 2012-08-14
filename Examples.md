@@ -2,6 +2,7 @@ Looking for guidance on how to achieve a certain look, or hunting for inspiratio
 
 * [One Giant Biome](#one-giant-biome)
 * [Ocean world](#ocean-world)
+* [Skylands](#skylands)
 * [Diamond-Rich Mountains](#diamond-rich-mountains)
 
 ## Shaping Your World
@@ -21,6 +22,10 @@ The setting to pay attention to here is `NormalBiomes` inside the WorldConfig.in
 ###<a name="wiki-ocean-world"></a> Ocean world
 
 The easiest way to create an ocean world is by setting both `LandRarity` and `IceRarity` to 1 in the [[WorldConfig.ini|WorldConfig]]. Your world is now one large ocean, there are no continents anymore. You could also set the water level (`WaterLevelMax`) to something higher to get more water. You can also lower the ocean floor by setting `BiomeHeight` in the [[OceanBiomeConfig.ini|BiomeConfigs]] to something lower (but avoid -2.0, because that value is bugged!).
+
+###<a name="wiki-skylands"></a> Skylands
+
+Skylands are created using the CustomHeightControl variable in the [[BiomeConfig files|BiomeConfigs]]. You can find a detailed example [[here|Creating a skyworld]].
 
 ## Populating Your World
 
