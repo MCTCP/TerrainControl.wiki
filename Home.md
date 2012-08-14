@@ -36,7 +36,7 @@ To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>
 <ul>
 <!-- Start -->
 <li><a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation guide</a></li>
-<li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a> - <em>Must have</em></li>
+<li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a> - <em>Essential</em></li>
 
 <!-- Beginner -->
 
