@@ -21,7 +21,7 @@
 > These are different generators that can be used to generate your terrain.
 
 > * Normal - This mode uses all the futures of the terrain generator, like the one in vanilla Minecraft.
-> * OldGenerator - This generator will generate the terrain in the way the Minecraft 1.7.3 terrain generator created it.
+> * OldGenerator - This generator will generate the terrain in the way the Minecraft Beta 1.7.3 terrain generator created it.
 > * TerrainTest - This generator creates terrain normally but no resources.
 > * NotGenerate - This setting will create empty chunks of terrain.
 > * Default - This generator creates default terrain. Except the biomes, all the mod settings are ignored.
@@ -32,7 +32,7 @@
 
 > * Normal - Uses all TerrainControl features. 
 > * FromImage - get biomes from image file. See 'Biome Image Generator Variables' below for more information.
-> * OldGenerator - Generates biomes like in Minecraft 1.7.3.
+> * OldGenerator - Generates biomes like in Minecraft Beta 1.7.3.
 > * Default - Means the default biome generator of vanilla Minecraft will be used.
 
 ##<a name="wiki-biome-generator-variables"></a>Biome Generator Variables
@@ -46,15 +46,15 @@
 
 ![Comparing...](http://i.imgur.com/nygAb.png)
 
-> All sizes must be smaller than this.
+> All sizes (`*Size`) must be smaller than this.
 
-> So if you want big biome object you must set size of object near 0 
+> So if you want big objects (biomes/rivers/etc.) you must set size of it near 0.
 
-> If you want small object you must set size of object near GenerationDepth
+> If you want small objects you must set size of object near `GenerationDepth`.
 
-> Also small values (about 1-2) and big values (about 20) may affect generator performance
+> Also small values (about 1-2) and big values (about 20) may affect generator performance.
 
-> A tutorial (by thedeadlytao) about GenerationDepth, LandSize and LandRarity can be found [here](http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/).
+> A tutorial (by thedeadlytao) about `GenerationDepth`, `LandSize` and `LandRarity` can be found [here](http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/).
 
 `BiomeRarityScale:100`
 
@@ -62,55 +62,55 @@
 
 `LandRarity:97`
 
-> Land rarity from 100 to 1. Set it to 100 to completely disable oceans. Comparing LandRarity:100 with LandRarity:97 gives this result:
+> Land rarity from 100 to 1. Set it to 100 to completely disable oceans.
 
 ![Comparing...](http://i.imgur.com/52zzm.png)
 
-> As you can see the oceans are completely gone with LandRarity:100.
+> As you can see the oceans are completely gone with `LandRarity:100`.
 
 `LandSize:0`
 
-> Land size from 0 to GenerationDepth. Making LandSize larger will make the size of the land smaller.
+> Land size from 0 to `GenerationDepth`. Making `LandSize` larger will make the size of the land smaller.
 
 `LandFuzzy:6`
 
-> Generates more lakes at the edge of the continent. As a side effect, the continent will also get a bit larger. Must be from 0 to GenerationDepth - LandSize
+> Generates more lakes at the edge of the continent. As a side effect, the continent will also get a bit larger. Must be from 0 to `GenerationDepth` - `LandSize`.
 
 ![Comparing...](http://i.imgur.com/lQXiJ.png)
 
 `IceRarity:90`
 
-> Ice areas rarity from 100 to 1. This setting controls the rarity of the IceBiomes. It doesn't control the NormalBiomes that have a low temperature, like Taiga in the default settings. Comparing IceRarity:90 with IceRarity:97 gives this result:
+> Ice areas rarity from 100 to 1. This setting controls the rarity of the `IceBiomes`. It doesn't control the `NormalBiomes` that have a low temperature, like Taiga in the default settings. Comparing `IceRarity:90` with `IceRarity:97` gives this result:
 
 ![Comparing...](http://i.imgur.com/5CFVQ.png)
 
 `IceSize:3`
 
-> Ice area size from 0 to GenerationDepth. Making IceSize smaller will make the size of the areas where the IceBiomes spawn larger, but rarer. It doesn't control the NormalBiomes that have a low temperature, like Taiga in the default settings. Comparing IceSize:3 with IceSize:1 gives this result:
+> Ice area size from 0 to `GenerationDepth`. Making `IceSize` smaller will make the size of the areas where the `IceBiomes` spawn larger, but rarer. It doesn't control the `NormalBiomes` that have a low temperature, like Taiga in the default settings. Comparing `IceSize:3` with `IceSize:1` gives this result:
 
 ![Comparing...](http://i.imgur.com/I5Dbm.png)
 
 `FrozenRivers:true`
 
-> Make the rivers flowing trough an IceBiome frozen. By default, Taiga is by default added as a NormalBiome (not an IceBiome!), so rivers flowing trough taigas are not frozen, even if you set this to true.
+> Make the rivers flowing trough an `IceBiome` frozen. By default, Taiga is added as a `NormalBiome` (not an `IceBiome`!), so rivers flowing trough taigas are not frozen, even if you set this to true.
 
 `FrozenOcean:true`
 
-> Make the oceans near an IceBiome frozen. By default, Taiga is by default added as a NormalBiome (not an IceBiome!), so oceans near taigas are not frozen, even if you set this to true.
+> Make the oceans near an `IceBiome` frozen. By default, Taiga is added as a `NormalBiome` (not an `IceBiome`!), so oceans near taigas are not frozen, even if you set this to true.
 
 `RiverRarity:4`
 
-> River rarity. Must be from 0 to GenerationDepth.
+> River rarity. Must be from 0 to `GenerationDepth`.
 
 `RiverSize:0`
 
-> River size from 0 to GenerationDepth - RiverRarity. Making this larger will make the rivers larger, without affecting how much rivers will spawn.
+> River size from 0 to `GenerationDepth` - `RiverRarity`. Making this larger will make the rivers larger, without affecting how much rivers will spawn.
 
 ![Comparing...](http://i.imgur.com/z5x4F.png)
 
 `RiversEnabled:true`
 
-> Enable or disable rivers. If you just want rivers in some biomes, set this to true and disable the rivers in the biome config instead.
+> Enable or disable rivers. If you just want rivers in some biomes, set this to true and disable the rivers in the [[biome config|BiomeConfigs]] instead.
 
 `NormalBiomes:Desert,Forest,Extreme Hills,Swampland,Plains,Taiga,Jungle`
 
@@ -130,13 +130,13 @@
 
 `CustomBiomes:`
 
-> List of **all** custom biomes. This will make Terrain Control generate/use the BiomeConfig file for the biomes here. Biomes listed here must now be listed in NormalBiomes, IceBiomes, IsleBiomes or BorderBiomes to let them generate.
+> List of **all** custom biomes. This will make Terrain Control generate/use the BiomeConfig file for the biomes here. Biomes listed here must now be listed in `NormalBiomes`, `IceBiomes`, `IsleBiomes` or `BorderBiomes` to let them generate.
 
 > Example: 
 
-> CustomBiomes:TestBiome1, TestBiome2
+> `CustomBiomes:TestBiome1:80, TestBiome2:81`
 
-> This will add two biomes and generate biome config files. You can now add TestBiome1 and TestBiome2 to one of the biome lists to let them actually spawn.
+> This will add two biomes and generate biome config files. TestBiome1 will be saved with biome id 80, TestBiome2 with biome id 81. You can now add TestBiome1 and TestBiome2 to one of the biome lists (`NormalBiomes`, `IsleBiomes`, etc.) to let them actually spawn.
 
 ##<a name="wiki-biome-image-generator-variables"></a>Biome Image Generator Variables
 *[Back to top](#top)*
@@ -172,19 +172,19 @@
 
 `WorldHeightBits:7`
 
-> The height of the world. WorldHeightBits:7 = 2^7 blocks high = 128 blocks high. WorldHeightBits:8 = 2^8 blocks high = 256 blocks high. 
+> The height of the world. `WorldHeightBits:7` = 2^7 blocks high = 128 blocks high. `WorldHeightBits:8` = 2^8 blocks high = 256 blocks high. 
 
 `WaterLevelMax:64`
 
 `WaterLevelMin:0`
 
-> Select water level. Every empty block between this levels will be flooded with the WaterBlock (see below). Caves are exempt.
+> Select water level. Every empty block between this levels will be flooded with the `WaterBlock` (see below). Caves are exempt.
 
 > In the [[biome configs|BiomeConfigs]] you can override all water values using `UseWorldWaterLevel:false` in there.
 
 `WaterBlock:9`
 
-> Block id used as water in WaterLevel. 9 is water, 11 is lava. Other block ids can be found [on the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values).
+> Block id used as water in `WaterLevel`. 9 is water, 11 is lava. Other block ids can be found [on the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values).
 
 `IceBlock:79`
 
@@ -206,23 +206,23 @@
 
 `RemoveSurfaceStone:false`
 
-> Attempts to replace all surface stone with biome surface block
+> Attempts to replace all surface stone with biome surface block.
 
 `DisableBedrock:false`
 
-> Disable bottom of map bedrock generation
+> Disable bottom of map bedrock generation.
 
 `CeilingBedrock:false`
 
-> Enable ceiling of map bedrock generation
+> Enable ceiling of map bedrock generation.
 
 `FlatBedrock:false`
 
-> Make bottom layer of bedrock flat
+> Make bottom layer of bedrock flat.
 
 `BedrockobBlock:7`
 
-> BlockId used as bedrock. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for possible values.
+> Block id used as bedrock. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for possible values.
 
 ##<a name="wiki-map-objects"></a>Map Objects
 *[Back to top](#top)*
@@ -246,11 +246,13 @@
 
 > Warning: values in this section will work only for clients with single player version of TerrainControl
 
-WorldFog:0xc0d8ff
+> You can change the sky, grass and foliage colors inside the [[biome configs|BiomeConfigs#wiki-biome-visual-settings]].
+
+`WorldFog:0xc0d8ff`
 
 > World fog color
 
-WorldNightFog:0x0b0d17
+`WorldNightFog:0x0b0d17`
 
 > World night fog color
 
@@ -273,7 +275,7 @@ WorldNightFog:0x0b0d17
 
 `CustomTreeMaxTime:600`
 
-> Minimum and maximum time in seconds for growing custom tree from sapling./
+> Minimum and maximum time in seconds for growing custom tree from sapling.
 
 ##<a name="wiki-cave-variables"></a>Cave Variables
 *[Back to top](#top)*
@@ -294,7 +296,7 @@ WorldNightFog:0x0b0d17
 
 `individualCaveRarity:25`
 
-> Chance that any cave made during " caveFrequency" will generate without a connecting cave or system. Will also attempt to create a pocket - a higher than normal density of cave systems nearby, however no guarantee of connecting to it.
+> Chance that any cave made during `caveFrequency` will generate without a connecting cave or system. Will also attempt to create a pocket - a higher than normal density of cave systems nearby, however no guarantee of connecting to it.
 
 `caveSystemFrequency:1`
 
@@ -308,7 +310,7 @@ WorldNightFog:0x0b0d17
 
 `caveSystemPocketMaxSize:4`
 
-> When triggered using caveSystemPocketChange, overrides "caveFrequency"
+> When triggered using `caveSystemPocketChange`, overrides `caveFrequency`
 
 `evenCaveDistribution:false`
 
