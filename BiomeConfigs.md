@@ -11,45 +11,47 @@
 ##<a name="wiki-biome-placement-and-climate"></a>Biome placement and climate
 *[Back to top](#top)*
 
-`[[BiomeSize]]:4`
+`BiomeSize:4`
 
-> Size of the biome. Similar to LandSize in the [[WorldConfig.ini|WorldConfig]] it can be set from 0 to GenerationDepth. It is used to change the size of biomes, but does not work on Ocean and River biomes by default. To change the absolute size of all biomes with one setting, change the GenerationDepth value in your [[WorldConfig]].
+> Size of the biome.
 
-> BiomeSize does not directly define how big a biome has to be but on which zoom layer it will be generated, for more background information see [Khoorns explanation of the layer system](http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation/).
-
-> Generally, smaller numbers will lead to bigger biomes, but note that sometimes many small biomes (with high BiomeRarity and high BiomeSize) might cover more ground, because they fit in smaller spots than big biomes do.
+[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-size)
 
 `BiomeRarity:100`
 
-> Probability of the biome. Higher numbers = higher change to spawn that biome. Each biome has a change of *BiomeRarity of that biome*/*Sum of all BiomeRarities of that biome type*.
+> Probability of the biome.
 
-> `IsleBiomes` and `BorderBiomes` are also limited by the settings `IsleInBiome`, `BiomeIsBorder` and `NotBorderNear`.
+[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-rarity)
 
 `BiomeColor:0x999900`
 
-> This is the internal (hexadecimal) color for this biome. It doesn't appear anywhere in your world. It is used for two thing:
+> This is the internal (hexadecimal) color for this biome to be used in FromImage mode and on the biome map.
 
-> * The color in the map created by `/tc map`.
-
-> * If you are generating the biomes by image, this color must **exactly** match this value. Note: most image editors display hexadecimal colors as #****** instead of 0x******.
+[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-color)
 
 `BiomeRivers:true`
 
 > Set this to false to disable rivers flowing through this biome.
 
+[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-rivers)
+
 `IsleInBiome:`
 
-> If, and only if, this biome is added as an isle in the WorldConfig.ini, this setting determines in which biome this biome should spawn. If this is left empty, this biome won't spawn.
+> Determines in which biome this biome will spawn as island.
+
+[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-isle-in-biome)
 
 `BiomeIsBorder:`
 
-> If, and only if, this biome is added as a border biome in the WorldConfig.ini, this setting determines next to which biome this biome should spawn. If this is left empty, this biome won't spawn.
+> Determines to which biome this biome will be border
+
+[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-is-border)
 
 `[[NotBorderNear]]:`
 
-> If, and only if, this biome is added as a border biome in the WorldConfig.ini, this setting determines next to which biome this biome should **not** spawn. As an example you can set the Beach Biome's NotBorderNear-value to "Swampland" to prevent beaches to be generated between ocean and swampland.
+> This setting determines next to which biome a **border biome** should not spawn.
 
-> Please note that this is not a way to avoid two NormalBiomes (such as desert and tundra) spawning next to each other, it is only usable on `BorderBiomes`.
+[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-not-border-near)
 
 `BiomeTemperature:0.8`
 
@@ -61,9 +63,9 @@
 
 `ReplaceToBiomeName:`
 
-> ***New in [2.2.2](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-2-dev)*** Replace this biome to specified after the terrain has generated. Warning: this will cause saplings, colors, rainfall and mob spawning to work as in specified biome. For example, if you have set ReplaceToBiomeName to Jungle inside SwamplandBiomeConfig, the swamp biome will have the colors, rainfall and mobs of a jungle.
+Replace this biome to specified after the terrain has generated. 
 
-> This doesn't affect the initial generation. If you set ReplaceToBiomeName to Ice Plains for a Jungle, the Jungle won't be covered with snow initially. However, during storms snow will fall in this biome, so during the first storm, snow will cover this biome.
+[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-replace-to-biome-name)
 
 ##<a name="wiki-terrain-generator-variables"></a>Terrain Generator Variables
 *[Back to top](#top)*
