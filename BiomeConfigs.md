@@ -21,9 +21,13 @@
 
 `BiomeRarity:100`
 
+> Probability of the biome. Higher numbers = higher change to spawn that biome. Each biome has a change of *BiomeRarity of that biome*/*Sum of all BiomeRarities of that biome type*.
+
+> `IsleBiomes` and `BorderBiomes` are also limited by the settings `IsleInBiome`, `BiomeIsBorder` and `NotBorderNear`.
+
 `BiomeColor:0x999900`
 
-> This is the internal color (hexadecimal) for this biome. It doesn't appear anywhere in your world. It is used for two thing:
+> This is the internal (hexadecimal) color for this biome. It doesn't appear anywhere in your world. It is used for two thing:
 
 > * The color in the map created by `/tc map`.
 
@@ -45,7 +49,7 @@
 
 > If, and only if, this biome is added as a border biome in the WorldConfig.ini, this setting determines next to which biome this biome should **not** spawn. As an example you can set the Beach Biome's NotBorderNear-value to "Swampland" to prevent beaches to be generated between ocean and swampland.
 
-> Please note that this is not a way to avoid two NormalBiomes (such as desert and tundra) spawning next to each other, it is only usable on BorderBiomes.
+> Please note that this is not a way to avoid two NormalBiomes (such as desert and tundra) spawning next to each other, it is only usable on `BorderBiomes`.
 
 `BiomeTemperature:0.8`
 
