@@ -24,19 +24,21 @@
 > * OldGenerator - This generator will generate the terrain in the way the Minecraft 1.7.3 terrain generator created it.
 > * TerrainTest - This generator creates terrain normally but no resources.
 > * NotGenerate - This setting will create empty chunks of terrain.
-> * Default - This generator creates default Notch terrain. Except the biomes, all the mod settings are ignored.
+> * Default - This generator creates default terrain. Except the biomes, all the mod settings are ignored.
 
 `ModeBiome:Normal`
 
 > Here you can define how Biomes are to be generated. The following settings are available:
 
-> * Normal - Uses all TerrainControl features.
+> * Normal - Uses all TerrainControl features. 
 > * FromImage - get biomes from image file. See 'Biome Image Generator Variables' below for more information.
 > * OldGenerator - Generates biomes like in Minecraft 1.7.3.
 > * Default - Means the default biome generator of vanilla Minecraft will be used.
 
 ##<a name="wiki-biome-generator-variables"></a>Biome Generator Variables
 *[Back to top](#top)*
+
+> The values in this section only work when `ModeBiome` is set to Normal.
 
 `GenerationDepth:10`
 
@@ -139,6 +141,8 @@
 ##<a name="wiki-biome-image-generator-variables"></a>Biome Image Generator Variables
 *[Back to top](#top)*
 
+> The values in this section only work when `ModeBiome` is set to FromImage.
+
 `ImageMode:Repeat`
 
 > Possible modes when generator outside image boundaries: Repeat, ContinueNormal, FillEmpty
@@ -158,6 +162,7 @@
 > Biome name for fill outside image boundaries with FillEmpty mode.
 
 `ImageXOffset:0`
+
 `ImageZOffset:0`
 
 > Shifts map position from x=0 and z=0 coordinates.
@@ -173,7 +178,9 @@
 
 `WaterLevelMin:0`
 
-> Set water level. Every empty block between this levels will be flooded with the WaterBlock (see below). Caves are exempt.
+> Select water level. Every empty block between this levels will be flooded with the WaterBlock (see below). Caves are exempt.
+
+> In the [[biome configs|BiomeConfigs]] you can override all water values using `UseWorldWaterLevel:false` in there.
 
 `WaterBlock:9`
 
