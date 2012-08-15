@@ -38,7 +38,7 @@
 ##<a name="wiki-biome-generator-variables"></a>Biome Generator Variables
 *[Back to top](#top)*
 
-> The values in this section only work when `ModeBiome` is set to Normal.
+> The values in this section only work when `ModeBiome` is set to Normal or `ModeBiome` is FromImage and `ImageMode` is ContinueNormal
 
 `GenerationDepth:10`
 
