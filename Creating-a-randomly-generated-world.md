@@ -1,4 +1,4 @@
-*This article is about getting you started with Terrain Control without the GUI. If you would like to use the GUI, read [[this tutorial|Terrain Control User Interface]].*
+***This tutorial is about getting you started with Terrain Control without the User Interface. You will directly edit the configuration files. If you would like to use the User Interface, read [[this tutorial|Terrain Control User Interface]].***
 
 Welcome, new user!
 
