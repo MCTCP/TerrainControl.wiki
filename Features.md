@@ -17,5 +17,5 @@
   * Ores and other materials (even custom blocks provided by mods!)
   * Trees and other flora
   * Water and lava deposits
-* Enable or disable Minecraft's villages, strongholds and abandoned mines
+* Enable or disable Minecraft's villages, strongholds, abandoned mines and pyramids
 * Revert to Minecraft 1.7's terrain generator to continue expanding your legacy worlds
