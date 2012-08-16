@@ -51,7 +51,7 @@
         <li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a> - <em>Essential</em></li>
 
         <!-- Beginner -->
-        <li><a href="/Wickth/TerrainControl/wiki/Creating-a-randomly-generated-world" class="internal absent">How to create a basic randomly generated world</a> - <em>Beginners</em></li>
+        <li><a href="/Wickth/TerrainControl/wiki/Creating-a-randomly-generated-world">How to create a basic randomly generated world</a> - <em>Beginners</em></li>
 
         <!-- Intermediate -->
         <li><a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image" class="internal absent">How to create a world from an image</a> - <em>Intermediate</em></li>
