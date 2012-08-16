@@ -1,12 +1,8 @@
-***Under construction.***
-
-<!--
-
-*This article is about getting you started with Terrain Control without the GUI. If you would like to use the GUI, also read [[this tutorial|Terrain Control User Interface]].*
+*This article is about getting you started with Terrain Control without the GUI. If you would like to use the GUI, read [[this tutorial|Terrain Control User Interface]].*
 
 Welcome, new user!
 
-After you have succesfully [[installed Terrain Control|Installation instructions]], you can start creating your own worlds. Create a new world on creative with TerrainControl as the generator. You will just see a vanilla world: you haven't yet changed any settings. So close the game/the server again.
+After you have succesfully [[installed Terrain Control|Installation instructions]], you can start creating your own worlds. Create a new world on creative with TerrainControl as the generator and 12 as the seed. You will just see a vanilla world: you haven't yet changed any settings. So close the game/the server again.
 
 First of all, we are going to locate the Terrain Control settings folder. For singleplayer you could find the settings in %appdata%/.minecraft/saves/your_world_name/TerrainControl. For multiplayer you could find the settings in your_server_folder/plugins/TerrainControl/worlds/your_world_name/. You should see something like this:
 
@@ -28,6 +24,12 @@ It's now time to explore the [[BiomeConfigs]] folder. Again, don't forget to clo
 
 ![All BiomeConfigs as of Minecraft 1.3](http://i.imgur.com/wxJNx.png)
 
-For now you could ignore those strange biomes. Just open up the DesertBiomeConfig.ini. If you scroll down, you will see the BiomeHeight and BiomeVolatility. Let's add some hills to the desert! Set BiomeHeight to 0.5 and BiomeVolatility to 0.9. Now save the result, delete the region folder, and find a desert biome. You might want to set GenerationDepth in the [[WorldConfig]] back to 10, if you can't find a desert. 
+For now you could ignore those strange biomes. Just open up the DesertBiomeConfig.ini. If you scroll down, you will see the `BiomeHeight` and BiomeVolatility (just below Terrain Generator Variables). Let's add some hills to the desert! Set `BiomeHeight` to 0.5 and `BiomeVolatility` to 0.9. Now save the result, delete the region folder, and find a desert biome. If you indeed used the seed 12, you can easily teleport to one using the command `/tp -977 89 57`.
 
--->
+![Hilly desert](http://i.imgur.com/oxBu5.png)
+
+Maybe the stone in the cliff annoys you, wouldn't sandstone look better? Close Minecraft, open the DesertBiomeConfig.ini and set `ReplacedBlocks` (just above the Biome visual settings) to 1=24. This replaces all stone (block id 1) with sandstone (block id 24). Delete the region folder and start Minecraft again.
+
+![Hilly desert without stone](http://i.imgur.com/LLu5o.png)
+
+Now you have seen a tiny bit of the power of Terrain Control, it's time for the next step! Until more tutorials have been written, you can take a look at the other settings in [[WorldConfig]] and the [[BiomeConfigs]]. On the [[home page|Home]], you could also find a lot of external tutorials. The [[examples]] page might also be useful.
