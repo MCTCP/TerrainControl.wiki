@@ -46,11 +46,11 @@
     <td>
       <h3>Tutorials</h3>
       <ul>
-        <!-- Essential -->
+        <!-- Start -->
         <li><a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation guide</a></li>
-        <li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a> - <em>Essential</em></li>
 
         <!-- Beginner -->
+        <li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a> - <em>Beginners</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/Creating-a-randomly-generated-world">How to create a basic randomly generated world</a> - <em>Beginners</em></li>
 
         <!-- Intermediate -->
