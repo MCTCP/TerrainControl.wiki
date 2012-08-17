@@ -1,4 +1,4 @@
-## NOT COMPATIBLE AT THE MOMENT
+## TC 2.2.4 is NOT COMPATIBLE AT THE MOMENT with Tekkit 3.1.2
 
 **Terain Control** can be used with Tekkit out of the box, however the extra blocks and ores in some of the mods (IndustrialCraft2 and Redpower) will not be created during world generation.  Each biome configuration must be edited to generate the Tekkit blocks.  Trees can also be planted this way, or custom [[BO2 Object|BO2-objects]] Trees can be created.
 
