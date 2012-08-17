@@ -2,7 +2,11 @@
 
 Welcome, new user!
 
-After you have succesfully [[installed Terrain Control|Installation instructions]], you can start creating your own worlds. Create a world on creative with TerrainControl as the generator and 12 as the seed. If you are on Bukkit and have Multiverse you can use `/mv create world_name NORMAL -s 12 -g TerrainControl` to create the world and `/mv tp world_name` to teleport to it. You will just see a default world: you haven't yet changed any settings. So close the game/stop the server.
+After you have succesfully [[installed Terrain Control|Installation instructions]], you can start creating your own worlds. Create a world on creative with TerrainControl as the generator and 12 as the seed: 
+
+* If you are on singleplayer, click New World, select Creative as the game mode and fill in a name for your world. Click on More World Options, and fill in 12 as the seed and choose TerrainControl as the world type.  Make sure Allow Cheats is on, you will need it for the `/tp` command.
+
+* If you are on Bukkit and have Multiverse you can use `/mv create world_name NORMAL -s 12 -g TerrainControl` to create the world and `/mv tp world_name` to teleport to it. You will just see a default world: you haven't yet changed any settings. So close the game/stop the server.
 
 First of all, we are going to locate the Terrain Control settings folder. For singleplayer you could find the settings in .minecraft/saves/your_world_name/TerrainControl. For multiplayer you could find the settings in your_server_folder/plugins/TerrainControl/worlds/your_world_name/. You should see something like this:
 
