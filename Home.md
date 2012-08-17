@@ -74,6 +74,7 @@
         <li><a href="/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a> - <em>Summary</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a> - <em>Summary</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/Cave-Variables" class="internal absent">Cave Variables</a> - <em>Detailed</em></li>
+         <li><a href="/Wickth/TerrainControl/wiki/Biome-Placement">Biome Placement</a> - <em>Detailed</em>
         <li><a href="/Wickth/TerrainControl/wiki/World-Height" class="internal absent">World Height</a> - <em>Detailed</em>
         <li><a href="/Wickth/TerrainControl/wiki/Tekkit">Tekkit or other mods</a> - <em>Other</em></li></li>
       </ul>
@@ -105,7 +106,6 @@
         <li><a href="http://kartwork.de/annocraft2165/html/ready_to_use.html">Ready to use world kit</a> <em>by mysource</em></li>
       </ul>
     </td>
-
   </tr>
 </table>
 
