@@ -13,45 +13,31 @@
 
 `BiomeSize:4`
 
-> Size of the biome.
-
-[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-size)
+> Size of the biome. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-size)
 
 `BiomeRarity:100`
 
-> Probability of the biome.
-
-[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-rarity)
+> Probability of the biome. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-rarity)
 
 `BiomeColor:0x999900`
 
-> This is the internal (hexadecimal) color for this biome to be used in FromImage mode and on the biome map.
-
-[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-color)
+> This is the internal (hexadecimal) color for this biome to be used in FromImage mode and on the biome map. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-color)
 
 `BiomeRivers:true`
 
-> Set this to false to disable rivers flowing through this biome.
-
-[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-rivers)
+> Set this to false to disable rivers flowing through this biome. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-rivers)
 
 `IsleInBiome:`
 
-> Determines in which biome this biome will spawn as island.
-
-[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-isle-in-biome)
+> Determines in which biome this biome will spawn as island. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-isle-in-biome)
 
 `BiomeIsBorder:`
 
-> Determines to which biome this biome will be border
+> Determines to which biome this biome will be border. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-is-border)
 
-[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-is-border)
+`NotBorderNear:`
 
-`[[NotBorderNear]]:`
-
-> This setting determines next to which biome a **border biome** should not spawn.
-
-[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-not-border-near)
+> This setting determines next to which biome a **border biome** should not spawn. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-not-border-near)
 
 `BiomeTemperature:0.8`
 
@@ -63,16 +49,14 @@
 
 `ReplaceToBiomeName:`
 
-Replace this biome to specified after the terrain has generated. 
-
-[Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-replace-to-biome-name)
+> Replace this biome to specified after the terrain has generated. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-replace-to-biome-name)
 
 ##<a name="wiki-terrain-generator-variables"></a>Terrain Generator Variables
 *[Back to top](#top)*
 
 `BiomeHeight:0.1`
 
-> The height of the biome. 0.0 is half of map height.
+> The height of the biome. 0.0 is half of map height. Doesn't work when `ModeTerrain` in the [[WorldConfig]] is set to OldGenerator.
 
 ![Comparing...](http://i.imgur.com/ffpQY.png)
 
@@ -84,7 +68,7 @@ Replace this biome to specified after the terrain has generated.
 
 `BiomeVolatility:0.3`
 
-> How hilly the biome is.
+> How hilly the biome is. Doesn't work when `ModeTerrain` in the [[WorldConfig]] is set to OldGenerator.
 
 `MaxAverageHeight:0.0`
 
