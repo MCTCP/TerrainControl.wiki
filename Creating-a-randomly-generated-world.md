@@ -4,11 +4,23 @@ Welcome, new user!
 
 After you have succesfully [[installed Terrain Control|Installation instructions]], you can start creating your own worlds. Create a world on creative with TerrainControl as the generator and 12 as the seed: 
 
-* If you are on singleplayer, click New World, select Creative as the game mode and fill in a name for your world. Click on More World Options, and fill in 12 as the seed and choose TerrainControl as the world type.  Make sure Allow Cheats is on, you will need it for the `/tp` command.
+* If you are on singleplayer, click Create New World, select Creative as the game mode and fill in a name for your world. Click on More World Options, and fill in 12 as the seed and choose TerrainControl as the world type.  Make sure Allow Cheats is on, you will need it for the `/tp` command.
 
 * If you are on Bukkit and have Multiverse you can use `/mv create world_name NORMAL -s 12 -g TerrainControl` to create the world and `/mv tp world_name` to teleport to it. You will just see a default world: you haven't yet changed any settings. So close the game/stop the server.
 
-First of all, we are going to locate the Terrain Control settings folder. For singleplayer you could find the settings in .minecraft/saves/your_world_name/TerrainControl. For multiplayer you could find the settings in your_server_folder/plugins/TerrainControl/worlds/your_world_name/. You should see something like this:
+* If you are on Bukkit and have another multiworld-management plugin, look up the documentation of that plugin on how to create a new world. Use 12 as the seed and TerrainControl as the generator name.
+
+* If you are on Bukkit and you don't have a multiworld-management plugin, go to your bukkit.yml file and add the following: (use spaces, not tabs!)
+
+        worlds:
+          your_world_name:
+            generator: TerrainControl
+
+  Go to the server.properties file and set the level-seed to 12. Delete the whole world folder to get a fresh level.dat with the correct seed.
+
+Now log in once on your world to let Terrain Control generate it's configuration files. You will notice that the world looks just like a default Minecraft world: you haven't yet changed the settings! Close down the game/the server again. 
+
+We are now going to locate the Terrain Control settings folder. For singleplayer you could find the settings in .minecraft/saves/your_world_name/TerrainControl. For multiplayer you could find the settings in your_server_folder/plugins/TerrainControl/worlds/your_world_name/. You should see something like this:
 
 ![Two folders, BiomeConfigs and BOBPlugins and the file WorldConfig.ini](http://i.imgur.com/C4rj6.png)
 
