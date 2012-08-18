@@ -1,4 +1,4 @@
-## TC 2.2.4 is NOT COMPATIBLE AT THE MOMENT with Tekkit 3.1.2
+## TC 2.2.4 is NOT COMPATIBLE AT THE MOMENT with Tekkit 3.1.2. [[TC 2.1.8|Version history#wiki-tc-2-1-8]] might work. (TC 2.1.8 seems to [load fine](http://dev.bukkit.org/paste/6021/), can even generate a biome map)
 
 **Terain Control** can be used with Tekkit out of the box, however the extra blocks and ores in some of the mods (IndustrialCraft2 and Redpower) will not be created during world generation.  Each biome configuration must be edited to generate the Tekkit blocks.  Trees can also be planted this way, or custom [[BO2 Object|BO2-objects]] Trees can be created.
 
