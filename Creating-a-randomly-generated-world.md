@@ -6,7 +6,7 @@ After you have succesfully [[installed Terrain Control|Installation instructions
 
 * If you are on singleplayer, click Create New World, select Creative as the game mode and fill in a name for your world. Click on More World Options, and fill in 12 as the seed and choose TerrainControl as the world type.  Make sure Allow Cheats is on, you will need it for the `/tp` command.
 
-* If you are on Bukkit and have Multiverse you can use `/mv create world_name NORMAL -s 12 -g TerrainControl` to create the world and `/mv tp world_name` to teleport to it. You will just see a default world: you haven't yet changed any settings. So close the game/stop the server.
+* If you are on Bukkit and have Multiverse you can use `/mv create world_name NORMAL -s 12 -g TerrainControl` to create the world and `/mv tp world_name` to teleport to it. 
 
 * If you are on Bukkit and have another multiworld-management plugin, look up the documentation of that plugin on how to create a new world. Use 12 as the seed and TerrainControl as the generator name.
 
