@@ -48,10 +48,11 @@
       <ul>
         <!-- Start -->
         <li><a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation guide</a></li>
+        <li><a href="/Wickth/TerrainControl/wiki/TerrainControl-UI---What-is-it-about%3F">Terrain Control User Interface</a></li>
 
         <!-- Beginner -->
-        <li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a> - <em>Beginners</em></li>
-        <li><a href="/Wickth/TerrainControl/wiki/Creating-a-randomly-generated-world">How to create a basic randomly generated world</a> - <em>Beginners</em></li>
+        <li><a href="/Wickth/TerrainControl/wiki/Creating-a-randomly-generated-world">Beginners' tutorial without UI</a> - <em>Beginners</em></li>
+        <li><a href="/Wickth/TerrainControl/wiki/Beginners'-tutorial-with-User-Interface" class="internal absent">Beginners' tutorial with UI</a> - <em>Beginners</em></li>
 
         <!-- Intermediate -->
         <li><a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image" class="internal absent">How to create a world from an image</a> - <em>Intermediate</em></li>
