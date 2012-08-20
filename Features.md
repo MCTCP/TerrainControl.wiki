@@ -17,5 +17,11 @@
   * Ores and other materials (even custom blocks provided by mods!)
   * Trees and other flora
   * Water and lava deposits
+* Has a **[[User Interface|https://github.com/Wickth/TerrainControl/wiki/Features/_edit]]** created by [Genae](/Genae)
+  * Never make spelling mistakes again
+  * Sliders for numeric variables, which dynamically keep track of the min and max values
+  * Automatically sets up a CraftBukkit server which will test your world or just one biome
+  * Easily copy resources and mobs between biomes
+  * And **many** more features
 * Enable or disable Minecraft's villages, strongholds, abandoned mines and pyramids
 * Revert to Minecraft 1.7's terrain generator to continue expanding your legacy worlds
