@@ -1,4 +1,4 @@
-***This tutorial is about getting you started with Terrain Control without the User Interface. It is written for both singleplayer and multiplayer. You will directly edit the configuration files. If you would like to use the User Interface, read [[this tutorial|Terrain Control User Interface]].***
+***This tutorial is about getting you started with Terrain Control without the User Interface. It is written for both singleplayer and multiplayer. You will directly edit the configuration files. If you would like to use the User Interface, read [[this tutorial|Beginners' tutorial with User Interface]].***
 
 Welcome, new user!
 
