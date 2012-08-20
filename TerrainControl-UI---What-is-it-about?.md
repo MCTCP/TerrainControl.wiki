@@ -7,7 +7,7 @@ But what is this? There is a small picture at the right top of this UI.... let's
 
 ## And what should this be good for?
 
-It's a little bit like a Touchscreen. A mouse is faster, more precise, more efficent, and you don't have to clean them every 20 seconds. But a touchscreen is intuitive and so easier to understand. It is psychologically easier to use a User Interface than to tip boring black text into boring black-white ConfigFiles. But is it of any use? Well, it prevents a lot of common mistakes, here a short list:
+It's a little bit like a Touchscreen. A mouse is faster, more precise, more efficent, and you don't have to clean it every 20 seconds. But a touchscreen is intuitive and so easier to understand. It is psychologically easier to use a User Interface than to tip boring black text into boring black-white ConfigFiles. But is it of any use? Well, it prevents a lot of common mistakes, here a short list:
 * It is not possible to use malformed settings, eg. BiomeMode:FromImaaaage
 * You can not input wrong number formats, eg. WaterLevelMin: 0.5
 * The numbers have min and max values, so you can't use to big or small values, e.g BiomeTemperatur:-15
