@@ -27,4 +27,4 @@ Some of those values also have changing Max Values, like IceSize. This varible d
 
 ## This sounds nice, where are the negative aspects?
 
-Well, I don't think there are t many negative aspekts, because: This is just mdifying config files, if you want you can always go back to them and work on the old way.
+Well, I don't think there are to many negative aspekts, because: This is just mdifying config files, if you want you can always go back to them and work on the old way.
