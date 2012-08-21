@@ -21,7 +21,7 @@
         <li>Fine-tune resource distribution to your taste</li>
         <li>Add custom objects and trees to your world</li>
         <li>Enable or disable Minecraft's villages, strongholds, pyramids and abandoned mines</li>
-        <li>Has an <a href="/Wickth/TerrainControl/wiki/TerrainControl-UI---What-is-it-about%3F">User Interface</a> (by <a href="/Genae">Genae</a>) to easily modify the config files</li>
+        <li>Has an <a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">User Interface</a> (by <a href="/Genae">Genae</a>) to easily modify the config files</li>
         <li>Revert to Minecraft 1.7's terrain generator to continue expanding your legacy worlds</li>
       </ul>
       To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>all of Terrain
@@ -55,7 +55,7 @@
       <ul>
         <!-- Start -->
         <li><a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation guide</a></li>
-        <li><a href="/Wickth/TerrainControl/wiki/TerrainControl-UI---What-is-it-about%3F">Terrain Control User Interface</a></li>
+        <li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a></li>
 
         <!-- Beginner -->
         <li><a href="/Wickth/TerrainControl/wiki/Creating-a-randomly-generated-world">Beginners' tutorial without UI</a> - <em>Beginners</em></li>
@@ -71,7 +71,7 @@
          <li><a href="/Wickth/TerrainControl/wiki/Advanced-biomes-customization" class="internal absent">Advanced biomes customization</a> - <em>Advanced</em></li>
 
          <!-- Other -->
-         <li><a class="internal present" href="/Wickth/TerrainControl/wiki/Examples">Examples page</a></li>
+         <li><a href="/Wickth/TerrainControl/wiki/Examples">Examples page</a></li>
       </ul>
     </td>
     <td>
