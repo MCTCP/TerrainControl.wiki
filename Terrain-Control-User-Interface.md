@@ -4,6 +4,7 @@
 
 ***
 
+
 ## So, what is this so called TerrainControl UI?
 
 Well, this is a User Interface, somehow a hull (a so called High-Level-Component) for the config Files. It is no plugin, so you will not have to start this with craftbukkit or another Mincraft related software. Just doubleclick the .jar File will do. What you will see after the intro is a new Project, a default World. Here you can edit the worldConfig.ini, just as you did it before. You'll find different Tabs, most of them in the same order as in the config File itself. When you look on your left, there are some Tabs called World, Biome, Custom and Bo2s. When you change your focus to Biome, you'll find the settings for the Biome Configs. Also almost equal to the COnfig file itself. BUT: There are quite nice changes in the Resource and Mob Spawning section, but will have a lok at them later... And then there is the CustomBiome Tab _(WIP)_ Where you can find all your custom Biomes listed, you ever created (with the UI/loaded into the UI). You can add a description, add some photos and send them to your friends by exporting them into zip-Files_(WIP)_. Last but not least the Bo2s section is deactivated. I'll have to write a lot of code to get that ne working. It will provide a list of all Bo2s, a 3D preview(maybe even 3D editor?), an import for schematics, and so on...
