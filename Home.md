@@ -23,6 +23,7 @@
         <li>Enable or disable Minecraft's villages, strongholds, pyramids and abandoned mines</li>
         <li>Has an <a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">User Interface</a> (by <a href="/Genae">Genae</a>) to easily modify the config files</li>
         <li>Revert to Minecraft 1.7's terrain generator to continue expanding your legacy worlds</li>
+        <li>Generate a map from an Image</li>
       </ul>
       To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>all of Terrain
       Control's features</strong></a>!
