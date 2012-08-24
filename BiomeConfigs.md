@@ -123,7 +123,7 @@
 
 `UseWorldWaterLevel:true`
 
-> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** Set this to true to use the WaterLevelMax, WaterLevelMin, WaterBlock and IceBlock of this biome (see below). Set this this to false to use the WaterLevelMax, WaterLevelMin, WaterBlock and IceBlock inside the [[WorldConfig]].
+> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** Set this to false to use the WaterLevelMax, WaterLevelMin, WaterBlock and IceBlock of this biome (see below). Set this to true to use the WaterLevelMax, WaterLevelMin, WaterBlock and IceBlock inside the [[WorldConfig]].
 
 `WaterLevelMax:64`
 
