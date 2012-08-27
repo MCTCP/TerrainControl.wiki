@@ -11,13 +11,13 @@ To understand them you need a little more background information. The Minecraft 
 
 
 ##Technical biomes
-There are also some 'technical biomes'. This section describes their function in the default settings. Keep in mind that you can change everything: if you would want, you could generate the TaigaHills biome as a border between jungles and deserts. 
+There are also some 'technical biomes'. This section describes their function in the default settings, and maybe inspires you to create your own. Keep in mind that you can change everything: if you would want, you could even generate the TaigaHills biome as a border between jungles and deserts.
 
 River is one of the technical biomes: it's called a river, but it is just a biome with a lot of water. The world generator places that biome on top of the continents (in the shape of a river), and when a frozen area generates on top of a river, the biome FrozenRiver generates instead (however you can toggle this off). You can edit the RiverBiomeConfig to generate something that doesn't look like a river at all: 
 
 <Like I said, this page is under construction. Imagine a picture with a mountain in a river shape>
 
-There are also some Hill-biomes: TaigaHills, JungleHills, DesertHills and ForestHills. Those are added as a `IsleBiome` and they generate inside the Taiga, Jungle, Desert and Forest. When you see a large hill inside one of these biomes, you can be sure that you are looking to a HillsBiome. (Extreme Hills is added to the 'NormalBiomes' and doesn't generate inside other biomes). River (which is just a biome with much water) is also added as a `IsleBiome`: it is generated inside the swamps.
+There are also some Hill-biomes: TaigaHills, JungleHills, DesertHills and ForestHills. Those are added as a `IsleBiome` and they generate inside the Taiga, Jungle, Desert and Forest. When you see a large hill inside one of these biomes, you can be sure that you are looking to a HillsBiome. (Extreme Hills is added to the 'NormalBiomes' and doesn't generate inside other biomes). River (which is just a biome with much water) is also added as a `IsleBiome`: it is generated as an isle inside the swamps.
 
 MushroomIslandShore is generated as a `BorderBiome` between the MushroomIsland and all other biomes (usually an ocean) to smooth out the transition, and Extreme Hills Edge (also a `BorderBiome`) is added to smooth out the transitions between the Extreme Hills and most other biomes. 
 
@@ -26,12 +26,50 @@ Most people working with Terrain Control use a lot of technical biomes to genera
 <Here should be a biome map of that mountain range>
 
 ##NormalBiomes
-*Here we are removing and adding some NormalBiomes, and also play around with LandRarity/Size.*
+Here you can see a map of just land and ocean.
+
+![Biome map with green and blue areas](http://i.imgur.com/U4I1B.png)
+
+The green areas are filled with the `NormalBiomes` and the blue areas are filled with the biome Ocean.
+
+You can use the variable `LandRarity` to adjust the ratio between land and ocean:
+
+![Comparing some LandRarity values](http://i.imgur.com/iFWCE.png)
+
+Now it's time to see how that green land is filled. If you look at the `NormalBiomes` variable, you will see the following:
+
+`NormalBiomes:Desert,Forest,Extreme Hills,Swampland,Plains,Taiga,Jungle`
+
+Which gives the following biome map (as you can see, we have zoomed in):
+
+![Biome map](http://i.imgur.com/b3dva.png)
+
+If you want a hot world, you can remove most biomes from `NormalBiomes`:
+
+`NormalBiomes:Desert,Jungle`
+
+![Biome map](http://i.imgur.com/3UO3L.png)
+
+(If you still see some cold areas ingame, it's because of the `IceBiomes`. We see about them later.)
+
+You can also add biomes that are normally not a `NormalBiome` to the list. Here we add the biome `MushroomIsland` as a `NormalBiome` (now it generates both as an island in the biome Ocean and as a `NormalBiome`:
+
+`NormalBiomes:Desert,Jungle,MushroomIsland`
+
+![Biome map](http://i.imgur.com/AJhT8.png)
+
+<TODO: picture of Mushroom biome>
+
+That was it for `NormalBiomes` for now. Later on we will add our own custom biomes.
 
 ##IsleBiomes
-*Here we play around with some isle biomes*
+*TODO: Here we play around with some isle biomes*
 
 ##BorderBiomes
 
+
 ##IceBiomes
+
+##CustomBiomes
+
 -->
