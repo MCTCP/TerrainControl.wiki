@@ -41,4 +41,4 @@ Ore(247,7,8,100,0,64,STONE)
 
 * If you make custom BO2's with IC2 Rubber Wood it won't have rubber in it, but the leaves will drop the correct saplings which can be planted and will grow into normal rubber trees.
 
-<em>by bootswithdefer</em>
+*by bootswithdefer*
