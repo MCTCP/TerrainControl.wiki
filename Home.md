@@ -81,9 +81,10 @@
         <li><a href="/Wickth/TerrainControl/wiki/Variable-names">Variable names</a> - <em>Quick Note</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/WorldConfig">WorldConfig</a> - <em>Summary</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a> - <em>Summary</em></li>
+        <li><a href="/Wickth/TerrainControl/wiki/Biome-Placement">Biome Placement</a> - <em>Detailed</em></li>
+        <li><a href="/Wickth/TerrainControl/wiki/Resources-queue">Resources queue</a> - <em>Detailed</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a> - <em>Summary</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/Cave-Variables" class="internal absent">Cave Variables</a> - <em>Detailed</em></li>
-         <li><a href="/Wickth/TerrainControl/wiki/Biome-Placement">Biome Placement</a> - <em>Detailed</em>
         <li><a href="/Wickth/TerrainControl/wiki/World-Height" class="internal absent">World Height</a> - <em>Detailed</em>
         <li><a href="/Wickth/TerrainControl/wiki/Tekkit">Tekkit or other mods</a> - <em>Other</em></li></li>
       </ul>
