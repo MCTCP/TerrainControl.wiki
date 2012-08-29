@@ -57,14 +57,14 @@ Most options share the same arguments. `Block` is the block name or id that shou
 
 `SmallLake(Block[.BlockData],Frequency,Rarity,MinAltitude,MaxAltitude)`
 
-> Generates a small lake like [this](http://www.minecraftwiki.net/wiki/Generated_Structures#Lakes) on the surface.
+Generates a small lake like [this](http://www.minecraftwiki.net/wiki/Generated_Structures#Lakes) on the surface.
 
 ##<a name="wiki-undergroundlake"></a>UnderGroundLake
 *[Back to top](#top)*
 
 `UnderGroundLake(MinSize,MaxSize,Frequency,Rarity,MinAltitude,MaxAltitude)`
 
-> Generates a small underground lake.
+Generates a small underground lake.
 
 ##<a name="wiki-dungeon"></a>Dungeon
 *[Back to top](#top)*
