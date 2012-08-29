@@ -1,4 +1,4 @@
-In each [[BiomeConfig|BiomeConfigs]] you will find the resources queue. Here all the things that populate your biomes can be added, removed or modified. Here is an example resource queue of the Jungle biome:
+<a name="wiki-top"></a>In each [[BiomeConfig|BiomeConfigs]] you will find the resources queue. Here all the things that populate your biomes can be added, removed or modified. Here is an example resource queue of the Jungle biome:
 
     SmallLake(WATER,4,7,8,120)
     SmallLake(LAVA,2,3,8,120)
@@ -29,36 +29,50 @@ In each [[BiomeConfig|BiomeConfigs]] you will find the resources queue. Here all
 Most options share the same arguments. `Block` is the block name or id that should generate. `BlockData` is the block data of that block. For block ids and block data, see [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values). `Frequency` is how many times Terrain Control tries to place that resource per chunk. `Rarity` is how many change each attempt has. `MinAltitude` and `MaxAltitude` are the minimum and maximum y-coordinate where the resource should generate. `BlockSource` is the block which the resource needs to generate. For example, ores are generated inside stone, and tall gras is generated on top of grass or dirt.
 
 ##<a name="wiki-smalllake"></a>SmallLake
+*[Back to top](#top)*
+
 `SmallLake(Block[.BlockData],Frequency,Rarity,MinAltitude,MaxAltitude)`
 
 > Generates a small lake like [this](http://www.minecraftwiki.net/wiki/Generated_Structures#Lakes) on the surface.
 
 ##<a name="wiki-undergroundlake"></a>UnderGroundLake
+*[Back to top](#top)*
+
 `UnderGroundLake(MinSize,MaxSize,Frequency,Rarity,MinAltitude,MaxAltitude)`
 
 > Generates a small underground lake.
 
 ##<a name="wiki-dungeon"></a>Dungeon
+*[Back to top](#top)*
+
 `Dungeon(Frequency,Rarity,MinAltitude,MaxAltitude)`
 
 Generates a small dungeon with a spawner and some loot.
 
 ##<a name="wiki-ore"></a>Ore
+*[Back to top](#top)*
+
 `Ore(Block[.BlockData],Size,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])`
 
 Generates a ore vein. Note: underground dirt and gravel patches are also generated using the ore generator.
 
 ##<a name="wiki-underwaterore"></a>UnderWaterOre
+*[Back to top](#top)*
+
 `UnderWaterOre(Block,Size,Frequency,Rarity,BlockSource[,BlockSource2,BlockSource3.....])`
 
 Generates those circles at the bottom of water lakes.
 
 ##<a name="wiki-customobject"></a>CustomObject
+*[Back to top](#top)*
+
 `CustomObject()`
 
 Calls the BO2 generator.
 
 ##<a name="wiki-tree"></a>Tree
+*[Back to top](#top)*
+
 `Tree(Frequency,TreeType,TreeType_Chance[,Additional_TreeType,Additional_TreeType_Chance.....])`
 
 Generates a tree. Possible TreeTypes are Tree (the standard Minecraft tree), BigTree, Forest (actually a birch tree), HugeMushroom (not a tree, but also generated using the tree generator), SwampTree, Taiga1, Taiga2, JungleTree (big Jungle tree), CocoaTree (small Jungle tree, usually with some cocoa plants) and GroundBush (also not a tree, but generated using the tree generator).
@@ -68,6 +82,8 @@ Generates a tree. Possible TreeTypes are Tree (the standard Minecraft tree), Big
 Please note that there are never 10 trees in a chunk, simply because there isn't enough space for that.
 
 ##<a name="wiki-plant"></a>Plant
+*[Back to top](#top)*
+
 `Plant(Block[.BlockData],Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])`
 
 Generates a block, usually a plant, but it can be any block. Can also generate underground. 
@@ -75,6 +91,8 @@ Generates a block, usually a plant, but it can be any block. Can also generate u
 <!-- Source: see line 15 and 18 of https://github.com/Wickth/TerrainControl/blob/4cf2ce7859abde08504ff0f7e94991bfcd184f29/common/src/com/khorn/terraincontrol/generator/resourcegens/PlantGen.java -->
 
 ##<a name="wiki-grass"></a>Grass
+*[Back to top](#top)*
+
 `Grass(Block,BlockData,Frequency,Rarity,BlockSource[,BlockSource2,BlockSource3.....])`
 
 Generates a block, usually TALL_GRASS, but it can be any block. Cannot generate underground, but it can generate under leaves. 
@@ -82,16 +100,22 @@ Generates a block, usually TALL_GRASS, but it can be any block. Cannot generate 
 <!-- Source: see line 20 and 24 of https://github.com/Wickth/TerrainControl/blob/4cf2ce7859abde08504ff0f7e94991bfcd184f29/common/src/com/khorn/terraincontrol/generator/resourcegens/GrassGen.java -->
 
 ##<a name="wiki-liquid"></a>Liquid
+*[Back to top](#top)*
+
 `Liquid(Block,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])`
 
 Generates a liquid block at the side of a wall.
 
 ##<a name="wiki-abovewaterres"></a>AboveWaterRes
+*[Back to top](#top)*
+
 `AboveWaterRes(Block,Frequency,Rarity)`
 
 Not found in the example above. Generates a block on the water, like the lily pads in the swamp biomes.
 
 ##<a name="wiki-vines"></a>Vines
+*[Back to top](#top)*
+
 `Vines(Frequency,Rarity,MinAltitude,MaxAltitude)`
 
 This generates vines against hills and inside caves. The vines on the Jungle trees are generated by the tree itself.
