@@ -1,4 +1,26 @@
-<a name="wiki-top"></a>In each [[BiomeConfig|BiomeConfigs]] you will find the resources queue. Here all the things that populate your biomes can be added, removed or modified. Here is an example resource queue of the Jungle biome:
+<a name="wiki-top"></a>In each [[BiomeConfig|BiomeConfigs]] you will find the resources queue. Here all the things that populate your biomes can be added, removed or modified.
+
+##Jump to
+
+* [Example](#example)
+* [Arguments](#arguments)
+* [SmallLake](#smalllake)
+* [UnderGroundLake](#undergroundlake)
++ [Dungeon](#dungeon)
+* [Ore](#ore)
+* [UnderWaterOre](#underwaterore)
+* [CustomObject](#customobject)
+* [Tree](#tree)
+* [Plant](#plant)
+* [Grass](#grass)
+* [Liquid](#liquid)
+* [AboveWaterRes](#abovewaterres)
+* [Vines](#vines)
+
+##<a name="wiki-example"></a>Example
+*[Back to top](#top)*
+
+Here is an example resource queue of the Jungle biome:
 
     SmallLake(WATER,4,7,8,120)
     SmallLake(LAVA,2,3,8,120)
@@ -25,6 +47,8 @@
     Liquid(WATER,20,100,8,128,STONE)
     Liquid(LAVA,10,100,8,128,STONE)
 
+##<a name="wiki-arguments"></a>Arguments
+*[Back to top](#top)*
 
 Most options share the same arguments. `Block` is the block name or id that should generate. `BlockData` is the block data of that block. For block ids and block data, see [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values). `Frequency` is how many times Terrain Control tries to place that resource per chunk. `Rarity` is how many change each attempt has. `MinAltitude` and `MaxAltitude` are the minimum and maximum y-coordinate where the resource should generate. `BlockSource` is the block which the resource needs to generate. For example, ores are generated inside stone, and tall gras is generated on top of grass or dirt.
 
