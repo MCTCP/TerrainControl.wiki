@@ -38,7 +38,7 @@
       </a>
       <br />
       <a href="http://dev.bukkit.org/server-mods/terrain-control/files/13-terrain-control-v2-2-4/">
-        2.2.4 for multiplayer 1.3.1
+        2.2.4 for multiplayer 1.3.1/1.3.2
       </a>
       <h4>Dev versions</h4>
       <a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2.5dev.zip">
@@ -46,7 +46,7 @@
       </a>
       <br />
       <a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.5dev.jar">
-        2.2.5 for multiplayer 1.3.1
+        2.2.5 for multiplayer 1.3.1/1.3.2
       </a>
     </td>
   </tr>
