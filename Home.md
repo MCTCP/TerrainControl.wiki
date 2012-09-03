@@ -28,7 +28,7 @@
       To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>all of Terrain
       Control's features</strong></a>!
     </td>
-    <td width="300">
+    <td width="310">
       <h3>Download</h3>
       <a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation instructions</a><br />
       <a href="/Wickth/TerrainControl/wiki/Version-history">Version history</a>
@@ -103,7 +103,7 @@
         <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/">GenerationDepth and LandSize/Rarity Explained</a> <em>by thedeadlytao</em></li>
       </ul>
     </td>
-    <td colspan="1">
+    <td>
       <h3>Useful links</h3>
       <ul>
         <li><strong><a href="http://dev.bukkit.org/server-mods/terrain-control/">Terrain Control's home</a></strong> on BukkitDev</li>
@@ -113,7 +113,12 @@
         <li><a href="https://github.com/Wickth/TerrainControl/issues">Issue tracker</a> on GitHub</li>
         <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/">Known issues+workarounds</a> on BukkitDev</li>
         <li>A <a href="http://us7.chatzy.com/87388628496904">chatroom</a>, made by <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/39493-terrain-control-live-chatroom/#p1">cukli</a></li>
-        <li><a href="http://kartwork.de/annocraft2165/html/ready_to_use.html">Ready to use world kit</a> <em>by mysource</em></li>
+        <li>
+          Premade configs: 
+          <a href="http://kartwork.de/annocraft2165/html/ready_to_use.html">part 1</a>
+          <a href="http://www.kartwork.de/tutorial/html/downloads.html">and 2</a>
+          <em>by mysource</em>
+        </li>
         <li><a href="http://kartwork.de/tutorial/html/testworld.html">Testworld with many biomes</a> <em>by mysource</em></li>
       </ul>
     </td>
