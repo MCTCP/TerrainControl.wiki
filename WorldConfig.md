@@ -310,7 +310,7 @@
 
 `caveSystemPocketMaxSize:4`
 
-> When triggered using `caveSystemPocketChange`, overrides `caveFrequency`
+> When triggered using `caveSystemPocketChance`, overrides `caveFrequency`
 
 `evenCaveDistribution:false`
 
