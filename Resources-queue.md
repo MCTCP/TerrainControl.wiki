@@ -101,9 +101,9 @@ Calls the BO2 generator.
 
 Generates a tree. Possible TreeTypes are Tree (the standard Minecraft tree), BigTree, Forest (actually a birch tree), HugeMushroom (not a tree, but also generated using the tree generator), SwampTree, Taiga1, Taiga2, JungleTree (big Jungle tree), CocoaTree (small Jungle tree, usually with some cocoa plants) and GroundBush (also not a tree, but generated using the tree generator).
 
-`Tree(10,Forest,20,BigTree,10,Tree,100)` means that Terrain Control tries to generate ten trees in a chunk. It first tries to generate a birch tree with 20% change. If it fails to generate a birch tree it tries to generate a BigTree with 10% change. If that also fails, it tries to generate a normal tree with 100% change.
+`Tree(10,Forest,20,BigTree,10,Tree,100)` means that Terrain Control tries to generate ten trees in a chunk. It first tries to generate a birch tree with a 20% chance. If it fails to generate a birch tree it tries to generate a BigTree with a 10% chance. If that also fails, it tries to generate a normal tree with a 100% chance.  
 
-Please note that there are never 10 trees in a chunk, simply because there isn't enough space for that.
+Please note that a 100% chance does not guarantee a tree generates, there still needs to be enough space. There are never 10 trees in a chunk, simply because there isn't enough space for that.
 
 ##<a name="wiki-plant"></a>Plant
 *[Back to top](#top)*
