@@ -74,7 +74,7 @@
 
 `LandFuzzy:6`
 
-> Generates more lakes at the edge of the continent. As a side effect, the continent will also get a bit larger. Must be from 0 to `GenerationDepth` - `LandSize`.
+> Generates more lakes (=small ocean biomes) at the edge of the continent. As a side effect, the continent will also get a bit larger. Must be from 0 to `GenerationDepth` - `LandSize`. Map of the edge of a continent:
 
 ![Comparing...](http://i.imgur.com/lQXiJ.png)
 
