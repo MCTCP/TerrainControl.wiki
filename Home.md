@@ -1,6 +1,6 @@
 <table>
   <tr valign="top">
-    <th align="center" colspan="3"><font size="4">Terrain Control Wiki</font></th>
+    <th align="center" colspan="2"><font size="4">Terrain Control Wiki</font></th>
   </tr>
   <tr valign="top">
     <td>
