@@ -1,26 +1,25 @@
-***Under construction.***
+***Under construction. The IsleBiomes, BorderBiomes and IceBiomes still need to be described.***
 
-This tutorial will help you shaping your world. In this tutorial `ModeBiome:Normal` is described, and not `ModeBiome:OldGenerator` and also not `ModeBiome:FromImage`. The tutorial is written for both singleplayer and multiplayer, with or without the [[User Interface|Terrain Control User Interface]].
+This tutorial will help you shaping your world. In this tutorial `ModeBiome:Normal` is described, and not `ModeBiome:OldGenerator` and also not `ModeBiome:FromImage`. The tutorial is written for both singleplayer and multiplayer, with or without the [[User Interface|Terrain Control User Interface]]. You should already have installed Terrain Control and you should also know how to change the settings and how to regenerate the world. If not, look [[here|Installation instructions]] for the installation instructions and [[here|Beginners' tutorial without the UI]]  for a beginners' tutorial.
 
 Start again with a new world. First of all, open the [[WorldConfig.ini|WorldConfig]] file and look at the settings below 'Biome Generator Variables' (for the UI: World tab -> Biomes tab). Scroll a little bit down and you will see four variables:
 
 `NormalBiomes`, `IceBiomes`, `IsleBiomes` and `BorderBiomes`.
 
-To understand them you need a little more background information. The Minecraft world is made of continents. On the mainland the `NormalBiomes` generate. The rest is filled by the biome Ocean. To make things a bit more interesting you can give biomes a border (for example, beaches are a border between the biome Ocean and most other biomes) using the `BorderBiomes`. Also you can generate biomes inside other biomes. They are called `IsleBiomes`. For example, MushroomIsland is a isle biome inside the Ocean biome. Some areas of the map are marked as 'frozen'. When a frozen area is generated on top of a continent one of the `IceBiomes` will spawn (instead of a 'NormalBiome'). If it's generated on top of an ocean the biome FrozenOcean will spawn (however you can toggle this off).
-
+To understand them you need a little more background information. The Minecraft world is made of continents. On the mainland the `NormalBiomes` generate. The rest is filled by the biome Ocean. To make things a bit more interesting you can give biomes a border (for example, beaches are a border between the biome Ocean and most other biomes) using the `BorderBiomes`. Also you can generate biomes inside other biomes. They are called `IsleBiomes`. For example, MushroomIsland is a isle biome inside the Ocean biome. Some areas of the map are marked as 'frozen'. When a frozen area is generated on top of a continent one of the `IceBiomes` will spawn (instead of one of the 'NormalBiomes'). If it's generated on top of an ocean the biome FrozenOcean will spawn (however you can toggle this off).
 
 ##Technical biomes
-There are also some 'technical biomes'. This section describes their function in the default settings, and maybe inspires you to create your own. Keep in mind that you can change everything: if you would want, you could even generate the TaigaHills biome as a border between jungles and deserts.
+There are also some 'technical biomes'. They are not considered as a true biome, but they make the terrain more varied. This section describes their function in the default settings, and maybe inspires you to create your own. Keep in mind that you can change everything: if you would want, you could even generate the TaigaHills biome as a border between jungles and deserts.
 
 River is one of the technical biomes: it's called a river, but it is just a biome with a lot of water. The world generator places that biome on top of the continents (in the shape of a river), and when a frozen area generates on top of a river, the biome FrozenRiver generates instead (however you can toggle this off). You can edit the RiverBiomeConfig to generate something that doesn't look like a river at all: 
 
 ![Mountain generated using the river algorithm](http://i.imgur.com/zdn9jl.png)
 
-There are also some Hill-biomes: TaigaHills, JungleHills, DesertHills and ForestHills. Those are added as a `IsleBiome` and they generate inside the Taiga, Jungle, Desert and Forest. When you see a large hill inside one of these biomes, you can be sure that you are looking to a HillsBiome. (Extreme Hills is added to the 'NormalBiomes' and doesn't generate inside other biomes). River (which is just a biome with much water) is also added as a `IsleBiome`: it is generated as an isle inside the swamps.
+There are also some Hill-biomes: TaigaHills, JungleHills, DesertHills and ForestHills. Those are added as a `IsleBiome` and they generate inside the Taiga, Jungle, Desert and Forest. When you see a large hill inside one of these biomes, you can be sure that you are looking to a HillsBiome. (Although Extreme Hills is added to the 'NormalBiomes' and doesn't generate inside other biomes). River, which is just a biome with much water, is also added as a `IsleBiome`: it is generated as an isle inside the swamps.
 
 MushroomIslandShore is generated as a `BorderBiome` between the MushroomIsland and all other biomes (usually an ocean) to smooth out the transition, and Extreme Hills Edge (also a `BorderBiome`) is added to smooth out the transitions between the Extreme Hills and most other biomes. 
 
-Most people working with Terrain Control use a lot of technical biomes to generate the terrain they want. They are used to smooth out the transition between two biomes, to make a biome more interesting, to generate snow peaks, etcetera. For example, [Burckhart](/Burckhart) [has used](http://dev.bukkit.org/server-mods/terrain-control/forum/41337-nested-biomes/#p2) a lot of `BorderBiomes` and `IsleBiomes` to generate a mountain range.
+Most people working with Terrain Control use a lot of technical biomes to generate the terrain they want. They use them to smooth out the transition between two biomes, to make a biome more varied, to generate snow peaks, etcetera. For example, [Burckhart](/Burckhart) [has used](http://dev.bukkit.org/server-mods/terrain-control/forum/41337-nested-biomes/#p2) a lot of `BorderBiomes` and `IsleBiomes` to generate a mountain range.
 
 ![Biome map of that mountain range](http://i.imgur.com/yXIuxl.png)
 
@@ -79,4 +78,4 @@ After each entry in the list you will see a ":" with a number after it (if you d
 
 `CustomBiomes:MyBiome:50,MyOtherBiome:51`
 
-This is the biome id which is saved in the world. Never change this without resetting the world! (Imagine you had a custom Jungle biome with id 50, and now the id 50 is used by a snow biome. This would cause all custom Jungles to be frozen!) Also, never use a id that is already in use by vanilla. Currently vanilla uses the id's 0-22, but as new biomes are added to vanilla, new biome id's will be used. If you use a biome id above 40 you should be fine.
+This is the biome id which is saved in the world. Never change this without resetting the world! (Imagine you had a custom Jungle biome with id 50, and now the id 50 is used by a snow biome. This would cause all custom Jungles to be frozen!) Also, never use a id that is already in use by vanilla. Currently vanilla uses the ids 0-22, but as new biomes are added to vanilla, new biome ids will be used. If you use a biome id above 40 you should be save for a very long time.
