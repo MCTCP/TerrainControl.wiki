@@ -14,7 +14,7 @@ There are also some 'technical biomes'. This section describes their function in
 
 River is one of the technical biomes: it's called a river, but it is just a biome with a lot of water. The world generator places that biome on top of the continents (in the shape of a river), and when a frozen area generates on top of a river, the biome FrozenRiver generates instead (however you can toggle this off). You can edit the RiverBiomeConfig to generate something that doesn't look like a river at all: 
 
-<Like I said, this page is under construction. Imagine a picture with a mountain in a river shape>
+![Mountain generated using the river algorithm](http://i.imgur.com/zdn9jl.png)
 
 There are also some Hill-biomes: TaigaHills, JungleHills, DesertHills and ForestHills. Those are added as a `IsleBiome` and they generate inside the Taiga, Jungle, Desert and Forest. When you see a large hill inside one of these biomes, you can be sure that you are looking to a HillsBiome. (Extreme Hills is added to the 'NormalBiomes' and doesn't generate inside other biomes). River (which is just a biome with much water) is also added as a `IsleBiome`: it is generated as an isle inside the swamps.
 
@@ -22,7 +22,7 @@ MushroomIslandShore is generated as a `BorderBiome` between the MushroomIsland a
 
 Most people working with Terrain Control use a lot of technical biomes to generate the terrain they want. They are used to smooth out the transition between two biomes, to make a biome more interesting, to generate snow peaks, etcetera. For example, [Burckhart](/Burckhart) [has used](http://dev.bukkit.org/server-mods/terrain-control/forum/41337-nested-biomes/#p2) a lot of `BorderBiomes` and `IsleBiomes` to generate a mountain range.
 
-<Here should be a biome map of that mountain range>
+![Biome map of that mountain range](http://i.imgur.com/yXIuxl.png)
 
 ##NormalBiomes
 Here you can see a map of just land and ocean.
