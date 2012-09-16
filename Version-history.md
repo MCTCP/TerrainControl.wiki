@@ -1,4 +1,4 @@
-On this page you could read how the plugin expanded over time. Starting as a single player mod for Minecraft Alpha that could only modify the biome sizes it grow to what is it now. The plugin has been abandoned multiple times, but always some other author took over the project (and renamed it).
+On this page you could read how the plugin expanded over time. Starting as a single player mod for Minecraft Alpha that could only modify the biome size it grew to what is it now. The plugin has been abandoned multiple times, but always some other author took over the project (and renamed it).
 
 #<a name="wiki-tc"></a>Terrain Control
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added.
