@@ -280,41 +280,43 @@
 ##<a name="wiki-cave-variables"></a>Cave Variables
 *[Back to top](#top)*
 
+This information has been copied from Bucyruss' [[BiomeTerrainMod|Version history#wiki-btm]].
+
 `caveRarity:7`
 
-> TerrainControl attempts once per chunk to create a cave or cave system. This is chance of success on that attempt.
+> This controls the odds that a given chunk will host a single cave and/or the start of a cave system.
 
 `caveFrequency:40`
 
-> If successful, it tries to add this many caves in that chunk. The actual number of caves is much lower. Input of 40 tends to result in 5-6 caves or cave systems starting per chunk.
+> The number of times the cave generation algorithm will attempt to create single caves and cave systems in the given chunk. This value is larger because the likelihood for the cave generation algorithm to bailout is fairly high and it is used in a randomizer that trends towards lower random numbers. With an input of 40 (default) the randomizer will result in an average random result of 5 to 6. This can be turned off by setting the "even cave distribution" setting (below) to true.
 
 `caveMinAltitude:8`
 
 `caveMaxAltitude:128`
 
-> Altitude of the caves.
+> Sets the minimum and maximum altitudes at which caves will be generated. These values are used in a randomizer that trends towards lower numbers so that caves become more frequent the closer you get to the bottom of the map. Setting even cave distribution (above) to true will turn off this randomizer and use a flat random number generator that will create an even density of caves at all altitudes.
 
 `individualCaveRarity:25`
 
-> Chance that any cave made during `caveFrequency` will generate without a connecting cave or system. Will also attempt to create a pocket - a higher than normal density of cave systems nearby, however no guarantee of connecting to it.
+> The odds that the cave generation algorithm will generate a single cavern without an accompanying cave system. Note that whenever the algorithm generates an individual cave it will also attempt to generate a pocket of cave systems in the vicinity (no guarantee of connection or that the cave system will actually be created).
 
 `caveSystemFrequency:1`
 
-> Number of attempts during " caveFreqency" to start a system instead of continuing a single cave. Warning: high values cause extremely slow world generation and lag.
+> The number of times the algorithm will attempt to start a cave system in a given chunk per cycle of the cave generation algorithm (see cave frequency setting above). Note that setting this value too high with an accompanying high cave frequency value can cause extremely long world generation time.
 
 `caveSystemPocketChance:0`
 
-> Adds additional attempts for cave pocket after "individualCaveRarity" attempts.
+> This can be set to create an additional chance that a cave system pocket (a higher than normal density of cave systems) being started in a given chunk. Normally, a cave pocket will only be attempted if an individual cave is generated, but this will allow more cave pockets to be generated in addition to the individual cave trigger.
 
 `caveSystemPocketMinSize:0`
 
 `caveSystemPocketMaxSize:4`
 
-> When triggered using `caveSystemPocketChance`, overrides `caveFrequency`
+> The minimum and maximum size that a cave system pocket can be. This modifies/overrides the cave system frequency setting (above) when triggered.
 
 `evenCaveDistribution:false`
 
-> Turns off the whole cave randomizer = CAVES EVERYWHERE!
+> Setting this to true will turn off the randomizer for cave frequency (above). Do note that if you turn this on you will probably want to adjust the cave frequency down to avoid long load times at world creation.
 
 ##<a name="wiki-canyon-variables"></a>Canyon Variables
 *[Back to top](#top)*
