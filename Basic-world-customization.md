@@ -1,4 +1,4 @@
-***Under construction. The IsleBiomes, BorderBiomes and IceBiomes still need to be described.***
+***Under construction. The IsleBiomes and BorderBiomes still need to be described.***
 
 This tutorial will help you shaping your world. In this tutorial `ModeBiome:Normal` is described, and not `ModeBiome:OldGenerator` and also not `ModeBiome:FromImage`. The tutorial is written for both singleplayer and multiplayer, with or without the [[User Interface|Terrain Control User Interface]]. You should already have installed Terrain Control and you should also know how to change the settings and how to regenerate the world. If not, look [[here|Installation instructions]] for the installation instructions and [[here|Beginners' tutorial without the UI]]  for a beginners' tutorial.
 
@@ -65,7 +65,11 @@ That was it for `NormalBiomes` for now. Later on we will add our own custom biom
 *TODO*
 
 ##IceBiomes
-*TODO*
+Some parts of the world are marked as 'frozen'. If a frozen area is generated on top of a continent, one of the `IceBiomes` will spawn. If a frozen area is generated on top of a river, the biome FrozenRiver will spawn instead. You can toggle this off by setting `FrozenRivers` ([[WorldConfig]]) to false. If a frozen area is generated on top of an ocean, the biome FrozenOcean will spawn. You can toggle this off by setting `FrozenOcean` ([[WorldConfig]]) to false.
+
+You can change the probability of the frozen areas by changing the `IceRarity` variable. Lower values give less frozen areas, higher values will make more parts of the map frozen.
+
+Please note that the temperature of the biome is not determined by adding it to the `IceBiomes` list, but by the `BiomeTemperature` variable in the BiomeConfigs. You can have cold biomes in the `NormalBiomes` list (Taiga is an example of that in the default configs), and you can have hot biomes in the `IceBiomes` list. This makes the name `IceBiomes` a little misleading.
 
 ##CustomBiomes
 By default only the vanilla biomes are in the BiomeConfigs folder. To add your own biome you must first add it to the `CustomBiomes` list. This will make Terrain Control generate it's settings file (or use the file if it already exists). However, it doesn't generate them in the world. Just like the vanilla biomes you must add it to one or more of the four biome lists. So your custom biome is always on at least two places in the WorldConfig.ini. 
