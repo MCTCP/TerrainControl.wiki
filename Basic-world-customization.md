@@ -24,6 +24,7 @@ Most people working with Terrain Control use a lot of technical biomes to genera
 ![Biome map of that mountain range](http://i.imgur.com/yXIuxl.png)
 
 ##NormalBiomes
+
 Here you can see a map of just land and ocean.
 
 ![Biome map with green and blue areas](http://i.imgur.com/U4I1B.png)
@@ -34,29 +35,26 @@ You can use the variable `LandRarity` to adjust the ratio between land and ocean
 
 ![Comparing some LandRarity values](http://i.imgur.com/iFWCE.png)
 
-Now it's time to see how that green land is filled. If you look at the `NormalBiomes` variable, you will see the following:
+Now it's time to see how that green land is filled. We set `LandRarity` on 100. If you look at the `NormalBiomes` variable, you will see the following:
 
 `NormalBiomes:Desert,Forest,Extreme Hills,Swampland,Plains,Taiga,Jungle`
 
-Which gives the following biome map (as you can see, we have zoomed in):
 
-![Biome map](http://i.imgur.com/b3dva.png)
+Which gives the following biome map (`IsleBiomes` and `IceBiomes` are removed so that the image looks cleaner):
+
+![Biome map](http://i.imgur.com/yIwBm.png)
 
 If you want a hot world, you can remove most biomes from `NormalBiomes`:
 
 `NormalBiomes:Desert,Jungle`
 
-![Biome map](http://i.imgur.com/3UO3L.png)
+![Biome map](http://i.imgur.com/w5maC.png)
 
 (If you still see some cold areas ingame, it's because of the `IceBiomes`. We see about them later.)
 
-You can also add biomes that are normally not a `NormalBiome` to the list. Here we add the biome `MushroomIsland` as a `NormalBiome` (now it generates both as an island in the biome Ocean and as a `NormalBiome`):
+You can change the rarity of the biomes in the [[BiomeConfigs]]. If you want to have less jungles in your world, go to the JungleBiomeConfig.ini and set `BiomeRarity` (which is actually the biome probability) to 25.
 
-`NormalBiomes:Desert,Jungle,MushroomIsland`
-
-![Biome map](http://i.imgur.com/AJhT8.png)
-
-<TODO: picture of Mushroom biome>
+![Biome map](http://i.imgur.com/EdkFL.png)
 
 That was it for `NormalBiomes` for now. Later on we will add our own custom biomes.
 
