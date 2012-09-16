@@ -284,7 +284,7 @@ without height factor.
 
 * Convert older bukkit version to be a plugin.
 
-# BiomeTerrain Mod
+#<a name="wiki-btm"></a> BiomeTerrain Mod
 
 During Minecraft Alpha, Bucyruss developed the mod that would once become Terrain Control. After version 3 he renamed the project to BiomeTeraain Mod. Multiplayer support was added in version 10. Read the original topic [here](http://www.minecraftforum.net/topic/71565-biometerrain-mod-v112-3-125-smp-updated/). When Minecraft Beta was released, Bucyruss disappeared and R-T-B [took over the project](http://www.minecraftforum.net/topic/127432-v14-01-biometerrainmod-update-re-read-readme/). I couldn't find the version history for R-T-B's updates, but below are all versions by Bucyruss.
 
