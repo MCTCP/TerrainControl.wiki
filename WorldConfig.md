@@ -62,9 +62,9 @@
 
 `LandRarity:97`
 
-> Land rarity from 100 to 1. Set it to 100 to completely disable oceans.
+> Land rarity from 100 to 1. Higher numbers give more land. Values are quite sensitive, look at the image. Set it to 100 to completely disable oceans.
 
-![Comparing...](http://i.imgur.com/52zzm.png)
+![Comparing...](http://i.imgur.com/iFWCE.png)
 
 > As you can see the oceans are completely gone with `LandRarity:100`.
 
