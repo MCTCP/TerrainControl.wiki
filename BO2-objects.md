@@ -79,7 +79,7 @@ After you have placed a BO2 object in the BOBPlugins folder, you might want to a
 
 `spawnInBiome=All`
 
-> A list of strings of possible biomes the object can spawn in. The possibilities are "All" or the name of the Biome, such as "Taiga" or "Desert".
+> A list of strings of possible biomes the object can spawn in. The possibilities are "All" or a name of a biome, such as "Taiga" or "Desert". Names need to **exactly** match the biome names. You can add multiple biomes with a comma like this: `spawnInBiome:Taiga,Desert`. Don't type spaces between the comma and the biome name!
 
 `groupId=`
 
