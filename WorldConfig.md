@@ -20,9 +20,9 @@
 
 > These are different generators that can be used to generate your terrain.
 
-> * Normal - This mode uses all the futures of the terrain generator, like the one in vanilla Minecraft.
+> * Normal - This mode uses all the features of the terrain generator. Biomes still look like the ones in vanilla Minecraft.
 > * OldGenerator - This generator will generate the terrain in the way the Minecraft Beta 1.7.3 terrain generator created it.
-> * TerrainTest - This generator creates terrain normally but no resources.
+> * TerrainTest - This generator creates terrain normally but adds no resources. Is faster than Normal.
 > * NotGenerate - This setting will create empty chunks of terrain.
 > * Default - This generator creates default terrain. Except the biomes, all the mod settings are ignored.
 
@@ -30,8 +30,8 @@
 
 > Here you can define how Biomes are to be generated. The following settings are available:
 
-> * Normal - Uses all TerrainControl features. 
-> * FromImage - get biomes from image file. See 'Biome Image Generator Variables' below for more information.
+> * Normal - Uses all features of Terrain Control. Even with the default settings your biomes will be placed diffently than vanilla Minecraft.
+> * FromImage - Reads the biomes from an image file. See 'Biome Image Generator Variables' below for more information.
 > * OldGenerator - Generates biomes like in Minecraft Beta 1.7.3.
 > * Default - Means the default biome generator of vanilla Minecraft will be used.
 
@@ -48,9 +48,9 @@
 
 > All sizes (`*Size`) must be smaller than this.
 
-> So if you want big objects (biomes/rivers/etc.) you must set size of it near 0.
+> So if you want big objects (biomes/rivers/etc.) you must set size of that objects near 0.
 
-> If you want small objects you must set size of object near `GenerationDepth`.
+> If you want small objects you must set size of the objects near `GenerationDepth`.
 
 > Also small values (about 1-2) and big values (about 20) may affect generator performance.
 
@@ -86,7 +86,7 @@
 
 `IceSize:3`
 
-> Ice area size from 0 to `GenerationDepth`. Making `IceSize` smaller will make the size of the areas where the `IceBiomes` spawn larger, but rarer. It doesn't control the `NormalBiomes` that have a low temperature, like Taiga in the default settings. Comparing `IceSize:3` with `IceSize:1` gives this result:
+> Ice area size from 0 to `GenerationDepth`. Making `IceSize` smaller will make the size of the areas where the `IceBiomes` spawn larger, but rarer (it generates them on another zoom level). It doesn't control the `NormalBiomes` that have a low temperature, like Taiga in the default settings. Comparing `IceSize:3` with `IceSize:1` gives this result:
 
 ![Comparing...](http://i.imgur.com/I5Dbm.png)
 
@@ -110,15 +110,15 @@
 
 `RiversEnabled:true`
 
-> Enable or disable rivers. If you just want rivers in some biomes, set this to true and disable the rivers in the [[biome config|BiomeConfigs]] instead.
+> Enable or disable rivers. If you just want rivers in some biomes, set this to true and disable the rivers in the [[BiomeConfigs]] instead.
 
 `NormalBiomes:Desert,Forest,Extreme Hills,Swampland,Plains,Taiga,Jungle`
 
-> Biomes which used in normal biome algorithm. Biome name is case sensitive.
+> The biomes used in the normal biome algorithm. Biome name is case sensitive and whitespace sensitive. Don't type a space after the comma.
 
 `IceBiomes:Ice Plains`
 
-> Biomes which used in ice biome algorithm. Biome name is case sensitive.
+> The biomes used in the ice biome algorithm. The name is a little misleading: adding biomes to this section won't make them frozen, the `BiomeTemperature` settings in the [[BiomeConfigs]] can do that instead. Biome name is case sensitive.
 
 `IsleBiomes:MushroomIsland,Ice Mountains,DesertHills,ForestHills,TaigaHills,River,JungleHills`
 
@@ -145,7 +145,7 @@
 
 `ImageMode:Repeat`
 
-> Possible modes when generator outside image boundaries: Repeat, ContinueNormal, FillEmpty
+> Possible modes when terrain is generated outside the boundaries of the image: Repeat, ContinueNormal, FillEmpty
 
 >  Repeat - repeat image
 
@@ -200,7 +200,7 @@
 
 > Positive values will lead to large cliffs/overhangs, floating islands, and/or a cavern world depending on other settings.
 
-> A comparisation of FractureHorizontal and FractureVertical:
+> A comparisation of different FractureHorizontal and FractureVertical values:
 
 ![Comparing](http://i.imgur.com/2pd8k.jpg)
 
@@ -244,7 +244,7 @@
 ##<a name="wiki-world-visual-settings"></a>World visual settings
 *[Back to top](#top)*
 
-> Warning: values in this section will work only for clients with single player version of TerrainControl
+> Warning: values in this section will work only for clients with singleplayer version of TerrainControl
 
 > You can change the sky, grass and foliage colors inside the [[biome configs|BiomeConfigs#wiki-biome-visual-settings]].
 
@@ -269,13 +269,13 @@
 
 `DenyObjectsUnderFill:false`
 
-> Deny custom objects underFill even it enabled in objects 
+> Deny the setting `underFill` from the BO2 objects, even if it's it enabled in objects 
 
 `CustomTreeMinTime:60`
 
 `CustomTreeMaxTime:600`
 
-> Minimum and maximum time in seconds for growing custom tree from sapling.
+> Minimum and maximum time in seconds for growing custom trees from saplings.
 
 ##<a name="wiki-cave-variables"></a>Cave Variables
 *[Back to top](#top)*
@@ -321,6 +321,8 @@ This information has been copied from Bucyruss' [[BiomeTerrainMod|Version histor
 ##<a name="wiki-canyon-variables"></a>Canyon Variables
 *[Back to top](#top)*
 
+> Use this variables to control the spawning of the canyons/ravines.
+
 `canyonRarity:2`
 
 `canyonMinAltitude:20`
@@ -336,7 +338,7 @@ This information has been copied from Bucyruss' [[BiomeTerrainMod|Version histor
 ##<a name="wiki-old-biome-generator-variables"></a>Old Biome Generator Variables
 *[Back to top](#top)*
 
-> This generator works only with the old terrain generator!
+> These settings only work when `ModeBiome` is set to OldGenerator.
 
 `oldBiomeSize:1.5`
 
