@@ -3,7 +3,7 @@ On this page you could read how the plugin expanded over time. Starting as a sin
 #<a name="wiki-tc"></a>Terrain Control
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added.
 
-##<a name="wiki-tc-2-2-5-dev"></a>2.2.5 (development version) for Minecraft 1.3.2 (SP) / 1.3.1 (MP)
+##<a name="wiki-tc-2-2-5-dev"></a>2.2.5 (development version) for Minecraft 1.3.2 (MP also for 1.3.1)
 
 * Update SSP version to 1.3.2 minecraft
 * Fix Reed and Abovewater resources
