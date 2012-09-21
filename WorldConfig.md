@@ -1,4 +1,4 @@
-<a name="wiki-top"></a>The *WorldConfig.ini* is one of the settings file used by the TerrainControl plugin. It controls the overall world generation. On the following page the settings of this file will each be explained in detail.
+<a name="wiki-top"></a>The *WorldConfig.ini* is the main settings file used by the TerrainControl plugin. It controls most of the biome placement, cave and canyon distribution, structure spawning and some other settings. Settings that are biome specific can be found in the [[BiomeConfigs]]. On the following page the settings of this file will each be explained in detail.
 
 ##Jump to
 
@@ -280,7 +280,7 @@
 ##<a name="wiki-cave-variables"></a>Cave Variables
 *[Back to top](#top)*
 
-This information has been copied from Bucyruss' [[BiomeTerrainMod|Version history#wiki-btm]].
+> This information has been copied from Bucyruss' [[BiomeTerrainMod|Version history#wiki-btm]].
 
 `caveRarity:7`
 
