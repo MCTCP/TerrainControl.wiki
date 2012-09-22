@@ -40,7 +40,7 @@ Well, I don't think there are to many negative aspects, because: This is just mo
 
 ##Useful links:
 * [The Thread in the Forum](http://dev.bukkit.org/server-mods/terrain-control/forum/40091-terrain-control-user-interface/#p1)
-* [The latest Download (alpha Version)](https://github.com/downloads/Genae/TerrainControl-UserInterface/TerrainControl_UI.jar)
+* [The latest Download (alpha Version)](https://github.com/downloads/Genae/TerrainControl-UserInterface/TerrainControl_UI_0.9.2.jar) *Updated september 22, 2012*
 
 
 ##*Genae*
