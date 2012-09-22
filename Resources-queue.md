@@ -92,18 +92,26 @@ Generates those circles at the bottom of water lakes.
 
 `CustomObject()`
 
-Calls the BO2 generator.
+Calls the BO2 generator. 
+
+As of [[2.3.0|Version history#wiki-tc-2-3-0-dev]] you can specify what BO2s should spawn:
+
+`CustomObject(TestObject,AnotherTestObject)`
 
 ##<a name="wiki-tree"></a>Tree
 *[Back to top](#top)*
 
 `Tree(Frequency,TreeType,TreeType_Chance[,Additional_TreeType,Additional_TreeType_Chance.....])`
 
-Generates a tree. Possible TreeTypes are Tree (the standard Minecraft tree), BigTree, Forest (actually a birch tree), HugeMushroom (not a tree, but also generated using the tree generator), SwampTree, Taiga1, Taiga2, JungleTree (big Jungle tree), CocoaTree (small Jungle tree, usually with some cocoa plants) and GroundBush (also not a tree, but generated using the tree generator).
+Generates a tree. Possible TreeTypes are Tree (the standard Minecraft tree), BigTree, Forest (actually a birch tree), HugeMushroom (not a tree, but also generated using the tree generator), SwampTree, Taiga1, Taiga2, JungleTree (big Jungle tree), CocoaTree (small Jungle tree, usually with some cocoa plants) and GroundBush (also not a tree, but generated using the tree generator). 
 
 `Tree(10,Forest,20,BigTree,10,Tree,100)` means that Terrain Control tries to generate ten trees in a chunk. It first tries to generate a birch tree with a 20% chance. If it fails to generate a birch tree it tries to generate a BigTree with a 10% chance. If that also fails, it tries to generate a normal tree with a 100% chance.  
 
 Please note that a 100% chance does not guarantee a tree generates, there still needs to be enough space. There are never 10 trees in a chunk, simply because there isn't enough space for that.
+
+As of [[2.3.0|Version history#wiki-tc-2-3-0-dev]] you can also add your own BO2s to this list. Unlike the normal trees, the BO2s don't have a TreeType_Change parameter. So a list of vanilla trees and BO2s could look like this:
+
+`Tree(10,Forest,20,MyCustomTree,MyOtherCustomTree,BigTree,100,AnotherCustomTree)
 
 ##<a name="wiki-plant"></a>Plant
 *[Back to top](#top)*
