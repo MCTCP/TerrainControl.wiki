@@ -196,25 +196,66 @@
 ##<a name="wiki-mob-spawning"></a>Mob spawning
 *[Back to top](#top)*
 
-> These settings only work for custom biomes. That's why as of [2.2.4](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-4) these settings don't appear for non-custom biomes.
+> Terrain Control has some basic mob spawning support built in.
+
+> However, these settings only work for custom biomes. That's why as of [2.2.4](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-4) these settings don't appear for non-custom biomes.
+
+> There are three different mob types: monsters, passive creatures and water creatures. Mobs always spawn in groups. You can then add a mob group to the correct list.
+
+> The syntax of a group is like this:
+
+> `{"mob": "Ocelot", "weight": 10, "min": 2, "max": 6}`
+
+> As you can see, a mob group consists of several key:value pairs, seperated by a comma. All text is surrounded with double quotes. Two curly brackets mark the beginning and the end of the group. The syntax used here is called JSON.
+
+> All groups are placed together in a list syntax, which looks like this:
+
+> `[{group},{anothergroup},{etc.}]`
+
+> A few examples:
+
+> `[{"mob": "Sheep", "weight": 12, "min": 4, "max": 4}, {"mob": "Pig", "weight": 10, "min": 4, "max": 4}]`
+
+> Spawn sheeps and pigs. Sheeps have a higher weight than pigs. Both always spawn in groups of 4.
+
+> `[{"mob": "Sheep", "weight": 12, "min": 3, "max": 12}`
+
+> Spawn just sheep in groups from 3 to 12.
 
 `spawnMonstersAddDefaults:true`
 
 > Set this to true to spawn the normal monsters for this biome and the monsters listed at spawnMonsters.
+
 > Set this to false to spawn only the monsters listed at spawnMonsters.
 
 `spawnMonsters:[]`
 
+> List of (additional) monsters to spawn. Vanilla values:
+
+>     [{"mob": "Spider", "weight": 10, "min": 4, "max": 4}, {"mob": "Zombie", "weight": 10, "min": 4, "max": 4},
+>     {"mob": "Skeleton", "weight": 10, "min": 4, "max": 4}, {"mob": "Creeper", "weight": 10, "min": 4, "max": 4},
+>     {"mob": "Slime", "weight": 10, "min": 4, "max": 4}, {"mob": "Enderman", "weight": 1, "min": 1, "max": 4}]
+
 `spawnCreaturesAddDefaults:true`
 
 > Set this to true to spawn the normal creatures (pigs, sheeps, cows, etc.) and the creatures listed at spawnCreatures.
+
 > Set this to false to spawn only the creatures listed at spawnCreatures.
 
 `spawnCreatures:[]`
 
+> List of (additional) normal creatures to spawn. Vanilla values:
+
+>     [{"mob": "Sheep", "weight": 12, "min": 4, "max": 4}, {"mob": "Pig", "weight": 10, "min": 4, "max": 4},
+>     {"mob": "Chicken", "weight": 10, "min": 4, "max": 4}, {"mob": "Cow", "weight": 8, "min": 4, "max": 4}]
+
 `spawnWaterCreaturesAddDefaults:true`
 
-> Set this to true to spawn the water creatures (just the squid) and the water creatures listed at spawnWaterCreatures.
+> Set this to true to spawn the water creatures (by default just the squid) and the water creatures listed at spawnWaterCreatures.
 > Set this to false to spawn only the water creatures listed at spawnWaterCreatures.
 
 `spawnWaterCreatures:[]`
+
+> List of (additional) water creatures to spawn. Vanilla values: 
+
+> `[{"mob": "Squid", "weight": 10, "min": 4, "max": 4}]`
