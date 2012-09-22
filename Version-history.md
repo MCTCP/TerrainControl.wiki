@@ -3,6 +3,21 @@ On this page you could read how the plugin expanded over time. Starting as a sin
 #<a name="wiki-tc"></a>Terrain Control
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added.
 
+##<a name="wiki-tc-2-3-0-dev"></a>2.3.0 (development version) for Minecraft 1.3.2 (MP also for 1.3.1)
+**Warning: extremely experimental! Don't use this on live servers!**
+
+* BO2 files moved to a global folder: the CustomObjects folder.
+* To add a BO2 to your world, there are now several options:
+  * Add it to a list in the [[WorldConfig]] and use the `SpawnInBiome` option in the BO2 files.
+  * Add it to the `CustomObjects` setting or to the `Tree` setting to spawn at world generation, or to `SaplingSettings` to spawn it from saplings.
+* `ModeBiome` and `ModeTerrain` ([[WorldConfig]]) have been renamed to `BiomeMode` and `TerrainMode`.
+* Added `SettingsMode` to disable the comments or to disable all writing to the settings files (so that you can keep your own comments.)
+* Tried to add Tekkit support.
+
+[Download for singleplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.3.0dev.zip)
+
+[Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.0dev.jar)
+
 ##<a name="wiki-tc-2-2-5-dev"></a>2.2.5 (development version) for Minecraft 1.3.2 (MP also for 1.3.1)
 
 * Update SSP version to 1.3.2 minecraft
@@ -10,6 +25,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * Small increase Reed frequency
 * Abovewater resource now properly search water blocks.
 * Adjust frequency max to 5000 in Liquid resource
+* Made startup message smaller.
 
 [Download for singleplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2.5dev.zip)
 
