@@ -5,10 +5,11 @@
 * [Biome placement and climate](#biome-placement-and-climate)
 * [Terrain generator variables](#terrain-generator-variables)
 * [Biome visual settings](#biome-visual-settings)
+* [Sapling settings](#sapling-settings)
 * [Resources queue](#resources-queue)
 * [Mob spawning](#mob-spawning)
 
-##<a name="wiki-biome-placement-and-climate"></a>Biome placement and climate
+##<a name="biome-placement-and-climate"></a>Biome placement and climate
 *[Back to top](#top)*
 
 `BiomeSize:4`
@@ -51,7 +52,7 @@
 
 > Replace this biome to specified after the terrain has generated. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-replace-to-biome-name)
 
-##<a name="wiki-terrain-generator-variables"></a>Terrain Generator Variables
+##<a name="terrain-generator-variables"></a>Terrain Generator Variables
 *[Back to top](#top)*
 
 `BiomeHeight:0.1`
@@ -173,7 +174,14 @@
 
 > Color multiplier for the leaves and the tall grass. Note that the initial color (without the multiplier) is dependant on the BiomeTemperature and BiomeWetness values.
 
-##<a name="wiki-resources-queue"></a>Resources queue
+##<a name="sapling-settings"></a>Sapling settings
+`SaplingSettings:`
+
+> ***New in [[2.3.0-dev|Version history#wiki-tc-2-3-0-dev]]***. A list of things that can grow from saplings. Leave this blank to use the vanilla settings. Set it to `None` to disable sapling growing. Make a comma-seperated list of [[BO2 objects]] and/or tree names (see the [[Tree resource in the resources queue|Resources queue#wiki-tree]]) to spawn that. Examples:
+
+> `SaplingSettings:Forest,MyCustomBirch`, `SaplingSettings:BigTree,CustomBigTree,AnotherCustomBigTree`.
+
+##<a name="resources-queue"></a>Resources queue
 *[Back to top](#top)*
 
 > In the resources queue you can add, modify and remove the things that populate your world (trees, ores, etc.). On [[this page|Resources queue]] each resource is explained.
@@ -193,7 +201,7 @@
     AboveWaterRes(Block,Frequency,Rarity)
     Vines(Frequency,Rarity,MinAltitude,MaxAltitude)
 
-##<a name="wiki-mob-spawning"></a>Mob spawning
+##<a name="mob-spawning"></a>Mob spawning
 *[Back to top](#top)*
 
 > Terrain Control has some basic mob spawning support built in.
