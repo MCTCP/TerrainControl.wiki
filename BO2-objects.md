@@ -44,7 +44,7 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 
 `spawnDarkness=True`
 
-> A flag if this object can spawn in total darkness. This includes skylight, so if you set this to false, this BO2 won't spawn if a area is generated at night. ([source](http://dev.bukkit.org/server-mods/terrain-control/forum/41851-entire-regions-no-bo2-generation/#p2))
+> A flag if this object can spawn in total darkness. This includes skylight, so if you set this to false, this BO2 won't spawn if an area is generated at night. ([source](http://dev.bukkit.org/server-mods/terrain-control/forum/41851-entire-regions-no-bo2-generation/#p2))
 
 `spawnWater=False`
 
