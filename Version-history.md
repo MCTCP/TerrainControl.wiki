@@ -9,7 +9,8 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * BO2 files moved to a global folder: the CustomObjects folder.
 * To add a BO2 to your world, there are now several options:
   * Add it to a list in the [[WorldConfig]] and use the `SpawnInBiome` option in the BO2 files.
-  * Add it to the `CustomObjects` setting or to the `Tree` setting to spawn at world generation, or to `SaplingSettings` to spawn it from saplings.
+  * Add it to the `CustomObjects` setting or to the `Tree` setting to spawn at world generation, or to `SaplingSettings` to spawn it from saplings. You can `UseWorld` instead of a BO2 name to spawn the BO2s in the list in the [[WorldConfig]] and `UseBiome` to spawn the BO2s in the list in the [[BiomeConfigs]].
+* You can now override BO2 settings, use `object_name(dig=False;underFill=False;Tree=False)` instead of `object_name`.
 * `ModeBiome` and `ModeTerrain` ([[WorldConfig]]) have been renamed to `BiomeMode` and `TerrainMode`.
 * Added `SettingsMode` to disable the comments or to disable all writing to the settings files (so that you can keep your own comments.)
 * Tried to add Tekkit support.
