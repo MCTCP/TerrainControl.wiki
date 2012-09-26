@@ -1,4 +1,4 @@
-*This page is about the BO2 objects in the **next** development version, based on information in [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) (mostly post 107, 128 and 129). Both the BO2s and this page are work-in-progress. The old page about the BO2s in the stable builds can be found [[here|BO2 objects in 2.2]].*
+**This page is about the BO2 objects in the *next* development version, based on information in [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) (mostly post 107, 128 and 129). Both the BO2s and this page are work-in-progress. The old page about the BO2s in the stable builds can be found [[here|BO2 objects in 2.2]].**
 
 BO2 objects (also called BO2 plugins or BOBs) are one of the most powerful features of Terrain Control. They are custom objects that can be added to your world. That could be anything (if it is not too large), like custom trees, bushes, buildings, ruins, ponds, etc.
 
