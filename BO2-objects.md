@@ -1,4 +1,4 @@
-***This page is about the BO2 objects in the development builds. Both the BO2s and this page are work-in-progress. The old page about the BO2s in the stable builds can be found [[here|BO2 objects in 2.2]].***
+*This page is about the BO2 objects in the **next** development version, based on information in [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) (mostly post 107, 128 and 129). Both the BO2s and this page are work-in-progress. The old page about the BO2s in the stable builds can be found [[here|BO2 objects in 2.2]].*
 
 BO2 objects (also called BO2 plugins or BOBs) are one of the most powerful features of Terrain Control. They are custom objects that can be added to your world. That could be anything (if it is not too large), like custom trees, bushes, buildings, ruins, ponds, etc.
 
@@ -14,14 +14,21 @@ Alternatively, you can download hundreds of premade BO2 objects here:
 * [BO2 objects by mysource](http://www.kartwork.de/bukkit/)
 
 ## Placing the BO2s in your world
-Place all BO2s in the CustomObjects folder. On multiplayer this folder can be found in plugins/TerrainControl/CustomObjects. ***TODO: singleplayer***
+There are two different BO2 folders. One folder is the global folder; all your Terrain Control worlds can use the BO2. On multiplayer it's path is `plugins/TerrainControl/CustomObjects`. The other folder is the local folder; only the world you have placed the BO2 in can use it. The path is `plugins/TerrainControl/worlds/*worldname*/BOBplugins`. If you plan to use BO2s in multiple worlds, you can better place it in the global folder.
 
-After all the objects are placed in that folder, you can now add them to your world. There are several ways to do this:
+After all the objects are placed in one of the folders you can add them to your world. There are several ways to spawn a BO2:
 
-* Add them to the list in the [[WorldConfig]] ***TODO: what list?***. Use the `SpawnInBiome` setting in the BO2 file to set in what biome they can spawn. 
-* Add them to the `CustomObjects` function in the [[Resources queue]].
-* For trees: add them to the `Tree` function in the [[Resources queue]]. They will spawn along with the other trees at the world generation.
-* Also for trees: add them to the `SaplingSettings` in the [[BiomeConfigs]]. They will now grow from saplings
+* Add the BO2 name to the `CustomObjects` function in the [[Resources queue]] of the biome where you want the BO2.
+* For trees: Add the BO2 to the `Tree` function in the [[Resources queue]]. They will spawn along with the other trees at the world generation.
+* Also for trees: add them to the `SaplingSettings` in the [[BiomeConfigs]]. They will now grow from saplings.
+
+Instead of adding one BO2 at a time, you can also use the keyword `UseWorld` as a BO2 name. All BO2s that have the biome name of the biome of the [[BiomeConfig|BiomeConfigs]] in their `spawnInBiome` setting will spawn. If you are using `UseWorld` the Tree function or in the `SaplingSettings`, the BO2 also needs to have it's `tree` setting set to `true`.
+
+There is also a Custom Objects list near the bottom of the [[BiomeConfigs]] (above mob spawning, below the [[Resources queue]]). If you need to add a lot of BO2s you can use this list; simply write a BO2 name on each line. You can then use the keyword `UseBiome` as a BO2 name to spawn all the BO2s in this list. If you are using `UseBiome` the Tree function or in the `SaplingSettings`, the BO2 also needs to have it's `tree` setting set to `true`.
+
+If you are using a BO2 name (not the keywords `UseBiome` and `UseWorld`) ther is also an override syntax availible. To override the spawnOnBlockType and rarity settings of the BO2, write `MyCustomObject(spawnOnBlockType=2;rarity=100)` instead of just the BO2 name `MyCustomObject`. Notice the semicolon (`;`) instead of the normal comma. Example of this in the `CustomObject` resource:
+
+`CustomObject(MyCustomObject(spawnOnBlockType=2;rarity=100),MyOtherCustomObject)`
 
 ## The settings in the BO2 files
 In each BO2 file you can find some settings to customize how the BO2 object will spawn.
@@ -68,11 +75,11 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 
 `tree=False`
 
-> A flag to determin if this object should grow from saplings.
+> A flag to determine if this object is a tree. Not needed when you are writing the BO2 name directly in the [[BiomeConfigs]], but it's needed if this BO2 is spawned with the keywords `UseWorld` or `UseBiome`.
 
 `needsFoundation=True`
 
-> A flag to determin if the object requires a preexisting foundation. If this is false, the object MIGHT spawn floating.
+> A flag to determine if the object requires a preexisting foundation. If this is false, the object MIGHT spawn floating.
 
 `rarity=100`
 
@@ -92,11 +99,11 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 
 `spawnInBiome=All`
 
-> A list of strings of possible biomes the object can spawn in. The possibilities are "All" or a name of a biome, such as "Taiga" or "Desert". Names need to **exactly** match the biome names. You can add multiple biomes with a comma like this: `spawnInBiome:Taiga,Desert`. Don't type spaces between the comma and the biome name!
+> When you are using the `UseWorld` keyword, the biome name needs to be added to this list to spawn this BO2. Names need to **exactly** match the biome names. You can add multiple biomes with a comma like this: `spawnInBiome:Taiga,Desert`. Don't type spaces between the comma and the biome name! You can also write `All` instead of adding all biomes.
 
 `groupId=`
 
-> A string containing the group id this object belongs to. Objects with the same groupId can spawn near each other. (If group ID is absent, or "", no other group information needs to be loaded, or saved to file)
+> A string containing the group id this object belongs to. Objects with the same groupId can spawn near each other. If group id is absent, or "", no other group information needs to be loaded, or saved to file.
 
 `branch=false`
 
@@ -128,4 +135,3 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 
 `[DATA]`
 > Here follows a list of all blocks in the BO2. Should automatically be created by the BO2 application.
-
