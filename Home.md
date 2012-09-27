@@ -8,7 +8,7 @@
       populate it, from diamond-crusted depths to snow-capped mountains. It is a fork of R-T-B's <a 
       href="http://www.minecraftforum.net/topic/313991-phoenixterrainmod/">PhoenixTerrainMod</a>, which 
       itself is a successor to Bucyruss' <a href="http://www.minecraftforum.net/topic/71565-biomemod/">
-      BiomeTerrainMod</a> (<a href="http://code.google.com/p/biometerrainmod/">view on Google code</a>).
+      BiomeTerrainMod</a>.
       Terrain Control is maintained by <a href="http://dev.bukkit.org/profiles/Khoorn/">Khoorn</a> (known 
       as <a href="https://github.com/Wickth">Wickth</a> on GitHub).
 
