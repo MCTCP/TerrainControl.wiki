@@ -1,9 +1,17 @@
-On this page you could read how the plugin expanded over time. Starting as a single player mod for Minecraft Alpha that could only modify the biome size it grew to what is it now. The plugin has been abandoned multiple times, but always some other author took over the project (and renamed it).
+<a name="top"></a>On this page you could read how the plugin expanded over time. Starting as a single player mod for Minecraft Alpha that could only modify the biome size it grew to what is it now. The plugin has been abandoned multiple times, but always some other author took over the project (and renamed it).
 
-#<a name="wiki-tc"></a>Terrain Control
-Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added.
+## Jump to
+* [Terrain Control](#tc)
+* [Phoenix Terrain Mod](#ptm)
+* [BiomeTerrain Mod](#btm)
+* [Biome Mod](#bm)
 
-##<a name="wiki-tc-2-3-0-dev"></a>2.3.0 (development version) for Minecraft 1.3.2 (MP also for 1.3.1)
+##<a name="wiki-tc"></a>Terrain Control
+*[Back to top](#top)*
+
+Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds.
+
+###<a name="tc-2-3-0-dev"></a>2.3.0 (development version) for Minecraft 1.3.2 (MP also for 1.3.1)
 **Warning: extremely experimental! Don't use this on live servers!**
 
 * BO2 files moved to a global folder: the CustomObjects folder.
@@ -19,7 +27,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.0dev.jar)
 
-##<a name="wiki-tc-2-2-5-dev"></a>2.2.5 (development version) for Minecraft 1.3.2 (MP also for 1.3.1)
+###<a name="tc-2-2-5-dev"></a>2.2.5 (development version) for Minecraft 1.3.2 (MP also for 1.3.1)
 
 * Update SSP version to 1.3.2 minecraft
 * Fix Reed and Abovewater resources
@@ -32,15 +40,15 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.5dev.jar)
 
-##<a name="wiki-tc-2-2-4"></a>2.2.4 for Minecraft 1.3.1
+###<a name="tc-2-2-4"></a>2.2.4 for Minecraft 1.3.1
 
-### Changes since [2.2.3-dev](#tc-2-2-3-dev):
+**Changes since [2.2.3-dev](#tc-2-2-3-dev):**
 
 * Added new tree type - CocoaTree and add this tree to default Jungle biome config. 
 * Added NetherFortressEnabled settings. This fortress is still some buggy. 
 * Disable mob spawning settings for default biomes. 
 
-### Additional changes since [2.1.8](#tc-2-1-8):
+**Additional changes since [2.1.8](#tc-2-1-8):**
 
 * Some improvements for tc map command - support coordinates ( Thanks raegenhere ) 
 * Map command rotation 0° is now considered north ( Thanks raegenhere ) 
@@ -60,41 +68,35 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Download for multiplayer](http://dev.bukkit.org/server-mods/terrain-control/files/13-terrain-control-v2-2-4/)
 
-##<a name="wiki-tc-2-2-3-dev"></a>2.2.3 (development version) for Minecraft 1.3.1
+###<a name="tc-2-2-3-dev"></a>2.2.3 (development version) for Minecraft 1.3.1
 
 * Update to 1.3.1 minecraft.
 * Added emerald ore to defaults.
 * Added option for pyramids.
 * Removed "disableNotchPonds" and added SmallLake resource for replace that. Biome configs will be autoupdated. 
 
-[Thread on forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/)
-
 [Download for singleplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2.3dev.zip)
 
 [Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.3dev.jar)
 
-##<a name="wiki-tc-2-2-2-dev"></a>2.2.2 (development version) for Minecraft 1.2.5
+###<a name="tc-2-2-2-dev"></a>2.2.2 (development version) for Minecraft 1.2.5
 
 * Some update network protocol
 * Added new option - replace biome after all generations done. Check biome configs file.
-
-[Thread on forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/)
 
 [Download for singleplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2.2dev.zip)
 
 [Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.2dev.jar)
 
-##<a name="wiki-tc-2-2-1-dev"></a>2.2.1 (development version) for Minecraft 1.2.5
+###<a name="tc-2-2-1-dev"></a>2.2.1 (development version) for Minecraft 1.2.5
 
 * Added water levels and blocks to biome files, so now you may use different water levels for each biome.
-
-[Thread on forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/)
 
 [Download for singleplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2.1dev.zip)
 
 [Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.1dev.jar)
 
-##<a name="wiki-tc-2-2-dev"></a>2.2 (development version) for Minecraft 1.2.5
+###<a name="tc-2-2-dev"></a>2.2 (development version) for Minecraft 1.2.5
 
 * Some improvements for tc map command - support coordinates ( Thanks raegenhere )
 * Map command rotation 0° is now considered north ( Thanks raegenhere )
@@ -103,13 +105,11 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * SSP version now requires ModLoader ( and works with other ModLoader mods of course )
 * Some small fixes in SSP version.
 
-[Thread on forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/)
-
 [Download for singleplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2dev.zip)
 
 [Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v2.2dev.jar)
 
-##<a name="wiki-tc-2-1-8"></a>2.1.8 for Minecraft 1.2.5
+###<a name="tc-2-1-8"></a>2.1.8 for Minecraft 1.2.5
 
 * Added new biome generation mode. Now you can generate biomes from png image map.
 * Fix NPE custom ores.
@@ -119,12 +119,12 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Download for multiplayer](http://dev.bukkit.org/server-mods/terrain-control/files/12-terrain-control-v2-1-8/)
 
-##<a name="wiki-tc-2-1-7"></a>2.1.7 for Minecraft 1.2.3
+###<a name="wiki-tc-2-1-7"></a>2.1.7 for Minecraft 1.2.3
 
 * Fix ModeTerrain OldGenerator
 * Fix NPE with wrong commands.
 
-##<a name="wiki-tc-2-1-6"></a>2.1.6 for Minecraft 1.2.3
+###<a name="tc-2-1-6"></a>2.1.6 for Minecraft 1.2.3
 
 * Added option for control mob spawn per biome
 * Added biome id option for custom biomes. Now you may choose what id to use
@@ -133,12 +133,12 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * Fix bo2 not spawn in 128 height.
 * Small help improvement.
 
-##<a name="wiki-tc-2-1-5"></a>2.1.5 for Minecraft 1.2.3
+###<a name="tc-2-1-5"></a>2.1.5 for Minecraft 1.2.3
 
 * Update max biomes to 256
 * Fix ModeBiome Default.
 
-##<a name="wiki-tc-2-1-4"></a>2.1.4 for Minecraft 1.2.3
+###<a name="tc-2-1-4"></a>2.1.4 for Minecraft 1.2.3
 * Updated for 1.2.3 minecraft. ( thanks massivecraft.com ! )
 * Added permissions support for commands. ( thanks massivecraft.com ! )
 * Added new options WorldHeightBit
@@ -148,13 +148,13 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * Added: jungle trees, ground bush and vines.
 * Fixed many bugs.
 
-##<a name="wiki-tc-2-0-6"></a>2.0.6 for Minecraft 1.1
+###<a name="tc-2-0-6"></a>2.0.6 for Minecraft 1.1
 * Added support for Height Mod in single
 * Fixed some crashes when client connect to server
 * Grass and foliage colors now works, but changing color is strange
 * RemoveSurfaceStone - now disable stone noise what appears on surface sometimes
 
-##<a name="wiki-tc-2-0-1"></a>2.0.1 for Minecraft 1.1
+###<a name="tc-2-0-1"></a>2.0.1 for Minecraft 1.1
 
 * Many code reworked. So fix old bugs and add new :/
 * Allow send biome config to clients ( only biome place settings )
@@ -162,19 +162,19 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * TC mod for SSP
 * You can create TC worlds with SPP minecraft choosing world type in world creation options.
 
-##<a name="wiki-tc-1-2-14"></a>1.2.14 for Minecraft 1.1
+###<a name="tc-1-2-14"></a>1.2.14 for Minecraft 1.1
 
 * Fix /tc check command
 * Fix replacement block data.
 
-##<a name="wiki-tc-1-2-13"></a>1.2.13 for Minecraft 1.1
+###<a name="tc-1-2-13"></a>1.2.13 for Minecraft 1.1
 
 * Add block data for replace, like ores before ( Thanks Raws! )
 * Add BiomeRarityScale ( Thanks Raws!)
 * Fix custom biome cause IllegalArgumentException, now custom biome is ocean biome for other plugins.
 * Fix not delete sapling when custom tree grow
 
-##<a name="wiki-tc-1-2-12"></a>1.2.12 for Minecraft 1.1
+###<a name="tc-1-2-12"></a>1.2.12 for Minecraft 1.1
 
 * Rename WaterLevel to WaterLevelMax (automatically)
 * Delete CustomTreeMinTime and CustomTreeMaxTime now use only customTreeChance
@@ -182,50 +182,51 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * New option in biome files NotBorderNear
 * Make default config looks like normal 1.1 minecraft.
 
-##<a name="wiki-tc-1-2-10"></a>1.2.10 for Minecraft 1.0.1
+###<a name="tc-1-2-10"></a>1.2.10 for Minecraft 1.0.1
 
 * New biome manager
 * Added resources from 1.0.1 minecraft
 * New command /tc map for fast biome map creation
 * Many small fixes.
 
-##<a name="wiki-tc-1-1-2"></a>1.1.2 for Minecraft Beta 1.8.1
+###<a name="tc-1-1-2"></a>1.1.2 for Minecraft Beta 1.8.1
 
 * Fix canyonMaxLength. 
 * Fix underWaterOre. 
 * Small hack for lighting
 
-##<a name="wiki-tc-1-1-1"></a>1.1.1 for Minecraft Beta 1.8.1
+###<a name="tc-1-1-1"></a>1.1.1 for Minecraft Beta 1.8.1
 
 * Fix bug with not reading settings
 
-##<a name="wiki-tc-1-1"></a>1.1 for Minecraft Beta 1.8.1
+###<a name="tc-1-1"></a>1.1 for Minecraft Beta 1.8.1
 
 * Remove some deprecated settings in world config.
 * Better documentations for world config.
 
-##<a name="wiki-tc-1-0"></a>1.0 for Minecraft Beta 1.8.1
+###<a name="tc-1-0"></a>1.0 for Minecraft Beta 1.8.1
 
 * Reworked resource system. This changes explained in biome config files.
 * Replace blocks now have height settings
 * Many small fixes.
 
-#<a name="wiki-ptm"></a> Phoenix Terrain Mod
+##<a name="ptm"></a> Phoenix Terrain Mod
+*[Back to top](#top)*
 
 Somewhere around Minecraft Beta 1.4, R-T-B renamed the project to Phoenix Terrain Mod (see [the forum thread](http://www.minecraftforum.net/topic/313991-phoenixterrainmod/)). I couldn't find a changelog for this versions. Because of a death in his family when Minecraft Beta 1.8 was released he did not have enough time to update it to the completely new terrain generator of 1.8. But luckily Khoorn had the already ported the project to be a Bukkit plugin (R-T-B had already created a Bukkit mod) some time ago, and he updated the Bukkit version to Beta 1.8. [Here](http://forums.bukkit.org/threads/phoenixterrainmod.28520/) is a link to the original thread of the Bukkit port and [here](http://dev.bukkit.org/server-mods/phoenix-terrain/) to the project on BukkitDev. Below is a changelog of the Bukkit plugin version.
 
-## 0.9.6
+###<a name="ptm-0-9-6"></a>0.9.6
 
 * Fix bo2 plugins.
 * Remake /ptm check command - now this check or create config files 
 * Added custom biomes settings.
 * Sky and Hell biomes - now available too
 
-## 0.9.5
+###<a name="ptm-0-9-5"></a>0.9.5
 
 * Fix NoClass bug.
 
-## 0.9.2
+###<a name="ptm-0-9-2"></a>0.9.2
 
 * Fix for 1.8 added additional
 * Water and lava source fix. 
@@ -234,27 +235,27 @@ Somewhere around Minecraft Beta 1.4, R-T-B renamed the project to Phoenix Terrai
 * Split ObjectsEnabled settings to per object 
 * Added canyons settings.
 
-## 0.8.2
+###<a name="ptm-0-8-2"></a>0.8.2
 
 * Fix custom objects biomes.
 
-## 0.8.1
+###<a name="ptm-0-8-1"></a>0.8.1
 * fix: bo2 all biome
 * fix: bo2 half spawn
 * Added grow from sapling
 
-## 0.8
+###<a name="ptm-0-8"></a>0.8
 
 * Added spawn command.
 * Added DefaultSettings.ini on start
 * Added Default BOBPlugins folder on start
 * Added BOB list command for world
 
-## 0.7.1
+###<a name="ptm-0-7-1"></a>0.7.1
 
 * Fix custom objects biomes.
 
-## 0.7
+###<a name="ptm-0-7"></a>0.7
 
 * Fix dungeon settings.
 * Add check command.
@@ -264,149 +265,151 @@ Somewhere around Minecraft Beta 1.4, R-T-B renamed the project to Phoenix Terrai
 without height factor.
 * Add CustomHeightControl - list of custom height factor, 17 double entries, each entire control of 7 blocks height from down. Positive entry - better chance of spawn blocks, negative - smaller.
 
-## 0.6.7
+###<a name="ptm-0-6-7"></a>0.6.7
 
 * Forgot to add copying from old folders to new, sorry.
 
-## 0.6.6
+###<a name="ptm-0-6-6"></a>0.6.6
 
 * Add reload and biome commands.
 
-## 0.6.5
+###<a name="ptm-0-6-5"></a>0.6.5
 
 * Better replacement, some fix with plugin init.
 
-## 0.6.4
+###<a name="ptm-0-6-4"></a>0.6.4
 
 * Fix underground lakes.
 
-## 0.6.3
+###<a name="ptm-0-6-3"></a>0.6.3
 
 * Remove oldgen.
 
-## 0.6.2
+###<a name="ptm-0-6-2"></a>0.6.2
 
 * Fix flowing bug.
 
-## 0.6.1
+###<a name="ptm-0-6-1"></a>0.6.1
 
 * Fix replacement.
 
-## 0.6
+###<a name="ptm-0-6"></a>0.6
 
 * Some code clean up.
 * Fix regen and may be wrong generation after restart.
 
-## 0.5
+###<a name="ptm-0-5"></a>0.5
 
 * Convert older bukkit version to be a plugin.
 
-#<a name="wiki-btm"></a> BiomeTerrain Mod
+##<a name="btm"></a> BiomeTerrain Mod
+*[Back to top](#top)*
 
-During Minecraft Alpha, Bucyruss developed the mod that would once become Terrain Control. After version 3 he renamed the project to BiomeTeraain Mod. Multiplayer support was added in version 10. Read the original topic [here](http://www.minecraftforum.net/topic/71565-biometerrain-mod-v112-3-125-smp-updated/). When Minecraft Beta was released, Bucyruss disappeared and R-T-B [took over the project](http://www.minecraftforum.net/topic/127432-v14-01-biometerrainmod-update-re-read-readme/). I couldn't find the version history for R-T-B's updates, but below are all versions by Bucyruss.
+During Minecraft Alpha, Bucyruss developed the mod that would once become Terrain Control. After version 3 he renamed the project to BiomeTerrain Mod. Multiplayer support was added in version 10. Read the original topic [here](http://www.minecraftforum.net/topic/71565-bucyruss-biometerrainmod/). When Minecraft Beta was released, Bucyruss disappeared ([in this post he explains why](http://www.minecraftforum.net/topic/127432-v14-01-biometerrainmod-update-re-read-readme/page__st__2300#entry3777947)) and R-T-B [took over the project](http://www.minecraftforum.net/topic/127432-rtb-biometerrainmod/) ([view on Google code](http://code.google.com/p/biometerrainmod/)). Shown below is the changelog of Bucyruss' BiomeTerrainMod.
 
-## 11.2_3 (SSP only)
+### 11.2_3 (SSP only)
 
 * Fixed bug with saplings that caused crashes
 
-## 11.2_2 (SSP only)
+### 11.2_2 (SSP only)
 
 * Fixed more bugs that were causing crashing, fixed "n must be positive errors", added option to disable the new ponds
 
-## 11.2_1 (SSP only)
+### 11.2_1 (SSP only)
 
 * Fixed bugs that were causing crashing
 
-## 11.2
+### 11.2
 
 * SSP: Updated to work with 12/3 client update to 1.2.6
 * SMP: Updated to work with 12/3 and incorporate bug fixes from SSP updates
 
-## 11.1_1 (SMP only)
+### 11.1_1 (SMP only)
 
 * Fixed error that caused no caves to be generated
 
-## 11.1 
+### 11.1 
 
 * Fixed an error that was causing a crash when using v10.x setting file.
 
-## 11.0
+### 11.0
 
 * Updated to work with client 1.2.4_x and esrver 0.2.6_x. 
 * Fixes missing ice desert biome, added replace block, hell deposits, cloud height/thickness, some cave options, and plugin to Shockah's mod loader.
 
-## 10.2
+### 10.2
 
 * Biome tree truncation at top of world fixed (hopefully), waterless desert confirmed working, fixed SSP not updating biome sizes, additional checks against altitude conflicts
 
-## 10.1
+### 10.1
 
 * Updated to work with client 1.2.3 _01 and server 0.2.5.
 
-## 10 
+### 10 
 
 * Complete rewrite of the mod, added SMP support, add clay and dungeon spawning settings, saplings can grown into biome trees, underground lakes in air option, ice biome added back, and fixed error with block placement, spawning location, underground lakes in air, missing deposit settings, missing lava pool section in setting file, players spawning underground (hopefully), ice desert missing from nearest neighbor algorithm, water/lava sources not updating.
 
-## 9.1
+### 9.1
 
 * Fixed cactus generation, fixed clay swamps, added first revision of savanna trees.
 
-## 9
+### 9
 
 * Added snow and ice threshold settings, replace ice with lava, min and max lava formation levels, rewrote the underground lake code and added settings for it, global and desert cacti densities, spawning settings for flowers, mushrooms, reeds, pumpkins, cacti, and water and lava sources.
 
-## 8.1
+### 8.1
 
 * Fixed biomeTrees not working and added an option to remove bedrock
 
-## 8
+### 8
 
 * Added Drakona Marble Mod support, clay swamps, remove surface stone, replace all water with lava
 
-## 7
+### 7
 
 * Added grass/dirt -> sand for deserts, muddy swamps, muddy swamp size, convert bedrock to obsidian, landscape fracturing, and underground resource controls (inspired by Cadde's mod)
 
-## 6.2
+### 6.2
 
 * Recompiled with JDK1.5, fixed a minor error with the desertDirt setting, and removed support for ice deserts due to a conflict in the biome class
 
-## 6.1
+### 6.1
 
 * Updated to work with 1.2.2
 
-## 6
+### 6
 
 * Added flat and guaranteed bedrock from Cadde's mod and biome trees from Wickity's mod (semi-temporary until I get some time to make my own biome tree mod)
 
-## 5
+### 5
 
 * Added alternate ore distribution and underground lakes from Cadde's mod. Fixed volatility weights
 
-## 4
+### 4
 
 * Added water level, average max height/depth, volatility parameters, tree densities, waterless deserts (thanks Wickity), and desert dirt
 
-# Biome mod
+##<a name="bm"></a>Biome mod
+*[Back to top](#top)*
 
 During Minecraft Alpha, Bucyruss developed the mod that would once become Terrain Control. The mod was single player only, and at first the only thing it did was controlling the biome sizes. Read the original topic [here](http://www.minecraftforum.net/topic/71565-biometerrain-mod-v112-3-125-smp-updated/). 
 
-## 3.2a
+### 3.2a
 
 * Fixed snow in inappropriate biome problem
 
-## 3.1a
+### 3.1a
 
 * Fixed to work with update from 11/5
 
-## 3a
+### 3a
 
 * Added ability to change moisture and temperature
 
-## 2a
+### 2a
 
 * Use of a biome settings file to modify biome size (unique to each world)
 
-## 1a
+### 1a
 
 * Use of a field on options.txt to modify biome size
