@@ -95,6 +95,7 @@
       <h3>More Information (external links)</h3>
       <ul>
         <li><a href="http://kartwork.de/annocraft2165/html/tutorial.html">General tutorial</a> <em>by mysource</em></li>
+        <li><a href="https://docs.google.com/document/d/1pVqAE28zkS-eVFyxt3HtnLwEkJrGcPShEORhoGxZbOk/edit">General Tutorial "Slice it Up"</a> (<a href="http://dev.bukkit.org/server-mods/terrain-control/forum/43563-a-terrain-control-analysis/">forum thread</a>) <em>by Mister_Tesseract</em></li>
         <li><a href="http://kartwork.de/tutorial/">Effect of the seed on a map and working with higher (y&gt;128) worlds</a> <em>by mysource</em></li>
         <li><a href="http://kartwork.de/tutorial/html/world_styles.html">How to achieve certain world styles</a> <em>by mysource</em></li>
         <li><a href="http://kartwork.de/tutorial/html/map_by_image.html">How to create a map by image</a> <em>by mysource</em></li>
