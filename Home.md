@@ -92,13 +92,14 @@
   </tr>
   <tr valign="top">
     <td>
-      <h3>More Information (external links)</h3>
+      <h3>More Tutorials (external links)</h3>
       <ul>
         <li><a href="http://kartwork.de/annocraft2165/html/tutorial.html">General tutorial</a> <em>by mysource</em></li>
-        <li><a href="https://docs.google.com/document/d/1pVqAE28zkS-eVFyxt3HtnLwEkJrGcPShEORhoGxZbOk/edit">General Tutorial "Slice it Up"</a> (<a href="http://dev.bukkit.org/server-mods/terrain-control/forum/43563-a-terrain-control-analysis/">forum thread</a>) <em>by Mister_Tesseract</em></li>
+        <li><a href="https://docs.google.com/document/d/1pVqAE28zkS-eVFyxt3HtnLwEkJrGcPShEORhoGxZbOk/edit">General tutorial "Slice it Up"</a> (<a href="http://dev.bukkit.org/server-mods/terrain-control/forum/43563-a-terrain-control-analysis/">forum thread</a>) <em>by Mister_Tesseract</em></li>
         <li><a href="http://kartwork.de/tutorial/">Effect of the seed on a map and working with higher (y&gt;128) worlds</a> <em>by mysource</em></li>
-        <li><a href="http://kartwork.de/tutorial/html/world_styles.html">How to achieve certain world styles</a> <em>by mysource</em></li>
-        <li><a href="http://kartwork.de/tutorial/html/map_by_image.html">How to create a map by image</a> <em>by mysource</em></li>
+        <li><a href="http://kartwork.de/tutorial/html/world_styles.html">Achieve certain world styles</a> <em>by mysource</em></li>
+        <li><a href="http://kartwork.de/tutorial/html/map_by_image.html">Create a map by image</a> <em>by mysource</em></li>
+        <li><a href="http://kartwork.de/tutorial/html/world_merging.html">World merging</a> <em>by mysource</em></li>
         <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation/">How Terrain Control's layer system works</a> <em>by Khoorn</em></li>
         <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38018-cave-variables-explained/">Cave variables explained</a> <em>by thedeadlytao</em></li>
         <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/">GenerationDepth and LandSize/Rarity Explained</a> <em>by thedeadlytao</em></li>
@@ -114,12 +115,7 @@
         <li><a href="https://github.com/Wickth/TerrainControl/issues">Issue tracker</a> on GitHub</li>
         <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/">Known issues+workarounds</a> on BukkitDev</li>
         <li>A <a href="http://us7.chatzy.com/87388628496904">chatroom</a>, made by <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/39493-terrain-control-live-chatroom/#p1">cukli</a></li>
-        <li>
-          Premade configs: 
-          <a href="http://kartwork.de/annocraft2165/html/ready_to_use.html">part 1</a>
-          <a href="http://www.kartwork.de/tutorial/html/downloads.html">and 2</a>
-          <em>by mysource</em>
-        </li>
+        <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/43735-downloads-user-created-worlds-biomes-and-objects/">User created worlds</a></li>
         <li><a href="http://kartwork.de/tutorial/html/testworld.html">Testworld with many biomes</a> <em>by mysource</em></li>
       </ul>
     </td>
