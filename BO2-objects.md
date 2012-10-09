@@ -1,4 +1,4 @@
-**This page is about the BO2 objects in the *next* development version, based on information in [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) (mostly post 107, 128 and 129). Both the BO2s and this page are work-in-progress. The old page about the BO2s in the stable builds can be found [[here|BO2 objects in 2.2]].**
+**This page is about the BO2 objects in the development versions. Both the BO2s and this page are work-in-progress. The old page about the BO2s in the stable builds can be found [[here|BO2 objects in 2.2]].**
 
 BO2 objects (also called BO2 plugins or BOBs) are one of the most powerful features of Terrain Control. They are custom objects that can be added to your world. That could be anything (if it is not too large), like custom trees, bushes, buildings, ruins, ponds, etc.
 
@@ -14,7 +14,7 @@ Alternatively, you can download hundreds of premade BO2 objects here:
 * [BO2 objects by mysource](http://www.kartwork.de/bukkit/)
 
 ## Placing the BO2s in your world
-There are two different BO2 folders. One folder is the global folder; all your Terrain Control worlds can use the BO2. On multiplayer it's path is `plugins/TerrainControl/CustomObjects`. The other folder is the local folder; only the world you have placed the BO2 in can use it. The path is `plugins/TerrainControl/worlds/*worldname*/BOBplugins`. If you plan to use BO2s in multiple worlds, you can better place it in the global folder.
+There are two different BO2 folders. One folder is the global folder; all your Terrain Control worlds can use the BO2. On multiplayer it's path is `plugins/TerrainControl/GlobalObjects` ***TODO: singleplayer***. The other folder is the local folder; only the world you have placed the BO2 in can use it. The path is `plugins/TerrainControl/worlds/*worldname*/WorldObjects` for multiplayer and `%appdata%/.minecraft/saves/*worldname*/TerrainControl/WorldObjects`. If you plan to use BO2s in multiple worlds, you can better place it in the global folder.
 
 After all the objects are placed in one of the folders you can add them to your world. There are several ways to spawn a BO2:
 
@@ -33,7 +33,7 @@ If you are using a BO2 name (not the keywords `UseBiome` and `UseWorld`) ther is
 ## The settings in the BO2 files
 In each BO2 file you can find some settings to customize how the BO2 object will spawn.
 
-***TODO: Check for outdated settings/descriptions!***
+***TODO: Check for outdated/incomplete   descriptions!***
 
 `[META]`
 
@@ -43,7 +43,7 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 
 `spawnOnBlockType=2`
 
-> The block ids for the object to spawn on. Seperate multiple values using a '**,**', so spawnOnBlockType:2,3 enables the BO2 spawn on both grass and dirt. See the [Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for block ids.
+> The block ids for the object to spawn on. Seperate multiple values using a '**,**', so spawnOnBlockType:2,3 enables the BO2 spawn on both grass and dirt. See the [Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for block ids. You can use `All` as a block id to add all blocks to the list. Use `Solid` as a block id to add all solid blocks to add all solid blocks to the list.
 
 `spawnSunlight=True`
 
@@ -60,6 +60,12 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 `spawnLava=False`
 
 > A flag if this object can spawn under lava.
+
+`spawnAboveGround=False`
+
+`spawnUnderGround=False`
+
+> Set `spawnAboveGround` to true to spawn the BO2 at the highest solid block. Set `spawnUnderGround` to true to spawn the BO2 underground. If both are true the object will only spawn at the highest solid block. If both are false the object will spawn at the highest block.
 
 `underFill=False`
 
@@ -85,15 +91,19 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 
 > A 1 to 100 chance the object will spawn in any given chunk. However, each whole 100 value represents a spawn attempt, then the remaining is a precentage again: rarity=320 means that there will be 3 spawn attempts plus a 20% chance of a 4th.
 
-`collisionPercentage=30`
+`collisionPercentage=2`
 
-> A 1 to 100 percent of the total object that is allowed to collide with the terrain. With the dig flag set to false, collsion blocks are removed, with the dig flag of true, collsion blocks from the object will override terrain.
+> A 1 to 100 percent of the total object that is allowed to collide with the terrain. With the dig flag set to false, collsion blocks are removed, with the dig flag of true, collision blocks from the object will override terrain.
+
+`collisionBlockType=All`
+
+> List of block ids that count for the `collisionPercentage` setting. You can use `All` as a block id to add all blocks to the list. Use `Solid` as a block id to add all solid blocks to add all solid blocks to the list.
 
 `spawnElevationMin=0`
 
 > An integer indicating the minimum elevation the base of the object can spawn at.
 
-`spawnElevationMax=200`
+`spawnElevationMax=128`
 
 > An integer indicating the maximum elevation the base of the object can spawn at.
 
