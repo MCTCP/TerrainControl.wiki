@@ -11,6 +11,25 @@
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds.
 
+###<a name="tc-2-3-1-dev"></a>2.3.1 (development version) for Minecraft 1.3.2 (MP also for 1.3.1)
+**Warning: extremely experimental! Don't use this on live servers!**
+
+* Now there is two bo2 directories : GlobalObjects - store in plugin dir. and WorldObjects store in world dir.
+* All objects in WorldObjects directory works like in 2.2 versions if resources with bo2 have "UseWorld" word.
+* All objects in GlobalObjects directory works like in 2.3.0 version. So use "UseBiome" word or add objects directly to resource.
+* Old BOBPlugins directory will automatically renamed to WorldObjects
+* Old CustomObject() resource will automatically converted to CustomObject(UseWorld)
+* Object setting spawnOnBlockType now may contain "All" and "Solid" words. This add all default blocks or all solid default blocks. You may use it with other blocks too.
+* Added new object setting - collisionBlockType - collisions will be only with that list. Word "All" and "Solid" works here too. Default value = "All"
+* Added new object setting - spawnAboveGround - this will try spawn object on solid block. Useful if you want spawn some thing in ocean floor. Defaul value = false
+* Added new object setting - spawnUnderGround - this will try spawn object under solid block. Object height will be random from spawnElevationMin to spawnElevationMax, sure if this settings less than highest solid block. Default value = false
+* Changed sapling settings and now it is resource. Syntax = tree resource instead first argument. If first argument = "All" this resource will work with any sapling types. Else first argument must contain sapling type ( sapling block data). Does not work with data = 4 ( bukkit limitation :( ). You may add different resources for different saplings types.
+* Changes block replace setting for solve some conflicts. Examples is in config file. Old settings will be automatically updated.
+
+[Download for singleplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.3.1dev.zip)
+
+[Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.1dev.jar)
+
 ###<a name="tc-2-3-0-dev"></a>2.3.0 (development version) for Minecraft 1.3.2 (MP also for 1.3.1)
 **Warning: extremely experimental! Don't use this on live servers!**
 
