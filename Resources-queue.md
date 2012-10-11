@@ -98,6 +98,8 @@ As of [[2.3.0-dev|Version history#wiki-tc-2-3-0-dev]] you can specify what BO2s 
 
 `CustomObject(TestObject,AnotherTestObject)`
 
+See the [[BO2 objects]] page for more information about keywords like `UseWorld` and a syntax to override other BO2 settings.
+
 ##<a name="tree"></a>Tree
 *[Back to top](#top)*
 
@@ -109,9 +111,11 @@ Generates a tree. Possible TreeTypes are Tree (the standard Minecraft tree), Big
 
 Please note that a 100% chance does not guarantee a tree generates, there still needs to be enough space. There are never 10 trees in a chunk, simply because there isn't enough space for that.
 
-As of [[2.3.0-dev|Version history#wiki-tc-2-3-0-dev]] you can also add your own BO2s to this list. Unlike the normal trees, the BO2s don't have a TreeType_Change parameter. So a list of vanilla trees and BO2s could look like this:
+As of [[2.3.0-dev|Version history#wiki-tc-2-3-0-dev]] you can also add your own [[BO2 objects]] to this list. A list of vanilla trees and BO2s could look like this:
 
-`Tree(10,Forest,20,MyCustomTree,MyOtherCustomTree,BigTree,100,AnotherCustomTree)`
+`Tree(10,Forest,20,MyCustomTree,10,MyOtherCustomTree,20,BigTree,100)`
+
+See the [[BO2 objects]] page for more information about keywords like `UseWorld` and a syntax to override other BO2 settings.
 
 ##<a name="plant"></a>Plant
 *[Back to top](#top)*
