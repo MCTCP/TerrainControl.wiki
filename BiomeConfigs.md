@@ -147,6 +147,15 @@
 > 1=57(80-100) will replace all stone with diamond blocks, but only between layer 80 and 100. ***Are layers 80 and 100 included?***
 > You can combine multiple rules using a "," . For example, if I want to replace all grass (id=2) with mycelium (id=110) between layers 100 and 256 and replace all stone with diamond blocks, I would write 2=110(110-256),1=57
 
+> As of [[2.3.1-dev|Version history#wiki-tc-2-3-1-dev]] there is a new syntax: `(blockIdFrom,blockIdTo),(anotherBlockIdFrom,anotherBlockIdTo),(etc.)`. You can also use the advanced syntax:
+`(blockIdFrom,blockIdTo,blockDataTo,minHeight,maxHeight),(etc.)`. 
+
+> Some examples:
+
+> `(1,57)` Replace all stone to diamond blocks.
+
+> `(1,57),(2,110,0,112,127)` Replace all stone (id=1) to diamonds blocks (id=57) and all grass (id=2) from layers 112 to 127 to mycelium (id=110).
+
 `disableNotchPonds:false`
 
 > ***Removed as of [2.2.3](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-3-dev). Use the SmallLake resource in the resource queue.*** Previously: set this to true to disable [this](http://www.minecraftwiki.net/wiki/Generated_Structures#Lakes) kind of lakes.
