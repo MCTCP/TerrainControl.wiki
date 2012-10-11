@@ -22,10 +22,13 @@ After all the objects are placed in one of the folders you can add them to your 
 * For trees: Add the BO2 to the `Tree` function in the [[Resources queue]]. They will spawn along with the other trees at the world generation.
 * Also for trees: add them to the `SaplingSettings` in the [[BiomeConfigs]]. They will now grow from saplings.
 
+###UseWorld
 Instead of adding one BO2 at a time, you can also use the keyword `UseWorld` as a BO2 name. All BO2s that have the biome name of the biome of the [[BiomeConfig|BiomeConfigs]] in their `spawnInBiome` setting will spawn. If you are using `UseWorld` the Tree function or in the `SaplingSettings`, the BO2 also needs to have it's `tree` setting set to `true`.
 
+###UseBiome
 There is also a Custom Objects list near the bottom of the [[BiomeConfigs]] (above mob spawning, below the [[Resources queue]]). If you need to add a lot of BO2s you can use this list; simply write a BO2 name on each line. You can then use the keyword `UseBiome` as a BO2 name to spawn all the BO2s in this list. If you are using `UseBiome` the Tree function or in the `SaplingSettings`, the BO2 also needs to have it's `tree` setting set to `true`.
 
+### Overriding settings
 If you are using a BO2 name (not the keywords `UseBiome` and `UseWorld`) ther is also an override syntax availible. To override the spawnOnBlockType and rarity settings of the BO2, write `MyCustomObject(spawnOnBlockType=2;rarity=100)` instead of just the BO2 name `MyCustomObject`. Notice the semicolon (`;`) instead of the normal comma. Example of this in the `CustomObject` resource:
 
 `CustomObject(MyCustomObject(spawnOnBlockType=2;rarity=100),MyOtherCustomObject)`
