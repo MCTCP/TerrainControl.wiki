@@ -44,7 +44,7 @@
 
 > Main value for generation. Bigger values 'zoom in', so that the biomes get larger: 
 
-![Comparing...](http://i.imgur.com/nygAb.png)
+> ![Comparing...](http://i.imgur.com/nygAb.png)
 
 > All sizes (`*Size`) must be smaller than this.
 
@@ -64,7 +64,7 @@
 
 > Land rarity from 100 to 1. Higher numbers give more land. Values are quite sensitive, look at the image. Set it to 100 to completely disable oceans.
 
-![Comparing...](http://i.imgur.com/iFWCE.png)
+> ![Comparing...](http://i.imgur.com/iFWCE.png)
 
 > As you can see the oceans are completely gone with `LandRarity:100`.
 
@@ -76,19 +76,19 @@
 
 > Generates more lakes (=small ocean biomes) at the edge of the continent. As a side effect, the continent will also get a bit larger. Must be from 0 to `GenerationDepth` - `LandSize`. Map of the edge of a continent:
 
-![Comparing...](http://i.imgur.com/lQXiJ.png)
+> ![Comparing...](http://i.imgur.com/lQXiJ.png)
 
 `IceRarity:90`
 
 > Ice areas rarity from 100 to 1. This setting controls the rarity of the `IceBiomes`. It doesn't control the `NormalBiomes` that have a low temperature, like Taiga in the default settings. Comparing `IceRarity:90` with `IceRarity:97` gives this result:
 
-![Comparing...](http://i.imgur.com/5CFVQ.png)
+> ![Comparing...](http://i.imgur.com/5CFVQ.png)
 
 `IceSize:3`
 
 > Ice area size from 0 to `GenerationDepth`. Making `IceSize` smaller will make the size of the areas where the `IceBiomes` spawn larger, but rarer (it generates them on another zoom level). It doesn't control the `NormalBiomes` that have a low temperature, like Taiga in the default settings. Comparing `IceSize:3` with `IceSize:1` gives this result:
 
-![Comparing...](http://i.imgur.com/I5Dbm.png)
+> ![Comparing...](http://i.imgur.com/I5Dbm.png)
 
 `FrozenRivers:true`
 
@@ -106,7 +106,7 @@
 
 > River size from 0 to `GenerationDepth` - `RiverRarity`. Making this larger will make the rivers larger, without affecting how much rivers will spawn.
 
-![Comparing...](http://i.imgur.com/z5x4F.png)
+> ![Comparing...](http://i.imgur.com/z5x4F.png)
 
 `RiversEnabled:true`
 
@@ -134,7 +134,7 @@
 
 > Example: 
 
-> `CustomBiomes:TestBiome1:80, TestBiome2:81`
+> `CustomBiomes:TestBiome1:80,TestBiome2:81`
 
 > This will add two biomes and generate biome config files. TestBiome1 will be saved with biome id 80, TestBiome2 with biome id 81. You can now add TestBiome1 and TestBiome2 to one of the biome lists (`NormalBiomes`, `IsleBiomes`, etc.) to let them actually spawn.
 
@@ -145,13 +145,13 @@
 
 `ImageMode:Repeat`
 
-> Possible modes when terrain is generated outside the boundaries of the image: Repeat, ContinueNormal, FillEmpty
+> Possible modes when terrain is generated outside the boundaries of the image: `Repeat`, `ContinueNormal`, `FillEmpty`
 
->  Repeat - repeat image
+>  `Repeat` - repeat image
 
->  ContinueNormal - continue normal generation
+>  `ContinueNormal` - continue normal generation
 
->  FillEmpty - fill by biome in "ImageFillBiome settings"
+>  `FillEmpty` - fill by biome in "ImageFillBiome settings"
 
 `ImageFile:map.png`
 
@@ -202,11 +202,13 @@
 
 > A comparisation of different FractureHorizontal and FractureVertical values:
 
-![Comparing](http://i.imgur.com/2pd8k.jpg)
+> ![Comparing](http://i.imgur.com/2pd8k.jpg)
 
 `RemoveSurfaceStone:false`
 
-> Attempts to replace all surface stone with biome surface block.
+> Set this to true to place the biome surface block on top of all exposed stone:
+
+> ![Comparing](http://i.imgur.com/OEjLh.png)
 
 `DisableBedrock:false`
 
