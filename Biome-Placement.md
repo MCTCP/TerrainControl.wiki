@@ -37,7 +37,7 @@ This is the internal (hexadecimal) color for this biome. It doesn't appear anywh
 
 * If you are generating the biomes by image, this color must **exactly** match this value. Note: most image editors display hexadecimal colors as #****** instead of 0x******.
 
-![The biome colors of the default biomes](http://i.imgur.com/0sb83.png)
+![The biome colors of the default biomes](http://i.imgur.com/1jZAX.png)
 
 _The BiomeColors of the default biomes_
 ## <a name="biome-rivers"></a>BiomeRivers
