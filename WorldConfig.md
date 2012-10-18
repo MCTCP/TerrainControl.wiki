@@ -2,6 +2,7 @@
 
 ##Jump to
 
+* [Configuration settings](#configuration-settings)
 * [Generator modes](#generator-modes)
 * [Biome generator variables](#biome-generator-variables)
 * [Biome image generator variables](#biome-image-generator-variables)
@@ -13,10 +14,21 @@
 * [Canyon variables](#canyon-variables)
 * [Old biome generator variables](#old-biome-generator-variables)
 
-##<a name="wiki-generator-modes"></a>Generator modes
+##<a name="configuration-settings"></a>Configuation settings
 *[Back to top](#top)*
 
-`ModeTerrain:Normal`
+`SettingsMode:WriteAll`
+
+> ***New in [[2.3.0|Version history#wiki-tc-2-3-0-dev]]*** Normally, each time Terrain Control reads the config files, it also writes to them. With this setting you can change how Terrain Control writes to the config files. Possible modes:
+
+> * WriteAll - Autoupdate settings from old versions, order them, add comments, reset invalid settings and remove custom comments.
+> * WriteWithoutComments - Same as WriteAll, but removes all comments, both the ones of Terrain Control and your own.
+> * WriteDisable - Don't write to the comment files. Errors are not corrected, old settings are read, but they are also not corrected. Custom comments won't be removed with this mode.
+
+##<a name="generator-modes"></a>Generator modes
+*[Back to top](#top)*
+
+`ModeTerrain:Normal` (2.2 and older) `TerrainMode:Normal` ([[2.3|Version history#wiki-tc-2-3-0-dev]] and newer)
 
 > These are different generators that can be used to generate your terrain.
 
@@ -26,7 +38,7 @@
 > * NotGenerate - This setting will create empty chunks of terrain.
 > * Default - This generator creates default terrain. Except the biomes, all the mod settings are ignored.
 
-`ModeBiome:Normal`
+`ModeBiome:Normal` (2.2 and older) `BiomeMode:Normal` ([[2.3|Version history#wiki-tc-2-3-0-dev]] and newer)
 
 > Here you can define how Biomes are to be generated. The following settings are available:
 
@@ -35,7 +47,7 @@
 > * OldGenerator - Generates biomes like in Minecraft Beta 1.7.3.
 > * Default - Means the default biome generator of vanilla Minecraft will be used.
 
-##<a name="wiki-biome-generator-variables"></a>Biome Generator Variables
+##<a name="biome-generator-variables"></a>Biome Generator Variables
 *[Back to top](#top)*
 
 > The values in this section only work when `ModeBiome` is set to Normal or `ModeBiome` is FromImage and `ImageMode` is ContinueNormal
@@ -138,7 +150,7 @@
 
 > This will add two biomes and generate biome config files. TestBiome1 will be saved with biome id 80, TestBiome2 with biome id 81. You can now add TestBiome1 and TestBiome2 to one of the biome lists (`NormalBiomes`, `IsleBiomes`, etc.) to let them actually spawn.
 
-##<a name="wiki-biome-image-generator-variables"></a>Biome Image Generator Variables
+##<a name="biome-image-generator-variables"></a>Biome Image Generator Variables
 *[Back to top](#top)*
 
 > The values in this section only work when `ModeBiome` is set to FromImage.
@@ -167,7 +179,7 @@
 
 > Shifts map position from x=0 and z=0 coordinates.
 
-##<a name="wiki-terrain-generator-variables"></a>Terrain Generator Variables
+##<a name="terrain-generator-variables"></a>Terrain Generator Variables
 *[Back to top](#top)*
 
 `WorldHeightBits:7`
@@ -226,7 +238,7 @@
 
 > Block id used as bedrock. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for possible values.
 
-##<a name="wiki-map-objects"></a>Map Objects
+##<a name="map-objects"></a>Map Objects
 *[Back to top](#top)*
 
 > Generate-structures in the server.properties file is ignored by Terrain Control. Use these settings instead.
@@ -243,7 +255,7 @@
 
 > Can generate even in the overworld if you set this to true.
 
-##<a name="wiki-world-visual-settings"></a>World visual settings
+##<a name="world-visual-settings"></a>World visual settings
 *[Back to top](#top)*
 
 > Warning: values in this section will work only for clients with singleplayer version of TerrainControl
@@ -258,7 +270,7 @@
 
 > World night fog color
 
-##<a name="wiki-bo2-objects-variables"></a>BO2 Objects Variables
+##<a name="bo2-objects-variables"></a>BO2 Objects Variables
 *[Back to top](#top)*
 
 `CustomObjects:true`
@@ -279,7 +291,7 @@
 
 > Minimum and maximum time in seconds for growing custom trees from saplings.
 
-##<a name="wiki-cave-variables"></a>Cave Variables
+##<a name="cave-variables"></a>Cave Variables
 *[Back to top](#top)*
 
 > This information has been copied from Bucyruss' [[BiomeTerrainMod|Version history#wiki-btm]].
@@ -320,7 +332,7 @@
 
 > Setting this to true will turn off the randomizer for cave frequency (above). Do note that if you turn this on you will probably want to adjust the cave frequency down to avoid long load times at world creation.
 
-##<a name="wiki-canyon-variables"></a>Canyon Variables
+##<a name="canyon-variables"></a>Canyon Variables
 *[Back to top](#top)*
 
 > Use this variables to control the spawning of the canyons/ravines.
@@ -337,7 +349,7 @@
 
 `canyonDepth:3.0`
 
-##<a name="wiki-old-biome-generator-variables"></a>Old Biome Generator Variables
+##<a name="old-biome-generator-variables"></a>Old Biome Generator Variables
 *[Back to top](#top)*
 
 > These settings only work when `ModeBiome` is set to OldGenerator.
