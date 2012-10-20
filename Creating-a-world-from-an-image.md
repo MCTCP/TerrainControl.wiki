@@ -20,13 +20,13 @@ In each of the [[BiomeConfigs]] there is a `BiomeColor` variable. This variable 
 
 Each pixel on the image represents 4x4 blocks. As said above, the color in the image must be exactly the `BiomeColor`. Most brush tools of the photo editors won't work, as they change the color to another one:
 
-*TODO: picture of misused brush tool*
+![Image explaining how to use brush tools](http://i.imgur.com/vyctA.png)
+
+Terrain Control doesn't recognize those colors. When it doesn't understand a color, it will use the ocean biome. 
 
 Another common error is to resize the image without disabling anti-aliasing:
 
-![mysource's image explaining how to correctly resize images](http://i.imgur.com/jLujYl.jpg)
-
-*[mysource's image](http://dev.bukkit.org/server-mods/terrain-control/forum/36791-old-1-task-of-the-week/#p5) explaining how to correctly resize images*
+![Image explaining how to correctly resize images](http://i.imgur.com/hXmhV.png)
 
 ##<a name="wiki-letting-it-generate-properly"></a> Letting Terrain Control generate it properly
 
