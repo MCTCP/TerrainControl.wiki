@@ -61,11 +61,33 @@
 
 ![Comparing...](http://i.imgur.com/ffpQY.png)
 
-> -2.0 is currently (last checked in 2.1.8) bugged: only the water and the bedrock generates.
+> -2.0 is currently (checked in 2.1.8 & 2.2.5) bugged; no landmass generates:
 
 ![Biome Height Bug](http://i.imgur.com/dNZuZ.png)
 
-> Here you can see that the desert doesn't generate when it's BiomeHeight is set to -2.
+> Conversion table between the actual height and the `BiomeHeight`  (because worlds are never completely flat, you may see some differences):
+
+<table>
+  <tr><th>BiomeHeight</th><th>WorldHeightBits:7</th><th>WorldHeightBits:8</th></tr>
+  <tr><td>-4         </td><td>0                </td><td>0                </td></tr>
+  <tr><td>-3.5       </td><td>7                </td><td>10               </td></tr>
+  <tr><td>-3         </td><td>16               </td><td>28               </td></tr>
+  <tr><td>-2.5       </td><td>24               </td><td>45               </td></tr>
+  <tr><td>-2         </td><td>Error            </td><td>Error            </td></tr>
+  <tr><td>-1.99      </td><td>32               </td><td>60               </td></tr>
+  <tr><td>-1.5       </td><td>40               </td><td>78               </td></tr>
+  <tr><td>-1         </td><td>48               </td><td>95               </td></tr>
+  <tr><td>-0.5       </td><td>57               </td><td>111              </td></tr>
+  <tr><td>0          </td><td>67               </td><td>128              </td></tr>
+  <tr><td>0.5        </td><td>76               </td><td>144              </td></tr>
+  <tr><td>1          </td><td>85               </td><td>156              </td></tr>
+  <tr><td>1.5        </td><td>94               </td><td>173              </td></tr>
+  <tr><td>2          </td><td>102              </td><td>190              </td></tr>
+  <tr><td>2.5        </td><td>111              </td><td>207              </td></tr>
+  <tr><td>3          </td><td>119              </td><td>223              </td></tr>
+  <tr><td>3.5        </td><td>128              </td><td>240              </td></tr>
+  <tr><td>4          </td><td>128              </td><td>255              </td></tr>
+</table>
 
 `BiomeVolatility:0.3`
 
