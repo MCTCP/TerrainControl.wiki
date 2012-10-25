@@ -14,7 +14,7 @@ Alternatively, you can download hundreds of premade BO2 objects here:
 * [BO2 objects by mysource](http://www.kartwork.de/bukkit/)
 
 ## Placing the BO2s in your world
-There are two different BO2 folders. One folder is the global folder; all your Terrain Control worlds can use the BO2. On multiplayer it's path is `plugins/TerrainControl/GlobalObjects` ***TODO: singleplayer***. The other folder is the local folder; only the world you have placed the BO2 in can use it. The path is `plugins/TerrainControl/worlds/*worldname*/WorldObjects` for multiplayer and `%appdata%/.minecraft/saves/*worldname*/TerrainControl/WorldObjects`. If you plan to use BO2s in multiple worlds, you can better place it in the global folder.
+There are two different BO2 folders. One folder is the global folder; all your Terrain Control worlds can use the BO2. On multiplayer it's path is `plugins/TerrainControl/GlobalObjects` and on singleplayer it is  `.minecraft/saves/*worldname*/TerrainControl/GlobalObjects` (so in singleplayer the objects aren't global yet). The other folder is the local folder; only the world you have placed the BO2 in can use it. The path is `plugins/TerrainControl/worlds/*worldname*/WorldObjects` for multiplayer and `.minecraft/saves/*worldname*/TerrainControl/WorldObjects`. If you plan to use BO2s in multiple worlds, you can better place it in the global folder.
 
 After all the objects are placed in one of the folders you can add them to your world. There are several ways to spawn a BO2:
 
