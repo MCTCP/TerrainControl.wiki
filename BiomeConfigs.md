@@ -14,31 +14,31 @@
 
 `BiomeSize:4`
 
-> Size of the biome. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-size)
+> Size of the biome. [[Read More|Biome Placement#wiki-biome-size]]
 
 `BiomeRarity:100`
 
-> Probability of the biome. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-rarity)
+> Probability of the biome. [[Read More|Biome Placement#wiki-biome-rarity]]
 
 `BiomeColor:0x999900`
 
-> This is the internal (hexadecimal) color for this biome to be used in FromImage mode and on the biome map. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-color)
+> This is the internal (hexadecimal) color for this biome to be used in FromImage mode and on the biome map. [[Read More|Biome Placement#wiki-biome-color]]
 
 `BiomeRivers:true`
 
-> Set this to false to disable rivers flowing through this biome. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-rivers)
+> Set this to false to disable rivers flowing through this biome. [[Read More|Biome Placement#wiki-biome-rivers]]
 
 `IsleInBiome:`
 
-> Determines in which biome this biome will spawn as island. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-isle-in-biome)
+> Determines in which biome this biome will spawn as island. [[Read More|Biome Placement#wiki-isle-in-biome]]
 
 `BiomeIsBorder:`
 
-> Determines to which biome this biome will be border. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-biome-is-border)
+> Determines to which biome this biome will be border. [[Read More|Biome Placement#wiki-biome-is-border]]
 
 `NotBorderNear:`
 
-> This setting determines next to which biome a **border biome** should not spawn. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-not-border-near)
+> This setting determines next to which biome a **border biome** should not spawn. [[Read More|Biome Placement#wiki-not-border-near]]
 
 `BiomeTemperature:0.8`
 
@@ -50,44 +50,14 @@
 
 `ReplaceToBiomeName:`
 
-> Replace this biome to specified after the terrain has generated. [Read More](https://github.com/Wickth/TerrainControl/wiki/Biome-Placement#wiki-replace-to-biome-name)
+> Replace this biome to specified after the terrain has generated. [[Read More|Biome Placement#wiki-replace-to-biome-name]]
 
 ##<a name="terrain-generator-variables"></a>Terrain Generator Variables
 *[Back to top](#top)*
 
 `BiomeHeight:0.1`
 
-> The height of the biome. 0.0 is half of map height. Doesn't work when `ModeTerrain` in the [[WorldConfig]] is set to OldGenerator.
-
-![Comparing...](http://i.imgur.com/ffpQY.png)
-
-> -2.0 is currently (checked in 2.1.8 & 2.2.5) bugged; no landmass generates:
-
-![Biome Height Bug](http://i.imgur.com/dNZuZ.png)
-
-> Conversion table between the actual height and the `BiomeHeight`  (because worlds are never completely flat, you may see some differences):
-
-<table>
-  <tr><th>BiomeHeight</th><th>WorldHeightBits:7</th><th>WorldHeightBits:8</th></tr>
-  <tr><td>-4         </td><td>0                </td><td>0                </td></tr>
-  <tr><td>-3.5       </td><td>7                </td><td>10               </td></tr>
-  <tr><td>-3         </td><td>16               </td><td>28               </td></tr>
-  <tr><td>-2.5       </td><td>24               </td><td>45               </td></tr>
-  <tr><td>-2         </td><td>Error            </td><td>Error            </td></tr>
-  <tr><td>-1.99      </td><td>32               </td><td>60               </td></tr>
-  <tr><td>-1.5       </td><td>40               </td><td>78               </td></tr>
-  <tr><td>-1         </td><td>48               </td><td>95               </td></tr>
-  <tr><td>-0.5       </td><td>57               </td><td>111              </td></tr>
-  <tr><td>0          </td><td>67               </td><td>128              </td></tr>
-  <tr><td>0.5        </td><td>76               </td><td>144              </td></tr>
-  <tr><td>1          </td><td>85               </td><td>156              </td></tr>
-  <tr><td>1.5        </td><td>94               </td><td>173              </td></tr>
-  <tr><td>2          </td><td>102              </td><td>190              </td></tr>
-  <tr><td>2.5        </td><td>111              </td><td>207              </td></tr>
-  <tr><td>3          </td><td>119              </td><td>223              </td></tr>
-  <tr><td>3.5        </td><td>128              </td><td>240              </td></tr>
-  <tr><td>4          </td><td>128              </td><td>255              </td></tr>
-</table>
+> The height of the biome. 0.0 is half of map height. Doesn't work when `ModeTerrain` in the [[WorldConfig]] is set to OldGenerator. [[Read More|World Height#wiki-biomeheight]]
 
 `BiomeVolatility:0.3`
 
@@ -125,16 +95,7 @@
 
 `CustomHeightControl:0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0`
 
-> List of custom height factor, 17 double entries, each entire control of about 7 blocks height from down. Positive entry - better chance of spawn blocks, negative - smaller. You can for example make underground caves or floating islands with this.
-
-> Values which affect your configuration can only be found by experimenting. Values may be very high or very low, like ~3000.0 depends from height
-
-> Example:
-
-> `CustomHeightControl:0.0,-2500.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0`
-
-> Makes empty layer above bedrock layer. Looks like an underground cave.
-> You can also create skylands with this if you set first 8 values to something near -2500.0.
+> List of custom height factor, 17 double entries, each entire control of about 7 blocks height from down. Positive entry - better chance of spawn blocks, negative - smaller. Used to surpress or force landmass on a certain height. You can for example make underground caves or floating islands with this. [[Read More|World Height#wiki-customheightcontrol]]
 
 `SurfaceBlock:2`
 
