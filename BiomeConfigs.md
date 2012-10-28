@@ -79,9 +79,7 @@
 
 `Volatility2:0.0`
 
-> Another type of noise. This noise is independent from the place in the biome. That means that even if you set this to someting high (like 1.0), there will still be some flat areas. The larger the values the more chaotic/volatile landscape generation becomes.
-
-> Setting the values to negative will have the opposite effect and make landscape generation calmer/gentler.
+> Another type of noise. This noise is independent from the place in the biome. [[Read More|World Height#wiki-volatility1]]
 
 `VolatilityWeight1:0.5`
 
