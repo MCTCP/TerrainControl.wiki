@@ -1,14 +1,27 @@
-`BiomeHeight:0.1`
+<a name="top"></a>In the [[BiomeConfigs]] there are some settings which control the height and shape of your biomes. Not every setting has been thorougly described yet, so if you have found some more information, please add it here.
 
-> The height of the biome. 0.0 is half of map height. Doesn't work when `ModeTerrain` in the [[WorldConfig]] is set to OldGenerator.
+## Jump to
+* [BiomeHeight](#biomeheight)
+* [BiomeVolatility](#biomevolatility)
+* [MaxAverageHeight](#maxaverageheight)
+* [MaxAverageDepth](#maxaveragedepth)
+* [Volatility1 and Volatility2](#volatility1)
+* [VolatilityWeight1 and VolatilityWeight2](#volatilityweight1)
+* [DisableBiomeHeight](#disablebiomeheight)
+* [CustomHeightControl](#customheightcontrol)
+
+##<a name="biomeheight"></a>BiomeHeight
+*[Back to top](#top)*
+
+The height of the biome. 0.0 is half of map height. Doesn't work when `ModeTerrain` in the [[WorldConfig]] is set to OldGenerator.
 
 ![Comparing...](http://i.imgur.com/ffpQY.png)
 
-> -2.0 is currently (checked in 2.1.8 & 2.2.5) bugged; no landmass generates:
+-2.0 is currently (checked in 2.1.8 & 2.2.5) bugged; no landmass generates:
 
 ![Biome Height Bug](http://i.imgur.com/dNZuZ.png)
 
-> Conversion table between the actual height and the `BiomeHeight`  (because worlds are never completely flat, you may see some differences):
+Conversion table between the actual height and the `BiomeHeight`  (because worlds are never completely flat, you may see some differences):
 
 <table>
   <tr><th>BiomeHeight</th><th>WorldHeightBits:7</th><th>WorldHeightBits:8</th></tr>
@@ -32,49 +45,53 @@
   <tr><td>4          </td><td>128              </td><td>255              </td></tr>
 </table>
 
-`BiomeVolatility:0.3`
+##<a name="biomevolatility"></a>BiomeVolatility
+*[Back to top](#top)*
 
-> How hilly the biome is. Doesn't work when `ModeTerrain` in the [[WorldConfig]] is set to OldGenerator.
+How hilly the biome is. Doesn't work when `ModeTerrain` in the [[WorldConfig]] is set to OldGenerator.
 
-`MaxAverageHeight:0.0`
+##<a name="maxaverageheight"></a>MaxAverageHeight
+*[Back to top](#top)*
 
-> If this value is greater than 0, then it will affect how much, on average, the terrain will rise before leveling off when it begins to increase in elevation.
+If this value is greater than 0, then it will affect how much, on average, the terrain will rise before leveling off when it begins to increase in elevation.
 
-> If the value is less than 0, then it will cause the terrain to either increase to a lower height before leveling out or decrease in height if the value is a large enough negative.
+If the value is less than 0, then it will cause the terrain to either increase to a lower height before leveling out or decrease in height if the value is a large enough negative.
 
-`MaxAverageDepth:0.0`
+##<a name="maxaveragedepth"></a>MaxAverageDepth
+*[Back to top](#top)*
 
-> If this value is greater than 0, then it will affect how much, on average, the terrain (usually at the bottom of the ocean) will fall before leveling off when it begins to decrease in elevation. 
+If this value is greater than 0, then it will affect how much, on average, the terrain (usually at the bottom of the ocean) will fall before leveling off when it begins to decrease in elevation. 
 
-> If the value is less than 0, then it will cause the terrain to either fall to a lesser depth before leveling out or increase in height if the value is a large enough negative.
+If the value is less than 0, then it will cause the terrain to either fall to a lesser depth before leveling out or increase in height if the value is a large enough negative.
 
-`Volatility1:0.0`
+##<a name="volatility1"></a><a name="volatility2"></a>Volatility1 and Volatility2
+*[Back to top](#top)*
 
-`Volatility2:0.0`
+Another type of noise. This noise has a different weight in differnt places in the biome. That means that if you set to 1.0 there will be some flat areas and there will be some hilly areas. 
 
-> Another type of noise. This noise is independent from the place in the biome. That means that even if you set this to someting high (like 1.0), there will still be some flat areas. The larger the values the more chaotic/volatile landscape generation becomes.
+The larger the values the more chaotic/volatile landscape generation becomes. Setting the values to negative will have the opposite effect and make landscape generation calmer/gentler.
 
-> Setting the values to negative will have the opposite effect and make landscape generation calmer/gentler.
+##<a name="volatilityweight1"></a><a name="volatilityweight2"></a>VolatilityWeight1 and VolatilityWeight2
+*[Back to top](#top)*
 
-`VolatilityWeight1:0.5`
+Adjusts the weight of the corresponding volatility settings. This allows you to change how prevalent you want either of the volatility settings to be in the terrain.
 
-`VolatilityWeight2:0.45`
+##<a name="disablebiomeheight"></a>DisableBiomeHeight
+*[Back to top](#top)*
 
-> Adjusts the weight of the corresponding volatility settings. This allows you to change how prevalent you want either of the volatility settings to be in the terrain.
+Disables default block chance from height: normally lower areas are filled with stone and higher areas are air. If you set this to true, you will get a Nether/Skylands-like world (depending on the values used in CustomHeightControl).
 
-`DisableBiomeHeight:false`
+##<a name="customheightcontrol"></a>CustomHeightControl
+*[Back to top](#top)*
 
-> Disables all noises except Volatility1 and Volatility2. Disables default block chance from height: normally lower areas are filled with stone and higher areas are air. If you set this to true, you will get a Nether/Skylands-like world (depending on the values used in CustomHeightControl).
+List of custom height factors, 17 double entries, each entire control of about 7 blocks height from down. Positive entry - better chance of spawn blocks, negative - smaller. You can for example make underground caves or floating islands with this.
 
-`CustomHeightControl:0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0`
+Values which affect your configuration can only be found by experimenting. Values may be very high or very low, like ~3000.0 depends from height
 
-> List of custom height factor, 17 double entries, each entire control of about 7 blocks height from down. Positive entry - better chance of spawn blocks, negative - smaller. You can for example make underground caves or floating islands with this.
+Example:
 
-> Values which affect your configuration can only be found by experimenting. Values may be very high or very low, like ~3000.0 depends from height
+`CustomHeightControl:0.0,-2500.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0`
 
-> Example:
+Makes empty layer above bedrock layer. Looks like an underground cave.
 
-> `CustomHeightControl:0.0,-2500.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0`
-
-> Makes empty layer above bedrock layer. Looks like an underground cave.
-> You can also create skylands with this if you set first 8 values to something near -2500.0.
+You can also create skylands with this if you set first 8 values to something near -2500.0.
