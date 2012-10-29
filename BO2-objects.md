@@ -20,7 +20,7 @@ After all the objects are placed in one of the folders you can add them to your 
 
 * Add the BO2 name to the `CustomObjects` function in the [[Resources queue]] of the biome where you want the BO2.
 * For trees: Add the BO2 to the `Tree` function in the [[Resources queue]]. They will spawn along with the other trees at the world generation.
-* Also for trees: add them to the `SaplingSettings` in the [[BiomeConfigs]]. They will now grow from saplings.
+* Also for trees: add them to the Sapling Settings in the [[BiomeConfigs|BiomeConfigs#wiki-sapling-settings]]. They will now grow from saplings.
 
 ###UseWorld
 Instead of adding one BO2 at a time, you can also use the keyword `UseWorld` as a BO2 name. All BO2s that have the biome name of the biome of the [[BiomeConfig|BiomeConfigs]] in their `spawnInBiome` setting will spawn. If you are using `UseWorld` the Tree function or in the `SaplingSettings`, the BO2 also needs to have it's `tree` setting set to `true`.
