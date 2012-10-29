@@ -165,11 +165,15 @@
 > Color multiplier for the leaves and the tall grass. Note that the initial color (without the multiplier) is dependant on the BiomeTemperature and BiomeWetness values.
 
 ##<a name="sapling-settings"></a>Sapling settings
-`SaplingSettings:`
+> ***New in [[2.3.1-dev|Version history#wiki-tc-2-3-1-dev]]***. This setting is the place of the Sapling resource. Because it isn't a resource that affects the initial generation, it has been placed apart from other resources in the Resources queue (see below). However, the syntax of the Sapling resource is almost identical to the syntax of the [[Tree resource|Resources queue#wiki-tree]]. Only the first argument is different: instead of being the frequency it is the SaplingType. The SaplingType can be ALL, 0 (oak), 1 (redwood), 2 (birch) or 3 (jungle).
 
-> ***New in [[2.3.0-dev|Version history#wiki-tc-2-3-0-dev]]***. A list of things that can grow from saplings. Leave this blank to use the vanilla settings. Set it to `None` to disable sapling growing. Make a comma-seperated list of [[BO2 objects]] and/or tree names (see the [[Tree resource in the resources queue|Resources queue#wiki-tree]]) to spawn that. Examples:
+`Sapling(SaplingType,Tree,TreeChance[,AnotherTree,AnotherTreeChance[,...]])`
 
-> `SaplingSettings:Forest,MyCustomBirch`, `SaplingSettings:BigTree,CustomBigTree,AnotherCustomBigTree`.
+> Example: 
+
+>`Sapling(2,Forest,50,MyCustomBirch,100)`
+
+> Only affects birch saplings. 50% chance to spawn a normal birch tree, 50% chance to spawn the BO2 MyCustomBirch.
 
 ##<a name="resources-queue"></a>Resources queue
 *[Back to top](#top)*
