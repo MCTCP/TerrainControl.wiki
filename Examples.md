@@ -1,13 +1,16 @@
-Looking for guidance on how to achieve a certain look, or hunting for inspiration? Check out these common Terrain Control use cases. Mysource has made some other examples [over here](http://kartwork.de/tutorial/html/world_styles.html).
+<A name="top"></a>Looking for guidance on how to achieve a certain look, or hunting for inspiration? Check out these common Terrain Control use cases. Mysource has made some other examples [over here](http://kartwork.de/tutorial/html/world_styles.html).
 
+## Jump to
 * [One Giant Biome](#one-giant-biome)
 * [Ocean world](#ocean-world)
 * [Skylands](#skylands)
+* [Vanilla world](#vanilla)
 * [Diamond-Rich Mountains](#diamond-rich-mountains)
 
 ## Shaping Your World
 
-###<a name="wiki-one-giant-biome"></a> One Giant Biome
+###<a name="one-giant-biome"></a> One Giant Biome
+*[Back to top](#top)*
 
 ![Gobicraft](http://i.imgur.com/qSb4y.png)
 
@@ -19,17 +22,33 @@ The setting to pay attention to here is `NormalBiomes` inside the WorldConfig.in
     LandRarity:100
     IceRarity:1
 
-###<a name="wiki-ocean-world"></a> Ocean world
+###<a name="ocean-world"></a> Ocean world
+*[Back to top](#top)*
 
 The easiest way to create an ocean world is by setting both `LandRarity` and `IceRarity` to 1 in the [[WorldConfig.ini|WorldConfig]]. Your world is now one large ocean, there are no continents anymore. You could also set the water level (`WaterLevelMax`) to something higher to get more water. You can also lower the ocean floor by setting `BiomeHeight` in the [[OceanBiomeConfig.ini|BiomeConfigs]] to something lower (but avoid -2.0, because that value is bugged!).
 
-###<a name="wiki-skylands"></a> Skylands
+###<a name="skylands"></a> Skylands
+*[Back to top](#top)*
 
 Skylands are created using the CustomHeightControl variable in the [[BiomeConfig files|BiomeConfigs]]. You can find a detailed example [[here|Creating a skyworld]].
 
+###<a name="vanilla"></a> Vanilla world
+*[Back to top](#top)*
+
+Sometimes you just need to change one thing of the generator (add a BO2 for example), without changing it further from vanilla, for example because you want to avoid borders with your vanilla world. This *isn't* done by setting `BiomeMode` and `TerrainMode` ([[WorldConfig]]) (`ModeBiome` and `ModeTerrain` in Terrain Control 2.2.5 and older) to `Default`: Terrain Control will completely ignore all generation settings.
+
+Instead, you should set `BiomeMode` to `Default` and `TerrainMode` to `Normal`. If you don't change the [[BiomeConfigs]] the terrain settings will already look almost like vanilla. Biome placement is even with the default settings different from vanilla, but because `BiomeMode` is set to `Default` the terrain generator will use the biomes of vanilla.
+
+There is just one little difference that remains: Terrain Control's default water level is one block higher. 
+
+![Image of the water level difference](http://i.imgur.com/1VjHRl.png)
+
+Set `WaterLevelMax` ([[WorldConfig]]) to 63 and you have a vanilla world.
+
 ## Populating Your World
 
-### <a name="wiki-diamond-rich-mountains"></a> Diamond-Rich Mountains
+### <a name="diamond-rich-mountains"></a> Diamond-Rich Mountains
+*[Back to top](#top)*
 
 ![A Steve's Best Friend](http://i.imgur.com/Y5Aal.png)
 
