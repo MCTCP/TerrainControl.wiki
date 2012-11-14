@@ -48,6 +48,8 @@
       <a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.1dev.jar">
         2.3.1 for multiplayer 1.3.1/1.3.2
       </a>
+      <h4>How about 1.4?</h4>
+      No official builds yet, but you can try <a href="http://kartwork.de/TerrainControl/">this</a> (by mysource, Bukkit only).
     </td>
   </tr>
   <tr valign="top">
