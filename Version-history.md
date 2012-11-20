@@ -14,7 +14,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 ###<a name="tc-2-3-2-dev"></a>2.3.2 (development version) for Minecraft 1.4.5
 * Updated Bukkit version to 1.4.5 
 * Added rotations for most blocks released after 1.3. Skulls are an exception: they store their rotation in a Tile Entity instead of the normal block data. 
-* Removed the Modloader singleplayer version and added a Forge version. Forge server support is planned, but not added yet. 
+* Removed the Modloader singleplayer version and added a Forge version. Forge server support is also added. 
 * Disabled mob spawning for now - will probably come back with a non-JSON syntax.
 * Added GrassColorIsMultiplier and FoliageColorIsMultiplier to give more control over the colors. Some texture packs override the colors, [IRSmoh](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/?post=315) has found a solution. 
 
