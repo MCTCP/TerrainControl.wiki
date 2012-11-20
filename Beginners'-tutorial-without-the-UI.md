@@ -2,7 +2,7 @@
 
 Welcome, new user!
 
-After you have succesfully [[installed Terrain Control|Installation instructions]], you can start creating your own worlds. Create a world on creative with TerrainControl as the generator and 12 as the seed: 
+After you have succesfully [[installed Terrain Control|Installation instructions]], you can start creating your own worlds. Create a world on creative with TerrainControl as the generator and 12 as the seed. If you don't need any help creating a Terrain Control world with a specified seed, just skip this list.
 
 * If you are on singleplayer, click Create New World, select Creative as the game mode and fill in a name for your world. Click on More World Options, and fill in 12 as the seed and choose TerrainControl as the world type.  Make sure Allow Cheats is on, you will need it for the `/tp` command.
 
@@ -18,9 +18,11 @@ After you have succesfully [[installed Terrain Control|Installation instructions
 
   Go to the server.properties file and set the level-seed to 12. Delete the whole world folder to get a fresh level.dat with the correct seed.
 
+* If you are on a Forge server, go to the server.properties and set the level-type to TerrainControl and the level-seed to 12. Delete the whole world folder to get a fresh level.dat with the correct generator and seed.
+
 Now log in once on your world to let Terrain Control generate it's configuration files. You will notice that the world looks just like a default Minecraft world: you haven't yet changed the settings! Close down the game/the server again. 
 
-We are now going to locate the Terrain Control settings folder. For singleplayer you could find the settings in .minecraft/saves/your_world_name/TerrainControl. For multiplayer you could find the settings in your_server_folder/plugins/TerrainControl/worlds/your_world_name/. You should see something like this:
+Locate your Terrain Control settings folder. See the [[installation instructions]] to find out how. You should see something like this:
 
 ![Two folders, BiomeConfigs and BOBPlugins and the file WorldConfig.ini](http://i.imgur.com/C4rj6.png)
 
