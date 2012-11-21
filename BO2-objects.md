@@ -6,7 +6,7 @@ BO2 objects (also called BO2 plugins or BOBs) are one of the most powerful featu
 You can create BO2 objects using one of the following tools:
 
 * [Better BOB](http://faskerstudio.com/minecraft/BBOB/) - an application that builds 3D objects for minecraft in 2D layer by layer. Can also import schematic files. Windows-only.
-* [s2b](https://github.com/MassiveCraft/s2b) - schematic to bo2 converter. Can convert a lot of schematic files at once. Requires Ruby.
+* [[s2b by MassiveCraft]] - schematic to bo2 converter. Can convert a lot of schematic files at once. Requires Ruby.
 
 Alternatively, you can download hundreds of premade BO2 objects here:
 
