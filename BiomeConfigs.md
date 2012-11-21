@@ -158,11 +158,21 @@
 
 `GrassColor:0xffffff`
 
-> Color multiplier for the grass blocks. Note that the initial color (without the multiplier) is dependant on the BiomeTemperature and BiomeWetness values.
+> Color for the grass (block and tall grass). Use `GrassColorIsMultiplier` to set whether this is the actual grass color, or just a multiplier.
+
+`GrassColorIsMultiplier:true`
+
+> ***New in [2.3.2-dev](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-3-2-dev)***
+> Whether the grass color is a multiplier.
+> If you set it to true, the color will be based on this value, the `BiomeTemperature` and the `BiomeWetness`.
+> This was the default behaviour before 2.3.2.
+> If you set it to false, the grass color will be just this color.
 
 `FoliageColor:0xffffff`
 
-> Color multiplier for the leaves and the tall grass. Note that the initial color (without the multiplier) is dependant on the BiomeTemperature and BiomeWetness values.
+`FoliageColorIsMultiplier:true`
+
+> Color for the oak leaves. Works just like `GrassColor` and `GrassColorIsMultiplier`. `GrassColorIsMultiplier` was added in 2.3.2-dev. Doesn't affect birch, jungle and pine leaves.
 
 ##<a name="sapling-settings"></a>Sapling settings
 > ***New in [[2.3.1-dev|Version history#wiki-tc-2-3-1-dev]]***. This setting is the place of the Sapling resource. Because it isn't a resource that affects the initial generation, it has been placed apart from other resources in the Resources queue (see below). However, the syntax of the Sapling resource is almost identical to the syntax of the [[Tree resource|Resources queue#wiki-tree]]. Only the first argument is different: instead of being the frequency it is the SaplingType. The SaplingType can be ALL, 0 (oak), 1 (redwood), 2 (birch) or 3 (jungle).
