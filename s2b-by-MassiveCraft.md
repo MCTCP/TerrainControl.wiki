@@ -5,12 +5,14 @@ You build your custom object ingame, select it and export it as a Schematic with
 ## Installation and usage
 1. Install Ruby.
   * [Download for Windows](http://rubyinstaller.org/downloads/). Make sure that "Add Ruby executables to your PATH" is selected.
-  * [Other OS](http://www.ruby-lang.org/en/downloads/)
+  * [Other OSes](http://www.ruby-lang.org/en/downloads/)
 2. Make a new directory. In that directory, make a new file called s2b.rb. Paste everything from [this page](https://raw.github.com/MassiveCraft/s2b/master/s2b.rb) in that file.
-3. Shift-rightclick on an empty space in that directory and select Open Command Prompt.
+3. Open the command prompt. For Windows, shift-rightclick on an empty space in that directory and select Open Command Prompt.
 4. Type `gem install nbtfile` and press enter. Installed!
 
-You can run the s2b.rb file by typing (still in the command prompt) ruby s2b.rb and hitting enter. The first time, it will create the folders in and out. Place all schematics in the in folder and run the file again. If you checked "Associate .rb and .rbw files with this Ruby installation" during the installation you can also double-click the s2b.rb file, but you won't see the output. You can also create a run.bat like this:
+You can run the s2b.rb file by typing (still in the command prompt) ruby s2b.rb and hitting enter. The first time, it will create the folders in and out. Place all schematics in the in folder and run the file again.
+
+If you are on Windows and checked "Associate .rb and .rbw files with this Ruby installation" during the installation you can also double-click the s2b.rb file, but you won't see the output. You can also create a start.bat like this:
 
     @echo off
     ruby s2b.rb
