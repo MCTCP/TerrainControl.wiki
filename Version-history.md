@@ -17,7 +17,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * Ore max size is now 128 (was 32).
 * Grass max frequency is now 500 (was 100).
 * Added conversion from old CustomTreeChance.
-* Reactivated mob spawning.
+* Reactivated mob spawning - it still uses JSON.
 * Removed debug messages about missing settings.
 
 [Download for Bukkit and Forge](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.3dev.jar)
