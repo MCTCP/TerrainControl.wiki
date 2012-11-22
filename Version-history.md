@@ -11,6 +11,17 @@
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds.
 
+###<a name="tc-2-3-3-dev"></a>2.3.3 (development version) for Minecraft 1.4.5
+* Biomes can now have ids up to 255 instead of 127.
+* Added a static TerrainControl class for plugin developers to use.
+* Ore max size is now 128 (was 32).
+* Grass max frequency is now 500 (was 100).
+* Added conversion from old CustomTreeChance.
+* Reactivated mob spawning.
+* Removed debug messages about missing settings.
+
+[Download for Bukkit and Forge](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.3dev.jar)
+
 ###<a name="tc-2-3-2-dev"></a>2.3.2 (development version) for Minecraft 1.4.5
 * Updated Bukkit version to 1.4.5 
 * Added rotations for most blocks released after 1.3. Skulls are an exception: they store their rotation in a Tile Entity instead of the normal block data. 
