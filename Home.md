@@ -41,8 +41,8 @@
         2.2.4 for multiplayer 1.3.1/1.3.2
       </a>
       <h4>Dev versions</h4>
-      <a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.2dev.jar">
-        2.3.2 for Bukkit and Forge     
+      <a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.3dev.jar">
+        2.3.3 for Bukkit and Forge     
       </a>
     </td>
   </tr>
