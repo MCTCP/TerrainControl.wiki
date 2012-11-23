@@ -19,8 +19,8 @@ There are two different BO2 folders. One folder is the global folder; all your T
 After all the objects are placed in one of the folders you can add them to your world. There are several ways to spawn a BO2:
 
 * Add the BO2 name to the `CustomObjects` function in the [[Resources queue]] of the biome where you want the BO2.
-* For trees: Add the BO2 to the `Tree` function in the [[Resources queue]]. They will spawn along with the other trees at the world generation.
-* Also for trees: add them to the Sapling Settings in the [[BiomeConfigs|BiomeConfigs#wiki-sapling-settings]]. They will now grow from saplings.
+* For trees: add the BO2 to the `Tree` resource in the [[Resources queue]]. They will spawn along with the other trees at the world generation.
+* Also for trees: add them to the `Sapling` resource in the [[BiomeConfigs|BiomeConfigs#wiki-sapling-settings]]. They will now grow from saplings.
 
 ###UseWorld
 Instead of adding one BO2 at a time, you can also use the keyword `UseWorld` as a BO2 name. All BO2s that have the biome name of the biome of the [[BiomeConfig|BiomeConfigs]] in their `spawnInBiome` setting will spawn. If you are using `UseWorld` the Tree function or in the `SaplingSettings`, the BO2 also needs to have it's `tree` setting set to `true`.
@@ -35,8 +35,6 @@ If you are using a BO2 name (not the keywords `UseBiome` and `UseWorld`) ther is
 
 ## The settings in the BO2 files
 In each BO2 file you can find some settings to customize how the BO2 object will spawn.
-
-***TODO: Check for outdated/incomplete   descriptions!***
 
 `[META]`
 
@@ -54,7 +52,7 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 
 `spawnDarkness=True`
 
-> A flag if this object can spawn in total darkness. This includes skylight, so if you set this to false, this BO2 won't spawn if an area is generated at night. ([source](http://dev.bukkit.org/server-mods/terrain-control/forum/41851-entire-regions-no-bo2-generation/#p2))
+> A flag if this object can spawn in total darkness. <font color="#ccc">This includes skylight, so if you set this to false, this BO2 won't spawn if an area is generated at night. ([source](http://dev.bukkit.org/server-mods/terrain-control/forum/41851-entire-regions-no-bo2-generation/#p2))</font> *Is that still the case?*
 
 `spawnWater=False`
 
@@ -80,7 +78,7 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 
 `dig=True`
 
-> A flag to determin if the object should dig out the sides of its area. This will reduce the frequency bailout chance drasticly.
+> A flag to determine if the object should dig out the sides of its area. This will reduce the frequency bailout chance drasticly.
 
 `tree=False`
 
