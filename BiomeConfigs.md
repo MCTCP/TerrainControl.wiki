@@ -7,6 +7,7 @@
 * [Biome visual settings](#biome-visual-settings)
 * [Sapling settings](#sapling-settings)
 * [Resources queue](#resources-queue)
+* [Custom objects](#custom-objects)
 * [Mob spawning](#mob-spawning)
 
 ##<a name="biome-placement-and-climate"></a>Biome placement and climate
@@ -204,6 +205,12 @@
     Liquid(Block,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])
     AboveWaterRes(Block,Frequency,Rarity)
     Vines(Frequency,Rarity,MinAltitude,MaxAltitude)
+##<a name="custom-objects"></a>Custom objects
+*[Back to top](#top)*
+
+`BiomeObjects:`
+
+> ***New in [[2.3.4-dev|Version history#wiki-tc-2-3-4-dev]]*** A list of custom object names, seperated by a comma(`,`). If you use the keyword `UseBiome` as a custom object name (for example in the Tree, CustomObject or the Sapling resource), it will spawn one of these objects.
 
 ##<a name="mob-spawning"></a>Mob spawning
 *[Back to top](#top)*
