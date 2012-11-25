@@ -11,6 +11,13 @@
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds.
 
+###<a name="tc-2-3-4-dev"></a>2.3.4 (development version) for Minecraft 1.4.5
+* All biome objects are now stored in one setting: `BiomeObjects`.
+* CustomObject(..) will now spawn custom trees in UseWorld and UseBiome.
+* Fix reeds not spawning.
+
+[Download for Bukkit and Forge](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.4dev.jar)
+
 ###<a name="tc-2-3-3-dev"></a>2.3.3 (development version) for Minecraft 1.4.5
 * Custom biomes can now have ids up to 255 instead of 127.
 * Added a static TerrainControl class for plugin developers to use.
