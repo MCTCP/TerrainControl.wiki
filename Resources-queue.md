@@ -13,6 +13,8 @@
 * [Tree](#tree)
 * [Plant](#plant)
 * [Grass](#grass)
+* [Reed](#reed)
+* [Cactus](#cactus)
 * [Liquid](#liquid)
 * [AboveWaterRes](#abovewaterres)
 * [Vines](#vines)
@@ -134,6 +136,20 @@ Generates a block, usually a plant, but it can be any block. Can also generate u
 Generates a block, usually TALL_GRASS, but it can be any block. Cannot generate underground, but it can generate under leaves. 
 
 <!-- Source: see line 20 and 24 of https://github.com/Wickth/TerrainControl/blob/4cf2ce7859abde08504ff0f7e94991bfcd184f29/common/src/com/khorn/terraincontrol/generator/resourcegens/GrassGen.java -->
+
+##<a name="reed"></a>Reed
+*[Back to top](#top)*
+
+`Reed(Block,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])`
+
+Generates a stack of blocks (usually reeds) next to the water, 1-3 blocks high. Didn't work in Terrain Control 2.2-2.3.3.
+
+##<a name="cactus"></a>Cactus
+*[Back to top](#top)*
+
+`Cactus(Block,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])`
+
+Generates a stack of blocks (usually a cactus).
 
 ##<a name="liquid"></a>Liquid
 *[Back to top](#top)*
