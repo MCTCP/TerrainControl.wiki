@@ -44,7 +44,7 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 
 `spawnOnBlockType=2`
 
-> The block ids for the object to spawn on. Seperate multiple values using a '**,**', so spawnOnBlockType:2,3 enables the BO2 spawn on both grass and dirt. See the [Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for block ids. You can use `All` as a block id to add all blocks to the list. Use `Solid` as a block id to add all solid blocks to add all solid blocks to the list.
+> The block ids for the object to spawn on. Seperate multiple values using a `,`, so spawnOnBlockType:2,3 enables the BO2 spawn on both grass and dirt. See the [Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for block ids. You can use `All` as a block id to add all blocks to the list. Use `Solid` as a block id to add all solid blocks to add all solid blocks to the list.
 
 `spawnSunlight=True`
 
@@ -70,11 +70,11 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 
 `underFill=False`
 
-> A flag to determin if the object should have its base filled underneath of any gaps after placing. The gaps will be filled with the block specified in spawnOnBlockType.
+> A flag to determine if the object should have its base filled underneath of any gaps after placing. The gaps will be filled with the block specified in spawnOnBlockType.
 
 `randomRotation=True`
 
-> A flag to determin if the object can be rotated randomly 0, 90, 180 or 270 degrees on placing. A branch block will be oriented based on the branch direction, however with this flag set, it can appear in any direction.
+> A flag to determine if the object can be rotated randomly 0, 90, 180 or 270 degrees on placing. A branch block will be oriented based on the branch direction, however with this flag set, it can appear in any direction.
 
 `dig=True`
 
@@ -118,11 +118,11 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 
 `branch=false`
 
-> A flag to determin if this object should spawn from branch blocks.
+> A flag to determine if this object should spawn from branch blocks.
 
 `diggingBranch=false`
 
-> A flag to determin if the branch block is allowed to override existing blocks in the object. If false if the branch would overlap the existing object, it fails to be added, and the branch fails completely.
+> A flag to determine if the branch block is allowed to override existing blocks in the object. If false if the branch would overlap the existing object, it fails to be added, and the branch fails completely.
 
 `branchLimit=6`
 
