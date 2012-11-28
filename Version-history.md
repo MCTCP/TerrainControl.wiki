@@ -11,6 +11,35 @@
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds.
 
+###<a name="tc-2-3-4"></a>2.3.4 for Minecraft 1.4.5
+*Identical to 2.3.4-dev. Changes since [2.2.4](#tc-2-2-4) are:*
+
+* Updated CraftBukkit version to 1.4.5.
+* Updated singleplayer version to 1.4.5.
+* Singleplayer version now requires Forge.
+* Added rotations for most blocks released after 1.3. Skulls are an exception: they store data in a Tile Entity instead of the normal block data.
+* Added a global folder.
+* Changed CustomObject() syntax - you can now choose which BO2s should spawn
+* Tree() now also accepts BO2s.
+* Added UseWorld keyword to spawn all objects in the world folder
+* Added Sapling setting for more control over saplings.
+* Added BiomeObjects setting to store BO2s that will spawn when using the UseBiome keyword.
+* Should autoconvert from old syntax.
+* BO2s can now spawn underground.
+* BO3s are still unimplemented.
+* Made startup message smaller.
+* Fixed Reed and Abovewater resources. //You might need to adjust your Reed frequency.// 
+* Adjust frequency max to 5000 in Liquid resource 
+* Added GrassColorIsMultiplier and FoliageColorIsMultiplier to give more control over the colors. Some texture packs override the colors, <<reply 1073854>> has found a solution. 
+* Custom biomes can now have ids up to 255 instead of 127. 
+* Added a TerrainControl class for plugin developers to use. 
+* Ore max size is now 128 (was 32). 
+* Grass max frequency is now 500 (was 100). 
+
+[Download for Bukkit](http://dev.bukkit.org/server-mods/terrain-control/files/14-terrain-control-v2-3-4/)
+
+[Download for Forge](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20FORGE%20v.2.3.4.zip)
+
 ###<a name="tc-2-3-4-dev"></a>2.3.4 (development version) for Minecraft 1.4.5
 * All biome objects are now stored in one setting: `BiomeObjects`.
 * CustomObject(..) will now spawn custom trees in UseWorld and UseBiome.
