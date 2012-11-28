@@ -33,17 +33,15 @@
       <a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation instructions</a><br />
       <a href="/Wickth/TerrainControl/wiki/Version-history">Version history</a>
       <h4>Stable versions</h4>
-      <a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20SSP%20v.2.2.4.zip">
-        2.2.4 for singleplayer 1.3.1
+      <a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20FORGE%20v.2.3.4.zip">
+        2.3.4 for Forge 1.4.5
       </a>
       <br />
-      <a href="http://dev.bukkit.org/server-mods/terrain-control/files/13-terrain-control-v2-2-4/">
-        2.2.4 for multiplayer 1.3.1/1.3.2
+      <a href="http://dev.bukkit.org/server-mods/terrain-control/files/14-terrain-control-v2-3-4/">
+        2.3.4 for Bukkit 1.4.5
       </a>
       <h4>Dev versions</h4>
-      <a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.4dev.jar">
-        2.3.4 for Bukkit and Forge     
-      </a>
+      <em>None at the moment</em>
     </td>
   </tr>
   <tr valign="top">
