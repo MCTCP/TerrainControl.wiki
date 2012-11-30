@@ -39,7 +39,7 @@ Here is an example resource queue of the Jungle biome:
     Ore(LAPIS_ORE,7,1,100,0,16,STONE)
     UnderWaterOre(SAND,7,4,100,DIRT,GRASS)
     UnderWaterOre(CLAY,4,1,100,DIRT,CLAY)
-    CustomObject()
+    CustomObject(UseWorld)
     Tree(50,BigTree,10,GroundBush,50,JungleTree,35,CocoaTree,100)
     Plant(RED_ROSE,4,100,0,128,GRASS,DIRT,SOIL)
     Plant(YELLOW_FLOWER,4,100,0,128,GRASS,DIRT,SOIL)
@@ -92,32 +92,26 @@ Generates those circles at the bottom of water lakes.
 ##<a name="customobject"></a>CustomObject
 *[Back to top](#top)*
 
-`CustomObject()`
+`CustomObject(Object[,AnotherObject,...])`
 
-Calls the BO2 generator. 
+Spawns all custom objects in the list. Use `UseWorld` to spawn all objects in the `WorldObjects` folder that have this biome in their `spawnInBiomeName`. Use `UseBiome` to spawn all objects in the `BiomeObjects` setting, found in the [[BiomeConfigs]]. See the [[BO2 objects]] page for more information about the keywords and a syntax to override BO2 settings.
 
-As of [[2.3.0-dev|Version history#wiki-tc-2-3-0-dev]] you can specify what BO2s should spawn:
-
-`CustomObject(TestObject,AnotherTestObject)`
-
-See the [[BO2 objects]] page for more information about keywords like `UseWorld` and a syntax to override other BO2 settings.
+Note: before Terrain Control 2.3 the syntax was simply `CustomObject()`. It spawned all objects that were in the `BOBPlugins` folder, the predecessor of the `WorldObjects` folder. Terrain Control 2.3  will automatically replace `CustomObject()` with `CustomObject(UseWorld)`.
 
 ##<a name="tree"></a>Tree
 *[Back to top](#top)*
 
 `Tree(Frequency,TreeType,TreeType_Chance[,Additional_TreeType,Additional_TreeType_Chance.....])`
 
-Generates a tree. Possible TreeTypes are Tree (the standard Minecraft tree), BigTree, Forest (actually a birch tree), HugeMushroom (not a tree, but also generated using the tree generator), SwampTree, Taiga1, Taiga2, JungleTree (big Jungle tree), CocoaTree (small Jungle tree, usually with some cocoa plants) and GroundBush (also not a tree, but generated using the tree generator). 
+Generates a tree. Possible TreeTypes are Tree (the standard Minecraft tree), BigTree, Forest (actually a birch tree), HugeMushroom (not a tree, but also generated using the tree generator), SwampTree, Taiga1, Taiga2, JungleTree (big Jungle tree), CocoaTree (small Jungle tree, usually with some cocoa plants) and GroundBush (also not a tree, but generated using the tree generator) and any custom object name.
 
 `Tree(10,Forest,20,BigTree,10,Tree,100)` means that Terrain Control tries to generate ten trees in a chunk. It first tries to generate a birch tree with a 20% chance. If it fails to generate a birch tree it tries to generate a BigTree with a 10% chance. If that also fails, it tries to generate a normal tree with a 100% chance.  
 
 Please note that a 100% chance does not guarantee a tree generates, there still needs to be enough space. There are never 10 trees in a chunk, simply because there isn't enough space for that.
 
-As of [[2.3.0-dev|Version history#wiki-tc-2-3-0-dev]] you can also add your own [[BO2 objects]] to this list. A list of vanilla trees and BO2s could look like this:
+See the [[BO2 objects]] page for more information about keywords like `UseWorld` and a syntax to override BO2 settings.
 
-`Tree(10,Forest,20,MyCustomTree,10,MyOtherCustomTree,20,BigTree,100)`
-
-See the [[BO2 objects]] page for more information about keywords like `UseWorld` and a syntax to override other BO2 settings.
+Note: before Terrain Control 2.3 you couldn't use custom object names in the Tree resource.
 
 ##<a name="plant"></a>Plant
 *[Back to top](#top)*
