@@ -1,4 +1,4 @@
-*The BO2s are getting an upgrade. [[Looking for the BO2s in the development builds?|BO2 objects]]*
+*[This page is about the BO2s in Terrain Control 2.2 (and 2.1). [[Looking for the BO2s in the modern versions of Terrain Control?|BO2 objects]]*
 
 BO2 objects (also called BO2 plugins or BOBs) are one of the most powerful features of Terrain Control. They are custom objects that can be added to your world. That could be anything (if it is not too large), like custom trees, bushes, buildings, ruins, ponds, etc.
 
