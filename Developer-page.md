@@ -1,10 +1,30 @@
 This page is made for plugin developers. It explains how to compile Terrain Control.
 
+##<a name="api"></a>The Terrain Control interface
+###<a name="biome-lookups"></a>Biome lookups
+If you use Bukkit's biome lookup API it won't recognize the custom biomes. If you want to support Terrain Control, add it to your build path (just like you did with Bukkit) and use `TerrainControl.getBiomeName()`.
+
+Obviously, this won't work if Terrain Control isn't installed. So to support servers without Terrain Control, we need to make our own method:
+
+```java
+public String getBiomeName(Location location)
+{
+    if(Bukkit.getServer().getPluginManager().getPlugin("TerrainControl") != null)
+    {
+        return TerrainControl.getBiomeName(location.getWorld().getName(), location.getBlockX(), location.getBlockZ());
+    } else
+    {
+        return location.getWorld().getBiome(location.getBlockX(), location.getBlockZ()).toString());
+    }
+}
+```
+
+#<a name="compiling"></a>Compiling Terrain Control
 ## Code structure
 Terrain Control has been divided in three parts: Forge, Common and Bukkit. Common contains almost all generation code. It hasn't any dependencies, besides the standard class libary of Java 6. The Bukkit part uses the code from the Common part to generate a world. The Forge part does the same, but for Forge. This setup prevents having a lot of duplicated code.
 
 ## Setting up your workspace
-To compile Terrain Control, I (rutgerkok) am using a setup with two Eclipse workspaces. It's not a very nice setup, so if anyone else has a suggestion, I'd be happy to hear it. 
+To compile Terrain Control, I (rutgerkok) am using a setup with two Eclipse workspaces. For the first workspace, you can easily use another IDE if you want. It's not a very nice setup, so if anyone else has a suggestion, I'd be happy to hear it. 
 
 First of all, make sure that Eclipse is downloaded and installed. Create a new workspace or use an existing one, if you already have one. Download the Terrain Control source from [here](/Wickth/TerrainControl/archive/master.zip) (if you know how to use Git, you can also use that). Extract it and create a new project in Eclipse, with the location pointing to the Terrain Control source:
 
