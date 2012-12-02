@@ -9,7 +9,15 @@
 ##<a name="wiki-tc"></a>Terrain Control
 *[Back to top](#top)*
 
-Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds.
+Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/) is being used instead.
+
+###<a name="tc-2-4-0"></a>2.4.0 for Minecraft 1.4.5
+* Many code refactored. So new bugs are added, but those will hopefully be fixed soon. There seems to be a bug with the trees.
+* BO2s cannot spawn in groups anymore. Will be fixed soon.
+* Started with the BO3s. Create an empty file name.bo3, start Terrain Control, and notice that TC has added the default settings, along with some comment. BO3s are non-functional, as there is no block list yet.
+* Removed debug messages about players joining with or without Terrain Control installed.
+
+[Download for Bukkit and Forge](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.4.0dev.jar)
 
 ###<a name="tc-2-3-4"></a>2.3.4 for Minecraft 1.4.5
 *Identical to 2.3.4-dev. Changes since [2.2.4](#tc-2-2-4) are:*
