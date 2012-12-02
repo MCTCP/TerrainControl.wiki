@@ -22,7 +22,7 @@ At the moment, BO3s cannot spawn in the world.
 
 > BO3s have version number three. Don't change this! It can be used by external applications to do a version check.
 
-## Main settings
+### Main settings
 
 `tree:true`
 
