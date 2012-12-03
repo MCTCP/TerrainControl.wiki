@@ -11,7 +11,17 @@
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/) is being used instead.
 
-###<a name="tc-2-4-0"></a>2.4.0 for Minecraft 1.4.5
+###<a name="tc-2-4-0-dev"></a>2.4.1 for Minecraft 1.4.5
+* Don't allow UseBiome in BiomeObjects
+* Let UseWorld properly check for the biome
+* Some small changes to the documentation of the BO3s
+* BO2s can now have a dot in their filename
+* Fix CustomObject() not automatically adding UseWorld
+* Remove the now unused Tree types, which were used internally to spawn BO2s from trees
+* Snow doesn't prevent tree placement anymore
+* You can now make a BO2/3 override a tree. So if you make a BO2 called Taiga1, it will replace the Taiga1 tree.
+
+###<a name="tc-2-4-0-dev"></a>2.4.0 for Minecraft 1.4.5
 * Many code refactored. So new bugs are added, but those will hopefully be fixed soon. There seems to be a bug with the trees.
 * BO2s cannot spawn in groups anymore. Will be fixed soon.
 * Started with the BO3s. Create an empty file name.bo3, start Terrain Control, and notice that TC has added the default settings, along with some comment. BO3s are non-functional, as there is no block list yet.
