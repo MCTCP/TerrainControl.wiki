@@ -18,7 +18,7 @@ At the moment, BO3s cannot spawn in the world.
 
 > A short description of the BO3 object. Not used by Terrain Control, but it can be used by an external application.
 
-`version=3`
+`version:3`
 
 > BO3s have version number three. Don't change this! It can be used by external applications to do a version check.
 
