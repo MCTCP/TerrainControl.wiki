@@ -41,8 +41,8 @@
         2.3.4 for Bukkit 1.4.5
       </a>
       <h4>Dev versions</h4>
-      <a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.4.0dev.jar">
-        2.4.0 for Bukkit and Forge 1.4.5
+      <a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.4.1dev.jar">
+        2.4.1 for Bukkit and Forge 1.4.5
       </a>
     </td>
   </tr>
