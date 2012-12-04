@@ -42,17 +42,17 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * Added UseWorld keyword to spawn all objects in the world folder
 * Added Sapling setting for more control over saplings.
 * Added BiomeObjects setting to store BO2s that will spawn when using the UseBiome keyword.
-* Should autoconvert from old syntax.
+* Should autoconvert BO2s from old syntax.
 * BO2s can now spawn underground.
 * BO3s are still unimplemented.
 * Made startup message smaller.
-* Fixed Reed and Abovewater resources. //You might need to adjust your Reed frequency.// 
+* Fixed Reed and Abovewater resources. *You might need to adjust your Reed frequency.*
 * Adjust frequency max to 5000 in Liquid resource 
-* Added GrassColorIsMultiplier and FoliageColorIsMultiplier to give more control over the colors. Some texture packs override the colors, <<reply 1073854>> has found a solution. 
+* Added GrassColorIsMultiplier and FoliageColorIsMultiplier to give more control over the colors. Some texture packs override the colors, [IRSmoh](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/?post=315) has found a solution. 
 * Custom biomes can now have ids up to 255 instead of 127. 
 * Added a TerrainControl class for plugin developers to use. 
 * Ore max size is now 128 (was 32). 
-* Grass max frequency is now 500 (was 100). 
+* Grass max frequency is now 500 (was 100).
 
 [Download for Bukkit](http://dev.bukkit.org/server-mods/terrain-control/files/14-terrain-control-v2-3-4/)
 
