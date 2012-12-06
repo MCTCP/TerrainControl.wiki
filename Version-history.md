@@ -21,6 +21,8 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * Snow doesn't prevent tree placement anymore
 * You can now make a BO2/3 override a tree. So if you make a BO2 called Taiga1, it will replace the Taiga1 tree.
 
+[Download for Bukkit and Forge](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.4.1dev.jar)
+
 ###<a name="tc-2-4-0-dev"></a>2.4.0 for Minecraft 1.4.5
 * Many code refactored. So new bugs are added, but those will hopefully be fixed soon. There seems to be a bug with the trees.
 * BO2s cannot spawn in groups anymore. Will be fixed soon.
