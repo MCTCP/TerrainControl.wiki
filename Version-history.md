@@ -11,7 +11,16 @@
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/) is being used instead.
 
-###<a name="tc-2-4-0-dev"></a>2.4.1 for Minecraft 1.4.5
+###<a name="tc-2-3-5-dev"></a>2.3.5 (development version) for Minecraft 1.4.5
+*As the version number suggests, this dev build is based on [2.3.4](#tc-2-3-4), and not on 2.4.1.*
+
+* Updated to be compatible with CraftBukkit build 2513 and newer.
+* Disabled the Forge version checker as Terrain Control has it's own. 2.3.4 clients can now connect to 2.3.5 Forge servers.
+* Removed two debug messages in the Craftbukkit version about joining players.
+
+[Download for Bukkit and Forge](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.5dev.jar)
+
+###<a name="tc-2-4-1-dev"></a>2.4.1 (development version) for Minecraft 1.4.5
 * Don't allow UseBiome in BiomeObjects
 * Let UseWorld properly check for the biome
 * Some small changes to the documentation of the BO3s
@@ -23,7 +32,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Download for Bukkit and Forge](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.4.1dev.jar)
 
-###<a name="tc-2-4-0-dev"></a>2.4.0 for Minecraft 1.4.5
+###<a name="tc-2-4-0-dev"></a>2.4.0 (development version) for Minecraft 1.4.5
 * Many code refactored. So new bugs are added, but those will hopefully be fixed soon. There seems to be a bug with the trees.
 * BO2s cannot spawn in groups anymore. Will be fixed soon.
 * Started with the BO3s. Create an empty file name.bo3, start Terrain Control, and notice that TC has added the default settings, along with some comment. BO3s are non-functional, as there is no block list yet.
