@@ -45,8 +45,8 @@
         2.3.5 for Bukkit and Forge 1.4.5 <small>(release candidate)</small>
       </a>
       <br />
-      <a href="https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.4.1dev.jar">
-        2.4.1 for Bukkit and Forge 1.4.5 <small>(experimental)</small>
+      <a href="https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.2dev.jar">
+        2.4.2 for Bukkit and Forge 1.4.5 <small>(experimental)</small>
       </a>
     </td>
   </tr>
