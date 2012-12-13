@@ -1,7 +1,9 @@
 BO3 objects will be the successor of the [[BO2 objects]]. At the moment, they are quite useless.
 
 ## Getting BO3s
-Currently, the only way to make a BO3 is to create an empty file with the extension `.bo3`, like `example.bo3`. Place it in one of the custom object folders and start the server. You will notice that Terrain Control has added some default settings. At the moment, you cannot add blocks to them.
+Currently, the only way to make a BO3 is to create an empty file with the extension `.bo3`, like `example.bo3`. Place it in one of the custom object folders and start the server. You will notice that Terrain Control has added some default settings.
+
+A *very* simple example BO3 can be found [here](https://dl.dropbox.com/u/23288978/terraincontrol/BO3Test.zip).
 
 ## Placing the BO3s in your world
 Works exactly like the BO2s, but `spawnInBiome` is now `ExcludedBiomes`. If you want your BO3 in just a few biomes, it is recommend to not use `UseWorld`, but to write the BO3 name directly in the `Tree` or `CustomObject` resources, or the `BiomeObjects` list.
