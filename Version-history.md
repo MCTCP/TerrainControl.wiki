@@ -6,13 +6,26 @@
 * [BiomeTerrain Mod](#btm)
 * [Biome Mod](#bm)
 
+## Stable builds
+[2.3.4](#tc-2-3-4) - [2.2.4](#tc-2-2-4) - [2.1.8](#tc-2-1-8)
+
 ##<a name="wiki-tc"></a>Terrain Control
 *[Back to top](#top)*
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/) is being used instead.
 
+###<a name="tc-2-4-2-dev"></a>2.4.2 (development version) for Minecraft 1.4.5
+*Based on both 2.3.5 and 2.4.1.*
+
+* BO3s can now spawn (along with metadata). See the [[BO3 Objects]] page.
+* Possibly: support blocks with an id larger than 256 in the resources queue.
+* Fixed sapling growth.
+* objectSpawnRatio doesn't affect sapling growth anymore.
+
+[Download for Bukkit and Forge](https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.2dev.jar)
+
 ###<a name="tc-2-3-5-dev"></a>2.3.5 (development version) for Minecraft 1.4.5
-*As the version number suggests, this dev build is based on [2.3.4](#tc-2-3-4), and not on 2.4.1.*
+*As the version number suggests, this dev build is based on [2.3.4](#tc-2-3-4), and not on 2.4.1. Changes made in 2.4 aren't included.*
 
 * Updated to be compatible with CraftBukkit build 2513 and newer.
 * Disabled the Forge version checker as Terrain Control has it's own. 2.3.4 clients can now connect to 2.3.5 Forge servers.
