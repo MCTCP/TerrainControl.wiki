@@ -26,6 +26,12 @@ Works exactly like the BO2s, but `spawnInBiome` is now `ExcludedBiomes`. If you 
 
 `SettingsMode:WriteAll`
 
+> Normally, each time Terrain Control reads the BO3 object, it also writes to it. With this setting you can change how Terrain Control writes to this BO3. Possible modes:
+
+> * `WriteAll` - Autoupdate settings from old versions, order them, add comments, reset invalid settings and remove custom comments.
+> * `WriteWithoutComments` - Same as `WriteAll`, but removes all comments, both the ones of Terrain Control and your own.
+> * `WriteDisable` - Don't write to the comment files. Errors are not corrected, old settings are read, but they are also not corrected. Custom comments won't be removed with this mode.
+
 ### Main settings
 
 `Tree:true`
