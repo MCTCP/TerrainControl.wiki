@@ -1,3 +1,5 @@
+*Note: for the Forge version (both singleplayer and multiplayer) the save folder may be at strange locations.*
+
 ##<a name="singleplayer"></a> Singleplayer
 First, download and install [Forge](http://www.minecraftforge.net/forum/index.php/topic,5.0.html). Run Minecraft once to make sure that everything works. Then download the download the jar linked on the homepage of the wiki. Make sure that the Minecraft version for the download matches your Minecraft version. Put the file in the mods folder inside the .minecraft folder.
 
