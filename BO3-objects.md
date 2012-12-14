@@ -1,4 +1,4 @@
-BO3 objects will be the successor of the [[BO2 objects]]. At the moment, they are quite useless.
+BO3 objects will be the successor of the [[BO2 objects]]. They do not exist in the stable TC versions, and in the development versions they are quite useless.
 
 ## Getting BO3s
 Currently, the only way to make a BO3 is to create an empty file with the extension `.bo3`, like `example.bo3`. Place it in one of the custom object folders and start the server. You will notice that Terrain Control has added some default settings.
