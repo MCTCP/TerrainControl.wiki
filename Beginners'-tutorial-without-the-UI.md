@@ -2,7 +2,7 @@
 
 Welcome, new user!
 
-After you have succesfully [[installed Terrain Control|Installation instructions]], you can start creating your own worlds. Create a world on creative with TerrainControl as the generator and 12 as the seed. If you don't need any help creating a Terrain Control world with a specified seed, just skip this list.
+After you have succesfully [[installed Terrain Control|Installation instructions]], you can start creating your own worlds. Create a world on creative with TerrainControl as the generator and 12 as the seed. We re using this seed so that your world will be identical to the tutorial world. If you don't need any help creating a Terrain Control world with a specified seed, just skip this list.
 
 * If you are on singleplayer, click Create New World, select Creative as the game mode and fill in a name for your world. Click on More World Options, and fill in 12 as the seed and choose TerrainControl as the world type.  Make sure Allow Cheats is on, you will need it for the `/tp` command.
 
