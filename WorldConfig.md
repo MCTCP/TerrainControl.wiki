@@ -19,7 +19,7 @@
 
 `SettingsMode:WriteAll`
 
-> ***New in [[2.3.0|Version history#wiki-tc-2-3-0-dev]]*** Normally, each time Terrain Control reads the config files, it also writes to them. With this setting you can change how Terrain Control writes to the config files. Possible modes:
+> Normally, each time Terrain Control reads the config files, it also writes to them. With this setting you can change how Terrain Control writes to the config files. Possible modes:
 
 > * WriteAll - Autoupdate settings from old versions, order them, add comments, reset invalid settings and remove custom comments.
 > * WriteWithoutComments - Same as WriteAll, but removes all comments, both the ones of Terrain Control and your own.
@@ -28,7 +28,7 @@
 ##<a name="generator-modes"></a>Generator modes
 *[Back to top](#top)*
 
-`ModeTerrain:Normal` (2.2 and older) `TerrainMode:Normal` ([[2.3|Version history#wiki-tc-2-3-0-dev]] and newer)
+`TerrainMode:Normal`
 
 > These are different generators that can be used to generate your terrain.
 
@@ -38,7 +38,7 @@
 > * NotGenerate - This setting will create empty chunks of terrain.
 > * Default - This generator creates default terrain. Except the biomes, all the mod settings are ignored.
 
-`ModeBiome:Normal` (2.2 and older) `BiomeMode:Normal` ([[2.3|Version history#wiki-tc-2-3-0-dev]] and newer)
+`BiomeMode:Normal`
 
 > Here you can define how Biomes are to be generated. The following settings are available:
 
@@ -273,23 +273,9 @@
 ##<a name="bo2-objects-variables"></a>BO2 Objects Variables
 *[Back to top](#top)*
 
-`CustomObjects:true`
-
-> Enable/disable custom objects
-
 `objectSpawnRatio:2`
 
 > Number of attempts for place rep chunk
-
-`DenyObjectsUnderFill:false`
-
-> Deny the setting `underFill` from the BO2 objects, even if it's it enabled in objects 
-
-`CustomTreeMinTime:60`
-
-`CustomTreeMaxTime:600`
-
-> Minimum and maximum time in seconds for growing custom trees from saplings.
 
 ##<a name="cave-variables"></a>Cave Variables
 *[Back to top](#top)*
