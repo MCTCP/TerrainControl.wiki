@@ -49,3 +49,13 @@ You now have two different workspaces. The first one contains Terrain Control, t
 For Craftbukkit it's easy: just (in the first workspace) select Export, Java, JAR file and include the bukkit and common files.
 
 For Forge it's more complicated. We need to get the compiled classes reobfuscated, so that it works with the original Minecraft classes. Copy the forge and common classes (the `com` folders) to the `Forge/mcp/src/minecraft` folder. You can now run (in this order) `Forge/mcp/recompile.bat` and `Forge/mcp/reobfuscate.bat` (Windows) or `Forge/mcp/recompile.sh` and `Forge/mcp/reobfuscate.sh` (Mac or Linux). It will output all Terrain Control files to `Forge/mcp/reofb/minecraft`. You can add them to the JAR file of the Craftbukkit version to create a universal build, or you can put them in a ZIP file.
+
+Here's a small Windows .bat file to automate the copying and recompiling process. Place it in the Forge folder. You'll need to adjust the paths on line 4 and 5 a little bit for your computer, of course.
+
+    @echo off
+    cd mcp
+    rmdir "src\minecraft\com" /S /Q
+    xcopy "C:\Users\Rutger\Documents\GitHub\TerrainControl\common\src" "src\minecraft" /E /I /Q
+    xcopy "C:\Users\Rutger\Documents\GitHub\TerrainControl\forge\src" "src\minecraft" /E /I /Q
+    runtime\bin\python\python_mcp runtime\recompile.py %*
+    runtime\bin\python\python_mcp runtime\reobfuscate.py %*
