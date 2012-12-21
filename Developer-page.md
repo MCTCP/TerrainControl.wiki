@@ -33,7 +33,6 @@ First of all, make sure that Eclipse is downloaded and installed. Create a new w
 ### Adding Craftbukkit
 After you have created the project, a lot of errors will show up. You need to add CraftBukkit and Forge to the project. You can download the latest development of CraftBukkit [here](http://dl.bukkit.org/latest-dev/craftbukkit-dev.jar). Right-click the project, select Build Path and click Configure Build Path. Click Add External JARs... and select the file you just downloaded.
 
-
 ![Build path](http://i.imgur.com/x04Pzl.png)
 
 ### Adding Forge
@@ -41,7 +40,7 @@ There are still errors in the Forge version. As you might know, the Minecraft so
 
 The Bukkit team is directly distributing an already deobfucated JAR file, made with their own tools. They don't reobfuscate it, so that plugins working with Bukkit also don't need to. For Forge, will we have to create a JAR file similar to the Craftbukkit one by ourselves, and we will also have to reobfuscate our mod.
 
-Download the latest [Forge build](http://files.minecraftforge.net/) (use the source) and extract everything into a new folder, the `Forge` folder. Run `install.cmd` (Windows) or `install.sh` (Mac and Linux). This can take a while. You'll need an internet connection for this, as it will automatically setup MCP for you. After everything is installed, open Eclipse and set the workspace to the `Forge/mcp/eclispe` folder.
+Make sure that the [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) is installed and that you can use Java from the command line ([tutorial](http://java.com/en/download/help/path.xml)). Download the latest [Forge build](http://files.minecraftforge.net/) (use the source) and extract everything into a new folder, the `Forge` folder. Run `install.cmd` (Windows) or `install.sh` (Mac and Linux). This can take a while. You'll need an internet connection for this, as it will automatically setup MCP for you. After everything is installed, open Eclipse and set the workspace to the `Forge/mcp/eclispe` folder.
 
 You now have two different workspaces. The first one contains Terrain Control, the second one Forge. In the second workspace you should now see one project: Minecraft (with a lot of files inside it). Choose File, Export, JAR file and export everything. This is the jar file we need to add to the Terrain Control project in the first workspace. It contains the deobfuscated Minecraft source along with the Forge files.
 
