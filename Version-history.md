@@ -7,12 +7,21 @@
 * [Biome Mod](#bm)
 
 ## Stable builds
-[2.3.4](#tc-2-3-4) - [2.2.4](#tc-2-2-4) - [2.1.8](#tc-2-1-8)
+[2.3.6](#tc-2-3-6) - [2.3.4](#tc-2-3-4) - [2.2.4](#tc-2-2-4) - [2.1.8](#tc-2-1-8)
 
 ##<a name="wiki-tc"></a>Terrain Control
 *[Back to top](#top)*
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/) is being used instead.
+
+###<a name="tc-2-3-6"></a>2.3.6 for Minecraft 1.4.6
+*As the version number suggests, this build is based on [2.3.5](#tc-2-3-5-dev), and not on 2.4.2. Changes made in 2.4 aren't included.*
+
+* Updated to Minecraft 1.4.6.
+
+[Download for Bukkit](http://dev.bukkit.org/server-mods/terrain-control/files/15-terrain-control-v2-3-6/)
+
+[Download for Forge](https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20FORGE%20v.2.3.6.zip)
 
 ###<a name="tc-2-4-2-dev"></a>2.4.2 (development version) for Minecraft 1.4.5
 *Based on both 2.3.5 and 2.4.1.*
