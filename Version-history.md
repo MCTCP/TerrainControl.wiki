@@ -19,6 +19,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 * Updated to Minecraft 1.4.6.
 * Hopefully restored the old BO2 spawn rates.
+* Possibly fixed settings being created in the wrong place in the Forge version.
 * Added a some settings to the BO3s:
  * Min and max height
  * Source blocks
