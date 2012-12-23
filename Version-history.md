@@ -14,6 +14,18 @@
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/) is being used instead.
 
+###<a name="tc-2-4-3-dev"></a>2.4.3 (development version) for Minecraft 1.4.6
+*Based on [2.4.2-dev](#tc-2-4-2-dev)*
+
+* Updated to Minecraft 1.4.6.
+* Hopefully restored the old BO2 spawn rates.
+* Added a some settings to the BO3s:
+ * Min and max height
+ * Source blocks
+ * Block and light checks
+
+[Download for Bukkit and Forge](https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.3dev.jar)
+
 ###<a name="tc-2-3-6"></a>2.3.6 for Minecraft 1.4.6
 *As the version number suggests, this build is based on [2.3.5](#tc-2-3-5-dev), and not on 2.4.2. Changes made in 2.4 aren't included.*
 
