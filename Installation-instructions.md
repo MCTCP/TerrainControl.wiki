@@ -25,9 +25,11 @@ If you are using Multiverse, you can create a new Terrain Control world using:
 
 `/mv create your_world_name normal -g TerrainControl`
 
+***There seems to be a bug ([#107](/Wickth/TerrainControl/issues/107)) when using Multiverse to set Terrain Control as the generator in one of the vanilla worlds. As a workaround, set TerrainControl as the generator in both bukkit.yml and worlds.yml, otherwise /tc map won't work.***
+
 If you are using another multiworld management plugin, look up the documentation for that plugin. Use TerrainControl (without a space!) as the generator name.
 
-If you don't change the settings found in plugins/TerrainControl/worlds/*your_world_name*/, the world will look like a default Minecraft world. Each time you change the settings, you must delete the *your_world_name*/region folder to generate the world again. Changed settings won't magically affect already generated chunks! Read [[this tutorial|Beginners' tutorial without the UI]] if you need any help creating and customizing your first world.
+If you don't change the settings found in plugins/TerrainControl/worlds/<i>your_world_name</i>/, the world will look like a default Minecraft world. Each time you change the settings, you must delete the *your_world_name*/region folder to generate the world again. Changed settings won't magically affect already generated chunks! Read [[this tutorial|Beginners' tutorial without the UI]] if you need any help creating and customizing your first world.
 
 ##<a name="forge-multiplayer"></a>Forge multiplayer
 Download the minecraft_server.jar (not the EXE) from minecraft.net and install Forge. Run the server once to make sure that Forge is installed correctly. Put Terrain Control in the mods folder. Go to the server.properties and set `level-type` to TerrainControl. Delete the level.dat of your main world to get one with the correct level type.
