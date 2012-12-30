@@ -5,6 +5,13 @@ Currently, the only way to make a BO3 is to create an empty file with the extens
 
 Two simple example BO3s can be found [here](https://dl.dropbox.com/u/23288978/terraincontrol/BO3Test.zip).
 
+### NBT editors
+For the additional data in the BO3s you need to make NBT files. Here are some editors:
+
+* [NBTExplorer](http://www.minecraftforum.net/topic/840677-nbtexplorer/) - stand-alone NBT editor.
+* [PowerNBT](http://dev.bukkit.org/server-mods/powernbt/) - CraftBukkit plugin that provides a command based in-game NBT editor. Can export the Tile Entity you are looking at as a NBT file that is compatible with Terrain Control.
+* [In-Game NBTEdit](http://www.minecraftforum.net/topic/1558668-in-game-nbtedit/) - Forge mod that provides an in-game user interface for editing NBT files.
+
 ## Placing the BO3s in your world
 Works exactly like the BO2s, but `spawnInBiome` is now `ExcludedBiomes`. If you want your BO3 in just a few biomes, it is recommend to not use `UseWorld`, but to write the BO3 name directly in the `Tree` or `CustomObject` resources, or the `BiomeObjects` list.
 
@@ -104,9 +111,11 @@ Works exactly like the BO2s, but `spawnInBiome` is now `ExcludedBiomes`. If you 
 
 > So `Block(CHEST,0,0,0,chest.nbt,50,anotherchest.nbt,100)` will spawn a chest at the BO3 origin, and give it a 50% chance to have the contents of chest.nbt, or, if that fails, a 100% percent chance to have the contents of anotherchest.nbt.
 
-> The NBT file needs to contain a compound tag, which should contain [a properly structured](http://www.minecraftwiki.net/wiki/Chunk_format#Tile_Entity_Format) Tile Entity:
+> The NBT file needs to contain a compound tag, which should contain [a properly structured](http://www.minecraftwiki.net/wiki/Chunk_format#Tile_Entity_Format) Tile Entity. Location data is ignored, so don't worry if your NBT editor adds it.
 
 > ![chest.nbt > Compound tag Data > some other tags. with (String) id set to Chest](http://i.imgur.com/1T31X.png)
+
+> *Screenshot of a properly formatted chest*
 
 > You can use relative paths in your BO3. So `chests/chest.nbt` will search for chest.nbt inside the chests folder, which should be placed next to the BO3. Absolute paths are not accepted. Windows is case-insensitive and also allows you to use the blackslash(`\`), other operating systems don't.
 
