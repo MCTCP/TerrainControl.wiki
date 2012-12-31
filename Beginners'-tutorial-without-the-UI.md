@@ -44,7 +44,7 @@ For now you could ignore those strange biomes. Just open up the DesertBiomeConfi
 
 ![Hilly desert](http://i.imgur.com/oxBu5.png)
 
-Maybe the stone in the cliff annoys you, wouldn't sandstone look better? Close the game/the server, open the DesertBiomeConfig.ini and set `ReplacedBlocks` (just above the Biome visual settings) to 1=24. This replaces all stone (block id 1) with sandstone (block id 24). Delete the region folder and start the game/the server again.
+Maybe the stone in the cliff annoys you, wouldn't sandstone look better? Close the game/the server, open the DesertBiomeConfig.ini and set `ReplacedBlocks` (just above the Biome visual settings) to `(1,24)`. This replaces all stone (block id 1) with sandstone (block id 24). Delete the region folder and start the game/the server again.
 
 ![Hilly desert without stone](http://i.imgur.com/LLu5o.png)
 
