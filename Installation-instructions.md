@@ -1,7 +1,7 @@
 *Note: for the Forge version (both singleplayer and multiplayer) the save folder may be at strange locations.*
 
 ##<a name="singleplayer"></a> Singleplayer
-First, download and install [Forge](http://www.minecraftforge.net/forum/index.php/topic,5.0.html). Run Minecraft once to make sure that everything works. Then download the download the jar linked on the homepage of the wiki. Make sure that the Minecraft version for the download matches your Minecraft version. Put the file in the mods folder inside the .minecraft folder.
+First, download and install [Forge](http://www.minecraftforge.net/forum/index.php/topic,5.0.html). Run Minecraft once to make sure that everything works. Then download the download the file linked on the homepage of the wiki. Make sure that the Minecraft version for the download matches your Minecraft version. Put the file in the mods folder inside the .minecraft folder.
 
 You can now create a new world with the world type Terrain Control. The mod only affects worlds created with the world type Terrain Control. If you don't edit the settings found in .minecraft/mods/TerrainControl/worlds/*your_world_name*/, the world will look like a default Minecraft world. Each time you change the settings, you must delete the .minecraft/saves/*your_world_name*/region folder to generate the world again. Changed settings won't magically affect already generated chunks! Read [[this tutorial|Beginners' tutorial without the UI]] if you need any help creating and customizing your first world.
 
