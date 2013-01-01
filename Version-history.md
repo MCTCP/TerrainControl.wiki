@@ -12,7 +12,23 @@
 ##<a name="wiki-tc"></a>Terrain Control
 *[Back to top](#top)*
 
-Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/) is being used instead.
+Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/) is being used instead. You can get a list of all development builds since March 2011 [here](https://dl.dropbox.com/u/23288978/tcdownloads/downloads.html).
+
+###<a name="tc-2-4-4-dev"></a>2.4.4 (development version) for Minecraft 1.4.6
+
+* Added settings for all the stuctures.
+* Started restructuring the config files. Feedback is greatly appreciated.
+* As a test, bedrock generates one block lower. Seems to fix lighting issues.
+* Moved defaullt water level down one block to be in line with vanilla.
+* Clay now generates inside sand in the default resources queue.
+* Added an event system, purely for other plugins/mods. The Forge version forwards the events to Forge mods. (Thanks ScottKillen!)
+* Added min and max height settings to trees: replace for example BigTree with BigTree(MinHeight=100;MaxHeight=120).
+* (Untested) Added -1 as a wildcard to /tc replace.
+* Fix ReplacedBlocks (was broken in 2.4.3)
+* Fix ReplaceToBiomeName for biome ids > 127.
+* (Untested) Allow ReplacedBlocks to have higher block ids than 255.
+
+[Download for Bukkit and Forge](https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.4dev.jar)
 
 ###<a name="tc-2-4-3-dev"></a>2.4.3 (development version) for Minecraft 1.4.6
 *Based on [2.4.2-dev](#tc-2-4-2-dev)*
