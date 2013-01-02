@@ -241,6 +241,7 @@
 ##<a name="map-objects"></a>Map Objects
 *[Back to top](#top)*
 
+### Stable builds
 > Generate-structures in the server.properties file is ignored by Terrain Control. Use these settings instead.
 
 `StrongholdsEnabled:true`
@@ -254,6 +255,54 @@
 `NetherFortressEnabled:false`
 
 > Can generate even in the overworld if you set this to true.
+
+### Dev builds
+> As of [[2.4.4-dev|Version history#wiki-tc-2-4-4-dev]], a lot of settings have been added.
+
+`StongholdsEnabled:true`
+
+> Whether the strongholds are enabled.
+
+`StrongholdCount:3`
+
+> The number of stronholds in the world.
+
+`StrongholdDistance:32.0`
+
+`StrongholdSpread:3`
+
+`VillagesEnabled:true`
+
+> Whether the villages are enabled for the world.
+
+`VillageSize:0`
+
+> The size of the village. Larger is bigger. Normal worlds have 0 as default, superflat worlds 1.
+
+`VillageDistance:32`
+
+> The minimum distance between the village centers in chunks. Minimum value is 9.
+
+`RareBuildingsEnabled:true`
+
+> Whether the rare buildings are enabled. Rare buildings are either desert pyramids, jungle temples or swamp huts.
+
+`MinimumDistanceBetweenRareBuildings:`
+
+> The minimum distance between rare buildings in chunks.
+
+`MaximumDistanceBetweenRareBuildings:`
+
+> The maximum distance between rare buildings in chunks.
+
+`MineshaftsEnabled:true`
+
+> Whether the underground abandoned mineshafts are enabled.
+
+
+`NetherFortressesEnabled:false`
+
+> Whether the Nether fortresses are enabled. Can spawn even in the overworld if this is set to true.
 
 ##<a name="world-visual-settings"></a>World visual settings
 *[Back to top](#top)*
