@@ -58,3 +58,6 @@ Here's a small Windows .bat file to automate the copying and recompiling process
     xcopy "C:\Users\Rutger\Documents\GitHub\TerrainControl\forge\src" "src\minecraft" /E /I /Q
     runtime\bin\python\python_mcp runtime\recompile.py %*
     runtime\bin\python\python_mcp runtime\reobfuscate.py %*
+
+## Code formatting
+For Eclipse, you can download the settings here: the [formatting settings](https://dl.dropbox.com/u/23288978/terraincontrol/TerrainControl.xml) and the settings for the [imports](https://dl.dropbox.com/u/23288978/terraincontrol/TerrainControl.importorder).
