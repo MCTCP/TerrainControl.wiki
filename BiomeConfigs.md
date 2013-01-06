@@ -8,6 +8,7 @@
 * [Sapling settings](#sapling-settings)
 * [Resources queue](#resources-queue)
 * [Custom objects](#custom-objects)
+* [Structures](#structures)
 * [Mob spawning](#mob-spawning)
 
 ##<a name="biome-placement-and-climate"></a>Biome placement and climate
@@ -207,12 +208,40 @@
     Liquid(Block,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])
     AboveWaterRes(Block,Frequency,Rarity)
     Vines(Frequency,Rarity,MinAltitude,MaxAltitude)
+
 ##<a name="custom-objects"></a>Custom objects
 *[Back to top](#top)*
 
 `BiomeObjects:`
 
 > ***New in [[2.3.4-dev|Version history#wiki-tc-2-3-4-dev]]*** A list of custom object names, seperated by a comma(`,`). If you use the keyword `UseBiome` as a custom object name (for example in the Tree, CustomObject or the Sapling resource), it will spawn one of these objects.
+
+##<a name="structures"></a>Structures
+*[Back to top](#top)*
+
+***All structure settings are new in [[2.4.4-dev|Version history#wiki-tc-2-4-4-dev]]***
+
+> Here you can find some settings for the structures. Keep in mind that if you disable the structure in the [[WorldConfig]], the structure won't spawn, regardless of these settings.
+
+`StronholdsEnabled:true`
+
+> If you set this to false, Minecraft will try to find a good stronghold position in a nearby biome where strongholds can spawn. If that fails, it will place the stronghold anyway in this biome.
+
+`NetherFortessesEnabled:true`
+
+> Whether Nether fortresses can start in this biome. Because the structure is so large, large parts of it can spawn in a neighbor biome.
+
+`VillageType:disabled`
+
+> The type of the village. Set it to `disabled` to disable villages, set it to `wood` to spawn a wooden village and set it to `sandstone` to spawn a sandstone village. Values are case-sensitive.
+
+`MineshaftRarity:1`
+
+> The Mineshaft rarity. 0 is no mineshafts, 1 is vanilla, 2 is like Minecraft Beta 1.8pre1 and 100 makes your biome a wooden chaos.
+
+`RareBuildingType:disabled`
+
+> The type of the rare building in this biome. Can be `desertPyramid`, `jungleTemple`, `swampHut` or `disabled`. Values are case-sensitive.
 
 ##<a name="mob-spawning"></a>Mob spawning
 *[Back to top](#top)*
