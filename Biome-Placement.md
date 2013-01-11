@@ -40,6 +40,9 @@ This is the internal (hexadecimal) color for this biome. It doesn't appear anywh
 ![The biome colors of the default biomes](http://i.imgur.com/IQhZy.png)
 
 _The BiomeColors of the default biomes_
+
+Download color swatches for PhotoShop of the default biome set: http://www.mediafire.com/?blfo8gwolgbaz6r
+
 ## <a name="biome-rivers"></a>BiomeRivers
 *[Back to top](#top)*
 
@@ -70,4 +73,3 @@ Please note that this is not a way to avoid two NormalBiomes (such as desert and
 Replace this biome to specified after the terrain has generated. Warning: this will cause saplings, colors, rainfall and mob spawning to work as in specified biome. For example, if you have set ReplaceToBiomeName to Jungle inside SwamplandBiomeConfig, the swamp biome will have the colors, rainfall and mobs of a jungle.
 
 This doesn't affect the initial generation. If you set ReplaceToBiomeName to Ice Plains for a Jungle, the Jungle won't be covered with snow initially. However, during storms snow will fall in this biome, so during the first storm, snow will cover this biome.
-
