@@ -21,6 +21,7 @@ In each of the [[BiomeConfigs]] there is a `BiomeColor` variable. This variable 
 The default biome colors in both RGB and hex:
 
 ![The biome colors of the default biomes](http://i.imgur.com/IQhZy.png)
+Download color swatches for PhotoShop of the default biome set: http://www.mediafire.com/?blfo8gwolgbaz6r
 
 Each pixel on the image represents 4x4 blocks. As said above, the color in the image must be exactly the `BiomeColor`. Most brush tools of the photo editors won't work, as they change the color to another one:
 
