@@ -18,6 +18,10 @@ And the cons:
 
 In each of the [[BiomeConfigs]] there is a `BiomeColor` variable. This variable is the hexadecimal color of the biome. It's not only used as the output color in the `/tc map` command, but also as the color in the input image. Exactly this color should be used in the image to let the biome spawn there. On the Biome Placement page there is a [[color chart|Biome-Placement#wiki-biome-color]] with the colors of the vanilla biomes. For each custom biome you should change the `BiomeColor` from 0x000000 (black) to another color.
 
+The default biome colors in both RGB and hex:
+
+![The biome colors of the default biomes](http://i.imgur.com/IQhZy.png)
+
 Each pixel on the image represents 4x4 blocks. As said above, the color in the image must be exactly the `BiomeColor`. Most brush tools of the photo editors won't work, as they change the color to another one:
 
 ![Image explaining how to use brush tools](http://i.imgur.com/vyctA.png)
