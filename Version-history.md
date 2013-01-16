@@ -14,6 +14,25 @@
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/) is being used instead. You can get a list of all development builds since March 2012 [here](https://dl.dropbox.com/u/23288978/tcdownloads/downloads.html).
 
+###<a name="tc-2-4-5-dev"></a>2.4.5 (development version) for Minecraft 1.4.6/1.4.7
+
+* Changed the BO3 block syntax. ***Breaks all current BO3s.*** It's now:
+  * `Block(x,y,z,id[:data][,nbtfile.nbt])`
+  * `RandomBlock(x,y,z,id[:data][,nbtfile.nbt],chance[,id[:data][,nbtfile.nbt],chance[,...]])`
+* Added a Vein resource for large areas where a specific ore spawns.
+* Implemented mob spawning on Forge.
+* Added support for mobs added by other mods (use the entity save id).
+* Fixed very few friendly mobs spawning on Bukkit.
+* Third party plugins can now register their own biome generators.
+* Changed the block.data syntax to block:data.
+* Added settings for mushroom growing.
+* Add a setting to control which biome should be used as a river in the current biome.
+  * `FrozenRivers` and `BiomeRivers` are now obsolete. Auto-converts.
+* Make population respect the biomes from the save file (for WorldPainter users).
+* Fixed Cactus not writing correctly.
+
+[Download for Bukkit and Forge](https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.5dev.jar)
+
 ###<a name="tc-2-4-4-dev"></a>2.4.4 (development version) for Minecraft 1.4.6
 
 * Added settings for all the stuctures.
