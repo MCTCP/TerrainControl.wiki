@@ -34,15 +34,15 @@
       <a href="/Wickth/TerrainControl/wiki/Version-history">Version history</a>
       <h4>Stable versions</h4>
       <a href="https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20FORGE%20v.2.3.6.zip">
-        2.3.6 for Forge 1.4.6
+        2.3.6 for Forge 1.4.6/1.4.7
       </a>
       <br />
       <a href="http://dev.bukkit.org/server-mods/terrain-control/files/15-terrain-control-v2-3-6/">
         2.3.6 for Bukkit 1.4.6
       </a>
       <h4>Dev versions</h4>
-      <a href="https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.4dev.jar">
-        2.4.4 for Bukkit and Forge 1.4.6
+      <a href="https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.5dev.jar">
+        2.4.5 for Bukkit 1.4.6 and Forge 1.4.6/1.4.7
       </a>
     </td>
   </tr>
