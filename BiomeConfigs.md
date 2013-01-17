@@ -30,6 +30,10 @@
 
 > Set this to false to disable rivers flowing through this biome. [[Read More|Biome Placement#wiki-biome-rivers]]
 
+`BiomeRivers:true`
+
+> ***New in [[2.4.5-dev|Version history#wiki-tc-2-4-5-dev]].*** Biome used as river in this biome. Leave this empty to disable rivers flowing through this biome. [[Read More|Biome Placement#wiki-river-biome]]
+
 `IsleInBiome:`
 
 > Determines in which biome this biome will spawn as island. [[Read More|Biome Placement#wiki-isle-in-biome]]
@@ -208,6 +212,10 @@
     Liquid(Block,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])
     AboveWaterRes(Block,Frequency,Rarity)
     Vines(Frequency,Rarity,MinAltitude,MaxAltitude)
+
+As of [[2.4.5-dev|Version history#wiki-tc-2-4-5-dev]], Vein has been added:
+
+    Vein(Block[.Data],MinRadius,MaxRadius,Rarity,OreSize,OreFrequency,OreRarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,..])
 
 ##<a name="custom-objects"></a>Custom objects
 *[Back to top](#top)*
