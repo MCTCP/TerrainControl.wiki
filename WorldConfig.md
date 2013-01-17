@@ -106,6 +106,8 @@
 
 > Make the rivers flowing trough an `IceBiome` frozen. By default, Taiga is added as a `NormalBiome` (not an `IceBiome`!), so rivers flowing trough taigas are not frozen, even if you set this to true.
 
+> *As of [[2.4.5-dev|Version history#wiki-tc-2-4-5-dev]] this setting has been removed.* For each biome, you can now use `RiverBiome` to set the biome used as river.
+
 `FrozenOcean:true`
 
 > Make the oceans near an `IceBiome` frozen. By default, Taiga is added as a `NormalBiome` (not an `IceBiome`!), so oceans near taigas are not frozen, even if you set this to true.
