@@ -7,6 +7,7 @@ The placement of a both default and custom biomes on the map is controlled by th
 * [BiomeRarity](#biome-rarity)
 * [BiomeColor](#biome-color)
 * [BiomeRivers](#biome-rivers)
+* [RiverBiome](#riverbiome)
 * [IsleInBiome](#isle-in-biome)
 * [BiomeIsBorder](#biome-is-border)
 * [NotBorderNear](#not-border-near)
@@ -46,7 +47,14 @@ Download color swatches for PhotoShop of the default biome set: http://www.media
 ## <a name="biome-rivers"></a>BiomeRivers
 *[Back to top](#top)*
 
-Set this to false to disable rivers flowing through this biome.
+Set this to false to disable rivers flowing through this biome. *As of [[2.4.5|Version-history#wiki-tc-2-4-5-dev]] this setting has been replaced with* `RiverBiome`.
+
+## <a name="river-biome"></a>RiverBiome
+*[Back to top](#top)*
+
+***New in [[2.4.5-dev|Version-history#wiki-tc-2-4-5-dev]]***
+
+Biome used as river in this biome. Leave blank to disable rivers flowing through this biome.
 
 ## <a name="isle-in-biome"></a>IsleInBiome
 *[Back to top](#top)*
@@ -68,7 +76,7 @@ Please note that this is not a way to avoid two NormalBiomes (such as desert and
 ## <a name="replace-to-biome-name"></a>ReplaceToBiomeName
 *[Back to top](#top)*
 
-***New in [2.2.2](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-2-dev)***
+***New in [[2.2.2-dev|Version-history#wiki-tc-2-2-2-dev]]***
 
 Replace this biome to specified after the terrain has generated. Warning: this will cause saplings, colors, rainfall and mob spawning to work as in specified biome. For example, if you have set ReplaceToBiomeName to Jungle inside SwamplandBiomeConfig, the swamp biome will have the colors, rainfall and mobs of a jungle.
 
