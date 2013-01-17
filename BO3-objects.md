@@ -107,9 +107,11 @@ Works exactly like the BO2s, but `spawnInBiome` is now `ExcludedBiomes`. If you 
 
 > All the blocks used in the BO3 are listed here.
 
-> Syntax: `Block(id[.data],x,y,z[,nbtfile.nbt,chance[,anothernbtfile.nbt,chance[,...]]])`
+> There are two block functions:
+> * `Block(x,y,z,id[:data][,nbtfile.nbt])`
+> * `RandomBlock(x,y,z,id[:data][,nbtfile.nbt],chance[,id[:data][,nbtfile.nbt],chance[,...]])`
 
-> So `Block(CHEST,0,0,0,chest.nbt,50,anotherchest.nbt,100)` will spawn a chest at the BO3 origin, and give it a 50% chance to have the contents of chest.nbt, or, if that fails, a 100% percent chance to have the contents of anotherchest.nbt.
+> Example: `RandomBlock(0,0,0,CHEST,chest.nbt,50,CHEST,anotherchest.nbt,100)` will spawn a chest at the BO3 origin, and give it a 50% chance to have the contents of chest.nbt, or, if that fails, a 100% percent chance to have the contents of anotherchest.nbt.
 
 > The NBT file needs to contain a compound tag, which should contain [a properly structured](http://www.minecraftwiki.net/wiki/Chunk_format#Tile_Entity_Format) Tile Entity. Location data is ignored, so don't worry if your NBT editor adds it.
 
