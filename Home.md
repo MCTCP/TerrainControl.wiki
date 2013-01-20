@@ -37,8 +37,8 @@
         2.3.6 for Forge 1.4.6/1.4.7
       </a>
       <br />
-      <a href="http://dev.bukkit.org/server-mods/terrain-control/files/15-terrain-control-v2-3-6/">
-        2.3.6 for Bukkit 1.4.6
+      <a href="http://dev.bukkit.org/server-mods/terrain-control/files/16-terrain-control-v2-3-7/">
+        2.3.7 for Bukkit 1.4.7
       </a>
       <h4>Dev versions</h4>
       <a href="https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.5dev.jar">
