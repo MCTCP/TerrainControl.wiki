@@ -49,7 +49,7 @@ When painting your image from scratch either assume the right edge is north, or 
 
 ***Work in progress***
 
-##<a name="wiki-small-map-improvements"></a> Using ContinueNormal and /tc map to do some small map improvements
+##<a name="wiki-small-map-improvements"></a> Editing a random map using /tc map and ContinueNormal
 
 ***Work in progress***
 
