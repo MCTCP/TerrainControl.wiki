@@ -59,7 +59,7 @@
         <li><a href="/Wickth/TerrainControl/wiki/Beginners'-tutorial-with-the-UI" class="internal absent">Beginners' tutorial with the User Interface</a> - <em>Beginners</em></li>
 
         <!-- Intermediate -->
-        <li><a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image" class="internal absent">How to create a world from an image</a> - <em>Intermediate</em></li>
+        <li><a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image">How to create a world from an image</a> - <em>Intermediate</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/Basic-world-customization" class="internal absent">Basic world customization</a> - <em>Intermediate</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/Basic-biomes-customization" class="internal absent">Basic biomes customization</a> - <em>Intermediate</em></li>
 
