@@ -33,7 +33,7 @@ Another common error is to resize the image without disabling anti-aliasing:
 
 ![Image explaining how to correctly resize images](http://i.imgur.com/hXmhV.png)
 
-When painting your image from scratch either assume the right edge is north, or use the top as north (as most commonly do) and rotate your image 90 degrees clockwise before generating.  If your editing a map made from the /tc map command see that section below.
+When painting your image from scratch either assume the right edge is north, or use the top as north (as most commonly do) and rotate your image 90 degrees clockwise before generating.  If you are editing a map made from the `/tc map` command see that section below.
 
 ##<a name="World Config fromImage settings"></a> World Config fromImage settings
 
@@ -53,4 +53,4 @@ When painting your image from scratch either assume the right edge is north, or 
 
 ***Work in progress***
 
-Notes: When using /tc map Terrain Control will make the right edge of the map north, to get north at the top of the image rotate it 90 degrees counter clockwise.  When /tc map outputs it does so at 1 pixel = 1 block, but the input is always 1 pixel = 4x4 blocks.  To get the image the right size it must be downsized to a quarter its normal size.  When making an image from scratch use the right side of the image as north, or if you use the top as north (as most commonly do) rotate the image 90 degrees clockwise before generating.  
+Notes: When using `/tc map` Terrain Control will make the right edge of the map north, to get north at the top of the image rotate it 90 degrees counter clockwise.  When `/tc map` outputs it does so at 1 pixel = 1 block, but the input is always 1 pixel = 4x4 blocks.  To get the image the right size it must be downsized to a quarter its normal size.
