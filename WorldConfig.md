@@ -155,31 +155,31 @@
 ##<a name="biome-image-generator-variables"></a>Biome Image Generator Variables
 *[Back to top](#top)*
 
-> The values in this section only work when `ModeBiome` is set to FromImage.
+> The values in this section only work when `BiomeMode` is set to FromImage.
 
 `ImageMode:Repeat`
 
-> Possible modes when terrain is generated outside the boundaries of the image: `Repeat`, `ContinueNormal`, `FillEmpty`
+> What to do when terrain is generated outside the boundaries of the image: `Repeat`, `ContinueNormal`, `FillEmpty`
 
->  `Repeat` - repeat image
+>  `Repeat` - repeat the image.
 
->  `ContinueNormal` - continue normal generation
+>  `ContinueNormal` - continue normal generation.
 
->  `FillEmpty` - fill by biome in "ImageFillBiome settings"
+>  `FillEmpty` - fill it with one biome.
 
 `ImageFile:map.png`
 
-> Source png file for FromImage biome mode.
+> PNG file to read the biomes from. Place it next to this file.
 
 `ImageFillBiome:Ocean`
 
-> Biome name for fill outside image boundaries with FillEmpty mode.
+> When using the `FillEmpty` mode this biome will be used when generating outside the image.
 
 `ImageXOffset:0`
 
 `ImageZOffset:0`
 
-> Shifts map position from x=0 and z=0 coordinates.
+> Translates the map origin. For some reason, this number needs to be multiplied with -1 when using `FillEmpty`.
 
 ##<a name="terrain-generator-variables"></a>Terrain Generator Variables
 *[Back to top](#top)*
