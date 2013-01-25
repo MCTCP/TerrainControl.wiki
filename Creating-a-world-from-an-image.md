@@ -1,4 +1,4 @@
-***Under Construction. Any help is welcome. For now, use [this tutorial](http://kartwork.de/tutorial/html/map_by_image.html) by mysource***
+***Under Construction. Any help is welcome. If you can't find the info you need you may consult the forums or use [this tutorial](http://kartwork.de/tutorial/html/map_by_image.html) by mysource***
 
 Shaping your world can be difficult. Rivers always generate in the wrong place, islands are not where you want, your mountains don't look good enough. Sure, you can achieve a lot with all the biome options. But Terrain Control also has a feature to generate your biomes from an image. With this feature you can take complete control over your world or use the normal biome mode and then have Terrain Control create an image [to do some small map improvements](#small-map-improvements).
 
