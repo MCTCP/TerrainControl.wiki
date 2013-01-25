@@ -2,7 +2,7 @@
 
 Shaping your world can be difficult. Rivers always generate in the wrong place, islands are not where you want, your mountains don't look good enough. Sure, you can achieve a lot with all the biome options. But Terrain Control also has a feature to generate your biomes from an image. With this feature you can take complete control over your world or use the normal biome mode and then have Terrain Control create an image [to do some small map improvements](#small-map-improvements).
 
-##<a name="wiki-pros-and-cons"></a> Pros and cons
+##<a name="pros-and-cons"></a> Pros and cons
 
 The pros:
 * Complete control over your biomes
@@ -14,7 +14,7 @@ And the cons:
 * No random biome combinations: biome placement looks as good (or as bad) as you have painted it.
 * Has some quirks which are described below.
 
-##<a name="wiki-creating-an-image"></a> Creating an image
+##<a name="creating-an-image"></a> Creating an image
 
 In each of the [[BiomeConfigs]] there is a `BiomeColor` variable. This variable is the hexadecimal color of the biome. It's not only used as the output color in the `/tc map` command, but also as the color in the input image. The exact `BiomeColor` must be used in the image to let the biome spawn where painted.  Two biomes may not have the same color, if they do that color will result in ocean generating instead. For each custom biome you should change the `BiomeColor` from 0x000000 (black) to another color.
 
@@ -35,19 +35,16 @@ Another common error is to resize the image without disabling anti-aliasing:
 
 When painting your image from scratch either assume the right edge is north, or use the top as north (as most commonly do) and rotate your image 90 degrees clockwise before generating.  If you are editing a map made from the `/tc map` command see that section below.
 
-##<a name="World Config fromImage settings"></a> World Config fromImage settings
+##<a name="letting-it-generate-properly"></a> Letting Terrain Control generate it properly
+After you are satified with your image and everything is rotated and resized correctly, it's time to let Terrain Control do the work! Place the image next to the WorldConfig.ini file and take a look at the following settings in that file:
 
-`ImageMode` - Can be set to ContinueNormal or FillEmpty.  ContinueNormal will tell Terrain Control to generate terrain randomly (based on its settings) once it has hit areas outside the image.  FillEmpty will fill any areas outside the image with the biome set in the `ImageFillBiome` setting, default ocean.
+`ImageMode` - Can be set to `ContinueNormal` or `FillEmpty`. `ContinueNormal` will tell Terrain Control to generate terrain randomly (like `BiomeMode:Normal`, based on it's settings) once it has hit areas outside the image. `FillEmpty` will fill any areas outside the image with the biome set in the `ImageFillBiome` setting, default ocean.
 
-`ImageFile` - the name of the image file to use, default of map.png.  Must be a .png image.
+`ImageFile` - The name of the image file to use, default of map.png. Must be a .png image.
 
 `ImageFillBiome` - The biome to use for generation once outside of the image area when `ImageMode` is set to FillEmpty.  (Note: need to test if this changes the biome used when TC finds a biome color it doesn't recognize or conflicts with another biome color.)
 
-`ImageXOffset` and `ImageYOffset` - Shift the the co-ordinate position of the image, useful for getting the center of your image at x:0 y:0.  When using Continue normal set these to half the image size.  In FillEmpty mode set this to half the image size in the negative value.  Example - A 500x500 pixel map.png would have X and Y offset set to 250 in ContinueNormal and -250 in FillEmpty.
-
-##<a name="wiki-letting-it-generate-properly"></a> Letting Terrain Control generate it properly
-
-***Work in progress***
+`ImageXOffset` and `ImageYOffset` - Shift the the co-ordinate position of the image, useful for getting the center of your image at x:0 y:0.  When using `ContinueNormal` set these to half the image size.  In FillEmpty mode set this to half the image size in the negative value.  Example - A 500x500 pixel map.png would have X and Y offset set to 250 in `ContinueNormal` and -250 in FillEmpty.
 
 ##<a name="wiki-small-map-improvements"></a> Editing a random map using /tc map and ContinueNormal
 
