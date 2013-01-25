@@ -27,11 +27,21 @@ Each pixel on the image represents 4x4 blocks. As said above, the color in the i
 
 ![Image explaining how to use brush tools](http://i.imgur.com/vyctA.png)
 
-The blurring (called anti-aliasing) allows objects to blend properly with the rest of an image, however Terrain Control doesn't recognize those colors. When it doesn't understand a color, it will use the ocean biome. It is better to use the (commonly called) pencil tool since it does not use anti-aliasing.  Be sure to save the image as a png file as this is the only format supported and most other formats will change the colors during compression.  Before generating a world check the image to ensure it hasn't been anti-aliased or compressed. 
+The blurring (called anti-aliasing) allows objects to blend properly with the rest of an image, however Terrain Control doesn't recognize those colors. When Terrain Control finds a color it doesn't have a config for it places ocean. It is better to use editors (commonly called) pencil tool since that tool doesn't use anti-aliasing.  Be sure to save the image as a png file as this is the only format supported and most other formats will change the colors during compression.  Before generating a world check the image to ensure it hasn't been anti-aliased or compressed. 
 
 Another common error is to resize the image without disabling anti-aliasing:
 
 ![Image explaining how to correctly resize images](http://i.imgur.com/hXmhV.png)
+
+##<a name="World Config fromImage settings"></a> World Config fromImage settings
+
+`ImageMode` - Can be set to ContinueNormal or FillEmpty.  ContinueNormal will tell Terrain Control to generate terrain randomly (based on its settings) once it has hit areas outside the image.  FillEmpty will fill any areas outside the image with the biome set in the `ImageFillBiome` setting, default ocean.
+
+`ImageFile` - the name of the image file to use, default of map.png.  Must be a .png image.
+
+`ImageFillBiome` - The biome to use for generation once outside of the image area when `ImageMode` is set to FillEmpty.  (Note: need to test if this changes the biome used when TC finds a biome color it doesn't recognize or conflicts with another biome color.)
+
+`ImageXOffset` and `ImageYOffset` - Shift the the co-ordinate position of the image, useful for getting the center of your image at x:0 y:0.  When using Continue normal set these to half the image size.  In FillEmpty mode set this to half the image size in the negative value.  Example - A 500x500 pixel map.png would have X and Y offset set to 250 in ContinueNormal and -250 in FillEmpty.
 
 ##<a name="wiki-letting-it-generate-properly"></a> Letting Terrain Control generate it properly
 
