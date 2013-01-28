@@ -18,3 +18,4 @@ When editing the files you should use a simple text editor such as notepad or a 
 
 
 ***Work in progress, more to come***
+Side note: Maybe the editing notes should be their own page that is linked to in any basic tutorial that involves file editing?
