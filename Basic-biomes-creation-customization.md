@@ -1,0 +1,1 @@
+This page focuses on the basics of creating and editing biomes including changing ground and water blocks, ore generation, tree/plant spawning and creating hills/pits.  For info on the `replaceblocks` feature, using `customheightcontrol` and more difficult features like waterfalls see Advance Biomes Customization (Under Construction).

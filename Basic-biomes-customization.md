@@ -1,1 +1,0 @@
-***Maybe this page should describe basic biome settings, like the groundblock, making the biomes more hilly, doing things with the resource queue etc?***
