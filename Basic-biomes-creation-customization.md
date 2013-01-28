@@ -15,3 +15,6 @@ Once you have your biome set up in `custombiomes` add it to either `normalbiome`
 Terrain Control has 3 ways of reading files that is set in the `worldconfig`.  In the `worldconfig` setting `settingsmode` you may enter WriteAll, WriteWithoutComments or WriteDisable.  WriteAll writes the helpful comments detailing how functions work as well as reorganizing information in a sensible order and correcting mistakes.  It will also remove any comments you add, restoring the file to its default state.  WriteWithoutComments removes the helpful comments while still organizing and correcting the files, it will still remove any comments you add as well.  Useful for users more familiar/comfortable with the settings that don't need the comments.  WriteDisable will keep Terrain Control from changing anything in its files.  It won't correct mistakes, organize information or add/remove the comments. Some versions of Terrain Control contain bugs that write to the files incorrectly, if you encounter this using WriteDisable is the only way around it.
 
 When editing the files you should use a simple text editor such as notepad or a code editor such as notepad++ (recommended).  Using complex editors such as Microsoft Word may cause problems since they often save the files with unseen extra formating.  
+
+
+***Work in progress, more to come***
