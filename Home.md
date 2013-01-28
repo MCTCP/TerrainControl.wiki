@@ -61,7 +61,7 @@
         <!-- Intermediate -->
         <li><a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image">How to create a world from an image</a> - <em>Intermediate</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/Basic-world-customization" class="internal absent">Basic world customization</a> - <em>Intermediate</em></li>
-        <li><a href="/Wickth/TerrainControl/wiki/Basic-biomes-customization" class="internal absent">Basic biomes customization</a> - <em>Intermediate</em></li>
+        <li><a href="/Wickth/TerrainControl/wiki/Basic-biomes-creation-customization" class="internal absent">Basic biomes creation/customization</a> - <em>Intermediate</em></li>
 
          <!-- Advanced -->
          <li><a href="/Wickth/TerrainControl/wiki/Advanced-world-customization" class="internal absent">Advanced world customization</a> - <em>Advanced</em></li>
