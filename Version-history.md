@@ -14,6 +14,18 @@
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/) is being used instead. You can get a list of all development builds since March 2012 [here](https://dl.dropbox.com/u/23288978/tcdownloads/downloads.html).
 
+###<a name="tc-2-4-6-dev"></a>2.4.6 (development version) for Minecraft 1.4.7
+* ReplacedBlocks syntax changed slightly - now using material names and it also now includes the last layer. Auto-converts.
+* Updated to Minecraft 1.4.7.
+* Fixed server sending corrupted packets resulting in a black sky on the client.
+* Removed rain in the biome if the wetness is 0.
+* Fixed mobs not burning.
+* BO3s can now have objects attached to them when using the new CustomStructure resource.
+* Added UseWorldAll and UseBiomeAll to spawn all objects instead of picking one.
+* /tc spawn now doesn't rotate objects anymore - fixes/works around a crash bug.
+
+[Download for Bukkit and Forge](https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.6dev.jar)
+
 ###<a name="tc-2-3-7"></a>2.3.7 for Minecraft 1.4.7
 *As the version number suggests, this build is based on [2.3.6](#tc-2-3-6), and not on 2.4.5. Changes made in 2.4 aren't included.*
 
@@ -21,7 +33,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Download for Bukkit](http://dev.bukkit.org/server-mods/terrain-control/files/16-terrain-control-v2-3-7/)
 
-###<a name="tc-2-4-5-dev"></a>2.4.5 (development version) for Minecraft 1.4.6/1.4.7
+###<a name="tc-2-4-5-dev"></a>2.4.5 (development version) for Minecraft 1.4.6
 
 * Changed the BO3 block syntax. ***Breaks all current BO3s.*** It's now:
   * `Block(x,y,z,id[:data][,nbtfile.nbt])`
