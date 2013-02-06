@@ -13,7 +13,24 @@ For the additional data in the BO3s you need to make NBT files. Here are some ed
 * [In-Game NBTEdit](http://www.minecraftforum.net/topic/1558668-in-game-nbtedit/) - Forge mod that provides an in-game user interface for editing NBT files.
 
 ## Placing the BO3s in your world
-Works exactly like the BO2s, but `spawnInBiome` is now `ExcludedBiomes`. If you want your BO3 in just a few biomes, it is recommend to not use `UseWorld`, but to write the BO3 name directly in the `Tree` or `CustomObject` resources, or the `BiomeObjects` list.
+In the BiomeConfigs, there are multiple ways to spawn a BO3. You can use the following resources:
+
+`Tree(...)`, `CustomObject(...)`, `CustomStructure(...)` and `Sapling(...)`
+
+* `Tree` is used for both the vanilla trees and the custom trees spawning during chunk generation. BO3 objects that have `Tree` set to false won't be able to use this structure.
+* `CustomObject` can be used for all custom objects. It tries to spawn each object in it's list.
+* `CustomStructure` is slower than CustomObject and it can only be once in each BiomeConfig, but it will generate the branches of each object. It only accepts objects which actually have branches attached.
+* `Sapling` isn't used during world generation, but instead when a sapling grows. Just like `Tree`, it only accepts vanilla trees or objects which have `Tree` set to true.
+
+### Keywords
+There are several keywords available which can be used as an object name in all the resources except `CustomStructure`:
+
+`UseWorld`, `UseWorldAll`, `UseBiome` and `UseBiomeAll`
+
+* `UseWorld` tries to spawn one of the objects in the WorldObjects folder. If the object cannot spawn in the biome (see the `ExcludedBiomes` setting of the BO3) it will fail to spawn.
+* `UseWorldAll` tries to spawn a all of the objects in the WorldObjects folder. If an object cannot spawn in the biome (see the `ExcludedBiomes` setting of the BO3) that object will fail to spawn.
+* `UseBiome` tries to spawn one of the objects of the `BiomeObjects` setting in the BiomeConfig.
+* `UseBiomeAll` tries to spawn all of the objects of the `BiomeObjects` setting in the BiomeConfig.
 
 ## The settings in the BO3 file
 
