@@ -10,6 +10,7 @@
 * [Ore](#ore)
 * [UnderWaterOre](#underwaterore)
 * [CustomObject](#customobject)
+* [CustomStructure](#customstructure)
 * [Tree](#tree)
 * [Plant](#plant)
 * [Grass](#grass)
