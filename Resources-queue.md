@@ -95,9 +95,20 @@ Generates those circles at the bottom of water lakes.
 
 `CustomObject(Object[,AnotherObject,...])`
 
-Spawns all custom objects in the list. Use `UseWorld` to spawn all objects in the `WorldObjects` folder that have this biome in their `spawnInBiomeName`. Use `UseBiome` to spawn all objects in the `BiomeObjects` setting, found in the [[BiomeConfigs]]. See the [[BO2 objects]] page for more information about the keywords and a syntax to override BO2 settings.
+Spawns all custom objects in the list. You can use the keywords [[UseBiome|BO2 Objects#wiki-usebiome]] and [[UseWorld|BO2 Objects#wiki-useworld]]. As of 
 
-Note: before Terrain Control 2.3 the syntax was simply `CustomObject()`. It spawned all objects that were in the `BOBPlugins` folder, the predecessor of the `WorldObjects` folder. Terrain Control 2.3  will automatically replace `CustomObject()` with `CustomObject(UseWorld)`.
+Note: before Terrain Control 2.3 the syntax was simply `CustomObject()`. It spawned one of the objects that was in the `BOBPlugins` folder, the predecessor of the `WorldObjects` folder. Terrain Control 2.3  will automatically replace `CustomObject()` with `CustomObject(UseWorld)`.
+
+Note<sup>2</sup>: it won't spawn the branches of the object. Use the [CustomStructure](#customstructure) resource.
+
+##<a name="customstructure"></a>CustomStructure
+*[Back to top](#top)*
+
+`CustomStructure([Object,Chance[,AnotherObject,Chance[,...]]])`
+
+***Only available in the dev versions.***
+
+Starts a BO3 structure. It doesn't accept BO3s which don't have branches attached to them. It also doesn't accept keywords like `UseWorld`.
 
 ##<a name="tree"></a>Tree
 *[Back to top](#top)*
@@ -169,6 +180,8 @@ This generates vines against hills, trees and inside caves. Most vines on the Ju
 
 ##<a name="vein"></a>Vein
 *[Back to top](#top)*
+
+***Only available in the dev versions.***
 
 `Vein(Block[.Data],MinRadius,MaxRadius,Rarity,OreSize,OreFrequency,OreRarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,..])`
 
