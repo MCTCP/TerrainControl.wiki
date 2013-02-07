@@ -1,18 +1,18 @@
-BO3 objects will be the successor of the [[BO2 objects]]. They can be found in the latest dev builds.
+BO3 objects (also called custom objects or biome objects (BOBs) version 3) are the successor of the [[BO2 objects]]. It are objects consisting of blocks that can spawn in your biomes. Using the branch system, other objects can be attached to them, forming large structures. However, *they can only be found in the dev builds*.
 
-## Getting BO3s
-Currently, the only way to make a BO3 is to create an empty file with the extension `.bo3`, like `example.bo3`. Place it in one of the custom object folders and start the server. You will notice that Terrain Control has added some default settings.
+##<a name="getting-bo3s"></a>Getting BO3s
+Currently, the only way to make a BO3 is to create an empty file with the extension `.bo3`, like `example.bo3`. Place it in one of the custom object folders and start the server. You will notice that Terrain Control has added some default settings. It is recommend to change the `SettingsMode` of the BO3 to `WriteDisable`. The number of BO
 
 Two simple example BO3s can be found [here](https://dl.dropbox.com/u/23288978/terraincontrol/BO3Test.zip).
 
-### NBT editors
+###<a name="nbt-editors"></a>NBT editors
 For the additional data in the BO3s you need to make NBT files. Here are some editors:
 
 * [NBTExplorer](http://www.minecraftforum.net/topic/840677-nbtexplorer/) - stand-alone NBT editor.
 * [PowerNBT](http://dev.bukkit.org/server-mods/powernbt/) - CraftBukkit plugin that provides a command based in-game NBT editor. Can export the Tile Entity you are looking at as a NBT file that is compatible with Terrain Control.
 * [In-Game NBTEdit](http://www.minecraftforum.net/topic/1558668-in-game-nbtedit/) - Forge mod that provides an in-game user interface for editing NBT files.
 
-## Placing the BO3s in your world
+##<a name="placing-bo3s"></a>Placing the BO3s in your world
 In the BiomeConfigs, there are multiple ways to spawn a BO3. You can use the following resources:
 
 `Tree(...)`, `CustomObject(...)`, `CustomStructure(...)` and `Sapling(...)`
@@ -22,7 +22,7 @@ In the BiomeConfigs, there are multiple ways to spawn a BO3. You can use the fol
 * `CustomStructure` is slower than CustomObject and it can only be once in each BiomeConfig, but it will generate the branches of each object. It only accepts objects which actually have branches attached.
 * `Sapling` isn't used during world generation, but instead when a sapling grows. Just like `Tree`, it only accepts vanilla trees or objects which have `Tree` set to true.
 
-### Keywords
+###<a name="keywords"></aKeywords
 There are several keywords available which can be used as an object name in all the resources except `CustomStructure`:
 
 `UseWorld`, `UseWorldAll`, `UseBiome` and `UseBiomeAll`
@@ -155,3 +155,16 @@ There are several keywords available which can be used as an object name in all 
 `LightCheck(x,y,z,minLight,maxLight)`
 
 > Require a certain light level on a certain position. Light values are inclusive, so `LightCheck(0,0,0,5,7)` requires a light level of 5, 6 or 7 at the BO3 origin.
+
+###<a name="branches"></a>Branches
+When using the CustomStructure resource these objects (called branches) will be attached to the current object. Those branches are also able to have branches. While individual objects cannot be larger than a chunk (16x256x16) structures can be much larger, up to 11x11 chunks.
+
+The syntax is:
+
+`Branch(x,y,z,ObjectName,ObjectRotation,ObjectChance[,AnotherObjectName,ObjectRotation,ObjectChance[,...]])`
+
+ObjectName is the name of another object. It doesn't have to be a BO3 object, it can also be a BO2 object.
+
+ObjectRotation is the rotation in which the object will spawn - NORTH, SOUTH, EAST or WEST (assuming that the current BO3 structure is spawning with the rotation set to NORTH; Terrain Control will automatically adjust this as needed). The `RotateRandomly` setting of the object is ignored.
+
+The y-coordinate won't do anything if the `SpawnHeight` of the object that started the structure is set to `highestBlock` or `highestSolidBlock`. Instead, the branch will spawn on the highest (solid) block.
