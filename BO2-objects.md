@@ -29,7 +29,7 @@ Instead of adding one BO2 at a time, you can also use the keyword `UseWorld` as 
 There is also a Custom Objects list near the bottom of the [[BiomeConfigs]] (above mob spawning, below the [[Resources queue]]). If you need to add a lot of BO2s you can use this list; simply write a list of BO2 names. You can then use the keyword `UseBiome` as a BO2 name to spawn all the BO2s in this list. If you are using `UseBiome` the Tree resource or in the Sapling resource, the BO2 also needs to have it's `tree` setting set to `true`.
 
 ### Overriding settings
-If you are using a BO2 name (not the keywords `UseBiome` and `UseWorld`) ther is also an override syntax availible. To override the spawnOnBlockType and rarity settings of the BO2, write `MyCustomObject(spawnOnBlockType=2;rarity=100)` instead of just the BO2 name `MyCustomObject`. Notice the semicolon (`;`) instead of the normal comma. Example of this in the `CustomObject` resource:
+If you are using a BO2 name (not the keywords `UseBiome` and `UseWorld`) ther is also an override syntax available. To override the spawnOnBlockType and rarity settings of the BO2, write `MyCustomObject(spawnOnBlockType=2;rarity=100)` instead of just the BO2 name `MyCustomObject`. Notice the semicolon (`;`) instead of the normal comma. Example of this in the `CustomObject` resource:
 
 `CustomObject(MyCustomObject(spawnOnBlockType=2;rarity=100),MyOtherCustomObject)`
 
