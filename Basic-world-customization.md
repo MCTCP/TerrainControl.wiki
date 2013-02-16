@@ -1,6 +1,6 @@
 ***Under construction. The IsleBiomes and BorderBiomes still need to be described.***
 
-This tutorial will help you shaping your world. In this tutorial `ModeBiome:Normal` is described, and not `ModeBiome:OldGenerator` and also not `ModeBiome:FromImage`. The tutorial is written for both singleplayer and multiplayer, with or without the [[User Interface|Terrain Control User Interface]]. You should already have installed Terrain Control and you should also know how to change the settings and how to regenerate the world. If not, look [[here|Installation instructions]] for the installation instructions and [[here|Beginners' tutorial without the UI]]  for a beginners' tutorial.
+This tutorial will help you shaping your world. In this tutorial only `BiomeMode:Normal` is described The tutorial is written for both singleplayer and multiplayer, with or without the [[User Interface|Terrain Control User Interface]]. You should already have installed Terrain Control and you should also know how to change the settings and how to regenerate the world. If not, look [[here|Installation instructions]] for the installation instructions and [[here|Beginners' tutorial without the UI]]  for a beginners' tutorial.
 
 Start again with a new world. First of all, open the [[WorldConfig.ini|WorldConfig]] file and look at the settings below 'Biome Generator Variables' (for the UI: World tab -> Biomes tab). Scroll a little bit down and you will see four variables:
 
@@ -60,6 +60,12 @@ That was it for `NormalBiomes` for now. Later on we will add our own custom biom
 
 ##IsleBiomes
 *TODO: Here we play around with some isle biomes*
+
+Isle biomes are biomes that can be placed in other biomes. The biome needs to be smaller (so `BiomeSize` needs to be higher) to be able to spawn in another biome.
+
+When a biome is used as an isle biome `BiomeRarity` works slightly different. It is now very sensitive: `BiomeRarity:100` will make it spawn everywhere in the biome (except at the borders - to fill that area you should use a border biome). `BiomeRarity:99` will make it spawn in about 50% of the biome, `BiomeRarity:98` in 25% of the biome and so on.
+
+Mister_Tesseract has made a detailed tutorial about isle biomes. [Read it here](https://docs.google.com/document/d/1pVqAE28zkS-eVFyxt3HtnLwEkJrGcPShEORhoGxZbOk/edit).
 
 ##BorderBiomes
 *TODO*
