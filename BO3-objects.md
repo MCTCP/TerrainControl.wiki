@@ -22,7 +22,7 @@ In the BiomeConfigs, there are multiple ways to spawn a BO3. You can use the fol
 * `CustomStructure` is slower than CustomObject and it can only be once in each BiomeConfig, but it will generate the branches of each object. It only accepts objects which actually have branches attached.
 * `Sapling` isn't used during world generation, but instead when a sapling grows. Just like `Tree`, it only accepts vanilla trees or objects which have `Tree` set to true.
 
-###<a name="keywords"></aKeywords
+###<a name="keywords"></a>Keywords
 There are several keywords available which can be used as an object name in all the resources except `CustomStructure`:
 
 `UseWorld`, `UseWorldAll`, `UseBiome` and `UseBiomeAll`
@@ -85,6 +85,10 @@ There are several keywords available which can be used as an object name in all 
 `MaxHeight:256`
 
 > The minimum and maximum height for the BO3 to spawn.
+
+`MaxBranchDepth:9`
+
+> Objects can have other objects attacthed to it: branches. Branches can also have branches attached to it, which can also have branches, etc. This maximum branch depth for this object.
 
 `ExcludedBiomes:`
 
