@@ -14,7 +14,9 @@ Alternatively, you can download hundreds of premade BO2 objects here:
 * [BO2 objects by mysource](http://www.kartwork.de/bukkit/)
 
 ##<span id="placing">Placing the BO2s in your world</span>
-There are two different BO2 folders. One folder is the global folder; all your Terrain Control worlds can use the BO2. On Bukkit it's path is `plugins/TerrainControl/GlobalObjects` and on Forge it is  `mods/TerrainControl/GlobalObjects`. The other folder is the local folder; only the world you have placed the BO2 in can use it. The path is `plugins/TerrainControl/worlds/*worldname*/WorldObjects` for Bukkit and `lugins/TerrainControl/worlds/*worldname*/WorldObjects` for Forge. If you plan to use BO2s in multiple worlds, you can better place it in the global folder.
+Placing the BO2 in your world consists of two steps. First you place the object file in one of the BO2 folders and then you add it to one of the [[BiomeConfigs]].
+
+There are two different BO2 folders. One folder is the global folder; all your Terrain Control worlds can use the BO2. On Bukkit it's path is `plugins/TerrainControl/GlobalObjects` and on Forge it is  `mods/TerrainControl/GlobalObjects`. The other folder is the local folder; only the world in which you have placed the BO2 in can use it. The path is `plugins/TerrainControl/worlds/*worldname*/WorldObjects` for Bukkit and `mods/TerrainControl/worlds/*worldname*/WorldObjects` for Forge. If you plan to use the BO2 in multiple worlds, you can better place it in the global folder.
 
 After all the objects are placed in one of the folders you can add them to your world. There are several ways to spawn a BO2:
 
@@ -23,7 +25,7 @@ After all the objects are placed in one of the folders you can add them to your 
 * Also for trees: add them to the `Sapling` resource in the [[BiomeConfigs|BiomeConfigs#wiki-sapling-settings]]. They will now grow from saplings.
 
 ###<a name="useworld"></a>UseWorld
-Instead of adding one BO2 at a time, you can also use the keyword `UseWorld` as a BO2 name. All BO2s that have the biome name of the biome of the [[BiomeConfig|BiomeConfigs]] in their `spawnInBiome` setting will spawn. If you are using `UseWorld` the Tree function or in the `SaplingSettings`, the BO2 also needs to have it's `tree` setting set to `true`.
+Instead of adding one BO2 at a time, you can also use the keyword `UseWorld` as a BO2 name. All BO2s that have the biome name of the biome of the [[BiomeConfig|BiomeConfigs]] in their `spawnInBiome` setting will spawn. If you are using `UseWorld`, the `Tree(...)` function or the `Sapling(...)` function, the BO2 also needs to have it's `tree` setting set to `true`.
 
 ###<a name="usebiome"></a>UseBiome
 There is also a Custom Objects list near the bottom of the [[BiomeConfigs]] (above mob spawning, below the [[Resources queue]]). If you need to add a lot of BO2s you can use this list; simply write a list of BO2 names. You can then use the keyword `UseBiome` as a BO2 name to spawn all the BO2s in this list. If you are using `UseBiome` the Tree resource or in the Sapling resource, the BO2 also needs to have it's `tree` setting set to `true`.
