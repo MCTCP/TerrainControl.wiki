@@ -92,7 +92,9 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 
 `rarity=100`
 
-> A 1 to 100 chance the object will spawn in any given chunk. However, each whole 100 value represents a spawn attempt, then the remaining is a precentage again: rarity=320 means that there will be 3 spawn attempts plus a 20% chance of a 4th.
+> The chance for this object to spawn in a chunk. Keep in mind that, because of unsuitable terrain, the actual chance that this object spawns in the chunk is lower.
+
+> Other than most other rarity settings in Terrain Control, this one can be higher than 100. This will cause this BO2 to spawn multiple times. If the rarity is, for example, 330 the object will spawn three times with 100% chance and one more time with 30% chance (100 + 100 + 100 + 30 = 330).
 
 `collisionPercentage=2`
 
