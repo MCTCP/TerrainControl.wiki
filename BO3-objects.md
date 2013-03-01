@@ -1,7 +1,11 @@
 BO3 objects (also called custom objects or biome objects (BOBs) version 3) are the successor of the [[BO2 objects]]. It are objects consisting of blocks that can spawn in your biomes. Using the branch system, other objects can be attached to them, forming large structures. However, *they can only be found in the dev builds*.
 
 ##<a name="getting-bo3s"></a>Getting BO3s
-Currently, the only way to make a BO3 is to create an empty file with the extension `.bo3`, like `example.bo3`. Place it in one of the custom object folders and start the server. You will notice that Terrain Control has added some default settings. It is recommend to change the `SettingsMode` of the BO3 to `WriteDisable`. The number of BO
+Although BO3s are quite new, there are already multiple tools to create BO3s.
+
+* [BO3-Tweaks](http://dev.bukkit.org/server-mods/terrain-control/forum/49145-bo3-tweaks/) by [LanToaster](/LanToaster). Command-line application to tweak BO3s.
+* [[BO3Tools]] by [Rutger Kok](/rutgerkok). Bukkit plugin to create BO3s.
+* (Terrain Control itself will clean up the BO3 file if the `SettingsMode` isn't `WriteDisable`. It will add missing settings, reset the comments and remove everything it doesn't understand.)
 
 Two simple example BO3s can be found [here](https://dl.dropbox.com/u/23288978/terraincontrol/BO3Test.zip).
 
