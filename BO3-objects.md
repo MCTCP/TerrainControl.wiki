@@ -3,7 +3,7 @@ BO3 objects (also called custom objects or biome objects (BOBs) version 3) are t
 ##<a name="getting-bo3s"></a>Getting BO3s
 Although BO3s are quite new, there are already multiple tools to create BO3s.
 
-* [BO3-Tweaks](http://dev.bukkit.org/server-mods/terrain-control/forum/49145-bo3-tweaks/) by [LanToaster](/LanToaster). Command-line application to tweak BO3s.
+* [BO3-Tweaks](http://dev.bukkit.org/server-mods/terrain-control/forum/49145-bo3-tweaks/) by Elzaar and [LanToaster](/LanToaster). Command-line application to tweak BO3s.
 * [[BO3Tools]] by [Rutger Kok](/rutgerkok). Bukkit plugin to create BO3s.
 * (Terrain Control itself will clean up the BO3 file if the `SettingsMode` isn't `WriteDisable`. It will add missing settings, reset the comments and remove everything it doesn't understand.)
 
