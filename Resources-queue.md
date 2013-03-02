@@ -20,6 +20,7 @@
 * [AboveWaterRes](#abovewaterres)
 * [Vines](#vines)
 * [Vein](#vein)
+* [Well](#well)
 
 ##<a name="example"></a>Example
 *[Back to top](#top)*
@@ -54,7 +55,7 @@ Here is an example resource queue of the Jungle biome:
 ##<a name="arguments"></a>Arguments
 *[Back to top](#top)*
 
-Most options share the same arguments. `Block` is the block name or id that should generate. `BlockData` is the block data of that block. For block ids and block data, see [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values). `Frequency` is how many times Terrain Control tries to place that resource per chunk. `Rarity` is how many change each attempt has. `MinAltitude` and `MaxAltitude` are the minimum and maximum y-coordinate where the resource should generate. `BlockSource` is the block which the resource needs to generate. For example, ores are generated inside stone, and tall gras is generated on top of grass or dirt.
+Most options share the same arguments. `Block` is the block name or id that should generate. `BlockData` is the block data of that block. For block ids and block data, see [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values). `Frequency` is how many times Terrain Control tries to place that resource per chunk. `Rarity` is how many change each attempt has. If the `Rarity` doesn prevent Terrain Control from spawning the resource the terrain is still able to do so. `MinAltitude` and `MaxAltitude` are the minimum and maximum y-coordinate where the resource should generate. However, resource placement doesn't include the last layer. `BlockSource` is the block which the resource needs to generate on or in. For example, ores are generated inside stone, and tall gras is generated on top of grass or dirt.
 
 ##<a name="smalllake"></a>SmallLake
 *[Back to top](#top)*
@@ -196,7 +197,7 @@ This generates vines against hills, trees and inside caves. Most vines on the Ju
 
 ***Only available in the dev versions.***
 
-`Vein(Block[.Data],MinRadius,MaxRadius,Rarity,OreSize,OreFrequency,OreRarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,..])`
+`Vein(Block[:BlockData],MinRadius,MaxRadius,Rarity,OreSize,OreFrequency,OreRarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,..])`
 
 Generates a large area where ores of a certain kind will be more common.
 
@@ -207,3 +208,13 @@ MinRadius and MaxRadius are of the group, and can be quite large, up to 200 bloc
 Rarity is the percentage of the chunks holding a vein center. It supports decimals, so the chance can be very low.
 
 Block[.Data], OreSize, OreFrequency, OreRarity, MinAltitude, MaxAltitude and BlockSource work the same as for Ore.
+
+##<span id="well">Well</span>
+*[Back to top](#top)*
+
+***Only available in the dev versions.***
+    Well(SandStoneBlock[:BlockData],SlabBlock[:BlockData],WaterBlock[:BlockData],Frequency,Rarity,MinAltitude,MaxAltitude,SourceBlock[,AnotherSourceBlock[,...]])
+
+Generates a well. Used to generate the desert wells in the default settings. The block types are not validated: `SandStoneBlock` can also be, for example, wood.
+
+On each place attempt the resource picks a random x, y and z position and scans down until it finds a block. If the block type is one of the `SourceBlocks` the well will be placed.
