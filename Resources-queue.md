@@ -82,7 +82,9 @@ Generates a small dungeon with a spawner and some loot.
 
 `Ore(Block[.BlockData],Size,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])`
 
-Generates a ore vein. Note: underground dirt and gravel patches are also generated using the ore generator.
+Generates a small ore vein. Note: underground dirt and gravel patches are also generated using the ore generator.
+
+If you are looking for larger areas where there will be more ores of a certain kind, use the `Vein` resource.
 
 ##<a name="underwaterore"></a>UnderWaterOre
 *[Back to top](#top)*
@@ -96,9 +98,9 @@ Generates those circles at the bottom of water lakes.
 
 `CustomObject(Object[,AnotherObject,...])`
 
-Spawns all custom objects in the list. You can use the keywords [[UseBiome|BO2 Objects#wiki-usebiome]] and [[UseWorld|BO2 Objects#wiki-useworld]]. As of 
+Spawns all custom objects in the list. You can use the keywords [[UseBiome|BO2 Objects#wiki-usebiome]] and [[UseWorld|BO2 Objects#wiki-useworld]].
 
-Note: before Terrain Control 2.3 the syntax was simply `CustomObject()`. It spawned one of the objects that was in the `BOBPlugins` folder, the predecessor of the `WorldObjects` folder. Terrain Control 2.3  will automatically replace `CustomObject()` with `CustomObject(UseWorld)`.
+Note: before Terrain Control 2.3 the syntax was simply `CustomObject()`. It spawned one of the objects that was in the `BOBPlugins` folder, the predecessor of the `WorldObjects` folder. Terrain Control 2.3  will automatically replace `CustomObject()` with `CustomObject(UseWorld)`, which does exactly the same as the old `CustomObject()` did.
 
 Note<sup>2</sup>: it won't spawn the branches of the object. Use the [CustomStructure](#customstructure) resource.
 
@@ -109,7 +111,13 @@ Note<sup>2</sup>: it won't spawn the branches of the object. Use the [CustomStru
 
 ***Only available in the dev versions.***
 
-Starts a BO3 structure. It doesn't accept BO3s which don't have branches attached to them. It also doesn't accept keywords like `UseWorld`.
+This resource does two things. First of all, it starts a BO3 structure in the current chunk based on the arguments given. It doesn't accept BO3s which don't have branches attached to them. It also doesn't accept keywords like `UseWorld`.
+
+It will also finish existing structures from other chunks. It will ignore it's own settings here, it will just look if there are any unfinished structures nearby. (Keep in mind that a chunk nearby may have another biome with another `CustomStructure(...)`.) An empty `CustomStructure()` will just finish structures from nearby chunks.
+
+`CustomStructure` uses more resources that `CustomObject` or `Tree`, because the objects it spawns are usually much more complex and because it has to search nearby chunks for unfinished structures.
+
+It searches in a square with 5-chunk radius around the current chunk. This means that structures can be up to 11x11 (5+1+5x5+1+5) chunks large, which makes structures have a maximum size of 176x256x176 blocks.
 
 ##<a name="tree"></a>Tree
 *[Back to top](#top)*
@@ -131,7 +139,7 @@ Note: before Terrain Control 2.3 you couldn't use custom object names in the Tre
 
 `Plant(Block[.BlockData],Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])`
 
-Generates a block, usually a plant, but it can be any block. Can also generate underground. 
+Generates a block, usually a plant, but it can be any block. It picks a completely random position in the chunk between MinAltitude (inclusive) and MaxAltitude (exclusive) and looks if that is a suitable position. This means that it can also generate underground, but also that it wastes a lot of time on failed attempts.
 
 <!-- Source: see line 15 and 18 of https://github.com/Wickth/TerrainControl/blob/4cf2ce7859abde08504ff0f7e94991bfcd184f29/common/src/com/khorn/terraincontrol/generator/resourcegens/PlantGen.java -->
 
@@ -140,7 +148,11 @@ Generates a block, usually a plant, but it can be any block. Can also generate u
 
 `Grass(Block,BlockData,Frequency,Rarity,BlockSource[,BlockSource2,BlockSource3.....])`
 
-Generates a block, usually TALL_GRASS, but it can be any block. Cannot generate underground, but it can generate under leaves. 
+Generates a block, usually TALL_GRASS, but it can be any block. It picks a random x and z position in the chunk and looks at Minecraft's internal heightmap for the y position that is just above the highest block. This means that it cannot generate underground, but that it is a fast way to generate a lot of blocks on the surface.
+
+It has special code that detects leaves: when it finds that the highest block is a leave, it scans through them until it finds a block that isn't a leave and places the block on that. This means that it can generate under leaves.
+
+Keep in mind that, for historical reasons, the BlockData is a separate argument, as opposed to the usual block:data syntax.
 
 <!-- Source: see line 20 and 24 of https://github.com/Wickth/TerrainControl/blob/4cf2ce7859abde08504ff0f7e94991bfcd184f29/common/src/com/khorn/terraincontrol/generator/resourcegens/GrassGen.java -->
 
@@ -186,7 +198,9 @@ This generates vines against hills, trees and inside caves. Most vines on the Ju
 
 `Vein(Block[.Data],MinRadius,MaxRadius,Rarity,OreSize,OreFrequency,OreRarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,..])`
 
-Generates a group of ores.
+Generates a large area where ores of a certain kind will be more common.
+
+As ore veins are usually larger than one chunk, `Vein` searches in nearby chunks for unfinished veins. This makes it cost more resources than `Ore`. If your ores don't need to generate in large clusters, use the more lightweight `Ore` resource. You can also use an approach to generate more of the same `Ore` in a certain biome.
 
 MinRadius and MaxRadius are of the group, and can be quite large, up to 200 blocks. However, such as a large radius slows down generation a lot.
 
