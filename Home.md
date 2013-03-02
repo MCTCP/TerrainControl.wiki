@@ -41,9 +41,10 @@
         2.3.7 for Bukkit 1.4.7
       </a>
       <h4>Dev versions</h4>
-      <a href="https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.6dev.jar">
-        2.4.6 for Bukkit and Forge 1.4.7
+      <a href="https://dl.dropbox.com/u/23288978/terraincontrol/TerrainControl.jar">
+        2.4.7-SNAPSHOT for Bukkit and Forge 1.4.7
       </a>
+      <br /><small><em>Up-to-date with the source code</em></small>
     </td>
   </tr>
   <tr valign="top">
