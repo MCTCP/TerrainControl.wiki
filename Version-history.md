@@ -7,12 +7,35 @@
 * [Biome Mod](#bm)
 
 ## Stable builds
-[2.3.7 for MC 1.4.7](#tc-2-3-7) - [2.3.6 for MC 1.4.6](#tc-2-3-6) - [2.3.4 for MC 1.4.5](#tc-2-3-4) - [2.2.4 for MC 1.3.1](#tc-2-2-4) - [2.1.8 for MC 1.2.5](#tc-2-1-8)
+[2.4.7 for MC 1.4.7](#tc-2-4-7) - [2.3.7 for MC 1.4.7](#tc-2-3-7) - [2.3.6 for MC 1.4.6](#tc-2-3-6) - [2.3.4 for MC 1.4.5](#tc-2-3-4) - [2.2.4 for MC 1.3.1](#tc-2-2-4) - [2.1.8 for MC 1.2.5](#tc-2-1-8)
 
 ##<a name="wiki-tc"></a>Terrain Control
 *[Back to top](#top)*
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/) is being used instead. You can get a list of all development builds since March 2012 [here](https://dl.dropbox.com/u/23288978/tcdownloads/downloads.html).
+
+###<a name="tc-2-4-7"></a>2.4.7 for Minecraft 1.4.7
+#### Changes since [2.4.6-dev](#tc-2-4-6-dev)
+* Fixed a lot of BO3 rotation bugs.
+* Added desert wells.
+* Invalid resources in the resources queue aren't deleted anymore.
+* Added a more visible notice to /tc list on how to get the world BOBs.
+* Added uncompressed NBT file support.
+
+#### Additional changes since [2.3.7](#tc-2-3-7)
+* Added BO3s (BO2s are still supported).
+* BO2 spawn ratio is now back at how it was in TC 1.0-2.2.
+* Added some new resources: Vein and CustomStructure.
+* Added more structure settings.
+* Changed some default settings to look like vanilla.
+* Added setting to control which biome is used as the river in a biome.
+* Allow 4096 block ids on Forge.
+* Changed block.data syntax to block:data.
+* Rarity in the resources queue can now have decimals.
+* Changed ReplacedBlocks syntax again. It now includes the last layer. Auto-converts.
+* Fixes for mob spawning on Forge, fixes for sapling growing on both Bukkit and Forge.
+
+[Download for Bukkit and Forge](http://dev.bukkit.org/server-mods/terrain-control/files/17-terrain-control-v2-4-7/)
 
 ###<a name="tc-2-4-6-dev"></a>2.4.6 (development version) for Minecraft 1.4.7
 * ReplacedBlocks syntax changed slightly - now using material names and it also now includes the last layer. Auto-converts.
