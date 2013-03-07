@@ -32,19 +32,12 @@
       <h3>Download</h3>
       <a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation instructions</a><br />
       <a href="/Wickth/TerrainControl/wiki/Version-history">Version history</a>
-      <h4>Stable versions</h4>
-      <a href="https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20FORGE%20v.2.3.6.zip">
-        2.3.6 for Forge 1.4.6/1.4.7
+      <h4>Stable version</h4>
+      <a href="http://dev.bukkit.org/server-mods/terrain-control/files/17-terrain-control-v2-4-7/">
+        2.4.7 for Bukkit and Forge 1.4.7
       </a>
-      <br />
-      <a href="http://dev.bukkit.org/server-mods/terrain-control/files/16-terrain-control-v2-3-7/">
-        2.3.7 for Bukkit 1.4.7
-      </a>
-      <h4>Dev versions</h4>
-      <a href="https://dl.dropbox.com/u/23288978/terraincontrol/TerrainControl.jar">
-        2.4.7-SNAPSHOT for Bukkit and Forge 1.4.7
-      </a>
-      <br /><small><em>Up-to-date with the source code</em></small>
+      <h4>Dev version</h4>
+      <em>None at the moment.</em>
     </td>
   </tr>
   <tr valign="top">
