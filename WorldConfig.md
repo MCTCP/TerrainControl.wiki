@@ -2,19 +2,18 @@
 
 ##Jump to
 
-* [Configuration settings](#configuration-settings)
 * [Generator modes](#generator-modes)
-* [Biome generator variables](#biome-generator-variables)
-* [Biome image generator variables](#biome-image-generator-variables)
+* [Custom biomes](#custom-biomes)
+* [Settings for BiomeMode:Normal](#biome-generator-variables)
+* [Settings for BiomeMode:FromImage](#biome-image-generator-variables)
 * [Terrain generator variables](#terrain-generator-variables)
 * [Map objects](#map-objects)
 * [World visual settings](#world-visual-settings)
-* [BO2 objects variables](#bo2-objects-variables)
 * [Cave variables](#cave-variables)
 * [Canyon variables](#canyon-variables)
-* [Old biome generator variables](#old-biome-generator-variables)
+* [Settings for ModeBiome:OldGenerator](#old-biome-generator-variables)
 
-##<a name="configuration-settings"></a>Configuation settings
+##<span id="generator-modes">Generator modes</span>
 *[Back to top](#top)*
 
 `SettingsMode:WriteAll`
@@ -24,9 +23,6 @@
 > * WriteAll - Autoupdate settings from old versions, order them, add comments, reset invalid settings and remove custom comments.
 > * WriteWithoutComments - Same as WriteAll, but removes all comments, both the ones of Terrain Control and your own.
 > * WriteDisable - Don't write to the comment files. Errors are not corrected, old settings are read, but they are also not corrected. Custom comments won't be removed with this mode.
-
-##<a name="generator-modes"></a>Generator modes
-*[Back to top](#top)*
 
 `TerrainMode:Normal`
 
@@ -47,10 +43,27 @@
 > * OldGenerator - Generates biomes like in Minecraft Beta 1.7.3.
 > * Default - Means the default biome generator of vanilla Minecraft will be used.
 
-##<a name="biome-generator-variables"></a>Biome Generator Variables
+##<span id="custom-biomes">Custom biomes</span>
 *[Back to top](#top)*
 
-> The values in this section only work when `ModeBiome` is set to Normal or `ModeBiome` is FromImage and `ImageMode` is ContinueNormal
+`CustomBiomes:`
+
+> You need to register your custom biomes here. This setting will make Terrain Control generate and read the setting files for them. However, it won't place them in the world automatically. See the settings for your BiomeMode below on how to add them to the world.
+
+> Syntax: `CustomBiomes:BiomeName:id[,AnotherBiomeName:id[,...]]`
+
+> Example: `CustomBiomes:TestBiome1:30,BiomeTest2:31`
+
+> This will add two biomes and generate the BiomeConfigs for them. All changes here need a server restart.
+
+> Due to the way Mojang's loading code works, all biome ids need to be unique on the server. If you don't do this, the client will display the biomes just fine, but the server can think it is another biome with the same id. This will cause saplings, snowfall and mobs to work as in the other biome.
+
+> The available ids range from 0 to 255 and the ids 0 to 22 are occupied by vanilla Minecraft biomes. To leave room for new vanilla biomes, it is recommend to not use ids below 30.
+
+##<span id="biome-generator-variables">Settings for BiomeMode:Normal</span>
+*[Back to top](#top)*
+
+> The values in this section only work when `BiomeMode` is set to Normal or `BiomeMode` is FromImage and `ImageMode` is ContinueNormal
 
 `GenerationDepth:10`
 
@@ -102,12 +115,6 @@
 
 > ![Comparing...](http://i.imgur.com/I5Dbm.png)
 
-`FrozenRivers:true`
-
-> Make the rivers flowing trough an `IceBiome` frozen. By default, Taiga is added as a `NormalBiome` (not an `IceBiome`!), so rivers flowing trough taigas are not frozen, even if you set this to true.
-
-> *As of [[2.4.5-dev|Version history#wiki-tc-2-4-5-dev]] this setting has been removed.* For each biome, you can now use `RiverBiome` to set the biome used as river.
-
 `FrozenOcean:true`
 
 > Make the oceans near an `IceBiome` frozen. By default, Taiga is added as a `NormalBiome` (not an `IceBiome`!), so oceans near taigas are not frozen, even if you set this to true.
@@ -142,17 +149,7 @@
 
 > Biomes that are used as borders. Biome name is case sensitive. In the biome config of the biome you can specify next to which biome this border should spawn. You can also set there next to which biome this border should **not** spawn.
 
-`CustomBiomes:`
-
-> List of **all** custom biomes. This will make Terrain Control generate/use the BiomeConfig file for the biomes here. Biomes listed here must now be listed in `NormalBiomes`, `IceBiomes`, `IsleBiomes` or `BorderBiomes` to let them generate.
-
-> Example: 
-
-> `CustomBiomes:TestBiome1:80,TestBiome2:81`
-
-> This will add two biomes and generate biome config files. TestBiome1 will be saved with biome id 80, TestBiome2 with biome id 81. You can now add TestBiome1 and TestBiome2 to one of the biome lists (`NormalBiomes`, `IsleBiomes`, etc.) to let them actually spawn.
-
-##<a name="biome-image-generator-variables"></a>Biome Image Generator Variables
+##<span id="biome-image-generator-variables">Settings for BiomeMode:FromImage</span>
 *[Back to top](#top)*
 
 > The values in this section only work when `BiomeMode` is set to FromImage.
@@ -243,25 +240,9 @@
 ##<a name="map-objects"></a>Map Objects
 *[Back to top](#top)*
 
-### Stable builds
 > Generate-structures in the server.properties file is ignored by Terrain Control. Use these settings instead.
 
 `StrongholdsEnabled:true`
-
-`VillagesEnabled:true`
-
-`MineshaftsEnabled:true`
-
-`PyramidsEnabled:true`
-
-`NetherFortressEnabled:false`
-
-> Can generate even in the overworld if you set this to true.
-
-### Dev builds
-> As of [[2.4.4-dev|Version history#wiki-tc-2-4-4-dev]], a lot of settings have been added.
-
-`StongholdsEnabled:true`
 
 > Whether the strongholds are enabled.
 
@@ -301,7 +282,6 @@
 
 > Whether the underground abandoned mineshafts are enabled.
 
-
 `NetherFortressesEnabled:false`
 
 > Whether the Nether fortresses are enabled. Can spawn even in the overworld if this is set to true.
@@ -320,13 +300,6 @@
 `WorldNightFog:0x0b0d17`
 
 > World night fog color
-
-##<a name="bo2-objects-variables"></a>BO2 Objects Variables
-*[Back to top](#top)*
-
-`objectSpawnRatio:2`
-
-> Number of attempts for place rep chunk
 
 ##<a name="cave-variables"></a>Cave Variables
 *[Back to top](#top)*
@@ -386,10 +359,10 @@
 
 `canyonDepth:3.0`
 
-##<a name="old-biome-generator-variables"></a>Old Biome Generator Variables
+##<a name="old-biome-generator-variables"></a>Settings for BiomeMode:Oldgenerator
 *[Back to top](#top)*
 
-> These settings only work when `ModeBiome` is set to OldGenerator.
+> These settings only work when `BiomeMode` is set to OldGenerator.
 
 `oldBiomeSize:1.5`
 
