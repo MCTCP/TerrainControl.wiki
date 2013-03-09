@@ -74,7 +74,7 @@
         <li><a href="/Wickth/TerrainControl/wiki/Biome-Placement">Biome Placement</a> - <em>Detailed</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/Resources-queue">Resources queue</a> - <em>Detailed</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a> - <em>Summary</em></li>
-        <li><a href="/Wickth/TerrainControl/wiki/BO3-objects">BO3 Objects (Experimental)</a> - <em>Summary</em> </li>
+        <li><a href="/Wickth/TerrainControl/wiki/BO3-objects">BO3 Objects</a> - <em>Summary</em> </li>
         <li><a href="/Wickth/TerrainControl/wiki/World-Height">World Height</a> - <em>Detailed</em>
         <li><a href="/Wickth/TerrainControl/wiki/Tekkit">Tekkit or other mods</a> - <em>Other</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/Commands-and-Permissions">Commands and Permissions</a> - <em>List</em></li></li>
