@@ -17,6 +17,12 @@ For the additional data in the BO3s you need to make NBT files. Here are some ed
 * [In-Game NBTEdit](http://www.minecraftforum.net/topic/1558668-in-game-nbtedit/) - Forge mod that provides an in-game user interface for editing NBT files.
 
 ##<a name="placing-bo3s"></a>Placing the BO3s in your world
+Placing the BO3 in your world consists of two steps. First you place the object file in one of the BOB folders and then you add it to one of the [[BiomeConfigs]].
+
+There are two different BOB folders. One folder is the global folder; all your Terrain Control worlds can use the BO3. On Bukkit it's path is `plugins/TerrainControl/GlobalObjects` and on Forge it is  `mods/TerrainControl/GlobalObjects`. The other folder is the local folder; only the world in which you have placed the BO3 in can use it. The path is `plugins/TerrainControl/worlds/*worldname*/WorldObjects` for Bukkit and `mods/TerrainControl/worlds/*worldname*/WorldObjects` for Forge. If you plan to use the BO2 in multiple worlds, you can better place it in the global folder.
+
+After all the objects are placed in one of the folders you can add them to your world. There are several ways to spawn a BO2:
+
 In the BiomeConfigs, there are multiple ways to spawn a BO3. You can use the following resources:
 
 `Tree(...)`, `CustomObject(...)`, `CustomStructure(...)` and `Sapling(...)`
