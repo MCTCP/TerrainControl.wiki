@@ -2,16 +2,18 @@
 
 ## Jump to
 
-* [Biome placement and climate](#biome-placement-and-climate)
-* [Terrain generator variables](#terrain-generator-variables)
-* [Biome visual settings](#biome-visual-settings)
-* [Sapling settings](#sapling-settings)
+* [Biome placement](#biome-placement)
+* [Biome height and volatility](#terrain-generator-variables)
+* [Blocks](#blocks)
+* [Water and ice](#water-and-ice)
+* [Visuals and weather](#biome-visual-settings)
 * [Resources queue](#resources-queue)
+* [Sapling settings](#sapling-settings)
 * [Custom objects](#custom-objects)
 * [Structures](#structures)
 * [Mob spawning](#mob-spawning)
 
-##<a name="biome-placement-and-climate"></a>Biome placement and climate
+##<span id="biome-placement">Biome placement</span>
 *[Back to top](#top)*
 
 `BiomeSize:4`
@@ -26,17 +28,21 @@
 
 > This is the internal (hexadecimal) color for this biome to be used in FromImage mode and on the biome map. [[Read More|Biome Placement#wiki-biome-color]]
 
-`BiomeRivers:true`
+`RiverBiome:River`
 
-> Set this to false to disable rivers flowing through this biome. [[Read More|Biome Placement#wiki-biome-rivers]]
+> Biome used as river in this biome. Leave this empty to disable rivers flowing through this biome. [[Read More|Biome Placement#wiki-river-biome]]
 
-`BiomeRivers:true`
+`ReplaceToBiomeName:`
 
-> ***New in [[2.4.5-dev|Version history#wiki-tc-2-4-5-dev]].*** Biome used as river in this biome. Leave this empty to disable rivers flowing through this biome. [[Read More|Biome Placement#wiki-river-biome]]
+> Replace this biome to specified after the terrain has generated. [[Read More|Biome Placement#wiki-replace-to-biome-name]]
+
+### Isle biomes only
 
 `IsleInBiome:`
 
 > Determines in which biome this biome will spawn as island. [[Read More|Biome Placement#wiki-isle-in-biome]]
+
+### Border biomes only
 
 `BiomeIsBorder:`
 
@@ -46,19 +52,7 @@
 
 > This setting determines next to which biome a **border biome** should not spawn. [[Read More|Biome Placement#wiki-not-border-near]]
 
-`BiomeTemperature:0.8`
-
-> Biome temperature from 0.0 to 1.0.
-
-`BiomeWetness:0.4`
-
-> Biome wetness from 0.0 to 1.0.
-
-`ReplaceToBiomeName:`
-
-> Replace this biome to specified after the terrain has generated. [[Read More|Biome Placement#wiki-replace-to-biome-name]]
-
-##<a name="terrain-generator-variables"></a>Terrain Generator Variables
+##<span id="terrain-generator-variables">Biome height and volatility</span>
 *[Back to top](#top)*
 
 `BiomeHeight:0.1`
@@ -101,58 +95,63 @@
 
 > List of custom height factor, 17 double entries, each entire control of about 7 blocks height from down. Positive entry - better chance of spawn blocks, negative - smaller. Used to surpress or force landmass on a certain height. You can for example make underground caves or floating islands with this. [[Read More|World Height#wiki-customheightcontrol]]
 
+##<span id="blocks">Blocks</span>
+*[Back to top](#top)*
+
 `SurfaceBlock:2`
 
-> Surface block id of the biome. Most biomes use grass (id=2) as surface block. See the [Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for the possible block ids.
+> Surface block id of the biome. Most biomes use grass (id=2) as surface block. Cannot be higher than 255. Cannot use block data. See the [Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for the possible block ids.
 
 `GroundBlock:3`
 
-> Ground block of the biome. Most biomes use dirt (id=3) as ground block.
-
-`UseWorldWaterLevel:true`
-
-> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** Set this to false to use the WaterLevelMax, WaterLevelMin, WaterBlock and IceBlock of this biome (see below). Set this to true to use the WaterLevelMax, WaterLevelMin, WaterBlock and IceBlock inside the [[WorldConfig]].
-
-`WaterLevelMax:64`
-
-`WaterLevelMin:0`
-
-> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** Set water level. Every empty block between these levels will be filled with the block from WaterBlock. Only works if UseWorldWaterLevel is set to false.
-
-`WaterBlock:9`
-
-> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** BlockId used as water in WaterLevel. Only works if UseWorldWaterLevel is set to false.
-
-`IceBlock:79`
-
-> ***New in [2.2.1](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-1-dev)*** BlockId used as ice. Only works if UseWorldWaterLevel is set to false.
+> Ground block of the biome. Most biomes use dirt (id=3) as ground block. Cannot be higher than 255. Cannot use block data.
 
 `ReplacedBlocks:None`
 
-> With this setting, you can replace some blocks. 
-> 1=57 will replace all stone (id=1) with diamond blocks (id=57).
-> 1=57(80-100) will replace all stone with diamond blocks, but only between layer 80 and 100. ***Are layers 80 and 100 included?***
-> You can combine multiple rules using a "," . For example, if I want to replace all grass (id=2) with mycelium (id=110) between layers 100 and 256 and replace all stone with diamond blocks, I would write 2=110(110-256),1=57
-
-> As of [[2.3.1-dev|Version history#wiki-tc-2-3-1-dev]] there is a new syntax: `(blockIdFrom,blockIdTo),(anotherBlockIdFrom,anotherBlockIdTo),(etc.)`. You can also use the advanced syntax:
-`(blockIdFrom,blockIdTo,blockDataTo,minHeight,maxHeight),(etc.)`. 
+> With this setting, you can replace some blocks. The syntax is `(blockFrom,blockTo),(anotherBlockFrom,anotherBlockTo),(etc.)`. You can also use the advanced syntax:
+`(blockIdFrom,blockIdTo:blockDataTo,minHeight,maxHeight),(etc.)`. 
 
 > Some examples:
 
 > `(1,57)` Replace all stone to diamond blocks.
 
-> `(1,57),(2,110,0,112,127)` Replace all stone (id=1) to diamonds blocks (id=57) and all grass (id=2) from layers 112 to 127 to mycelium (id=110).
+> `(1,57),(2,110,112,127)` Replace all stone (id=1) to diamonds blocks (id=57) and all grass (id=2) from layers 112 to 127 to mycelium (id=110).
 
-`disableNotchPonds:false`
-
-> ***Removed as of [2.2.3](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-3-dev). Use the SmallLake resource in the resource queue.*** Previously: set this to true to disable [this](http://www.minecraftwiki.net/wiki/Generated_Structures#Lakes) kind of lakes.
-
-##<a name="wiki-biome-visual-settings"></a>Biome visual settings
+##<span id="water-and-ice">Water and ice</span>
 *[Back to top](#top)*
 
-> Warning: these settings will only work for clients with the single player version of Terrain Control installed!
+`UseWorldWaterLevel:true`
 
-> These colors are hexadecimal colors. The first two digits are the red component (from 00 to ff), the third and fourth digit are the green component and the last two digits are the blue component. [Here](http://www.computerhope.com/htmcolor.htm) you could find a lot of possible values, but remember that you have to replace the # with 0x (so #7ba5ff is 0x7ba5ff). Most of these values are multipliers, so that the color you choose gets multiplied with the default color.
+> Set this to false to use the WaterLevelMax, WaterLevelMin, WaterBlock and IceBlock of this biome (see below). Set this to true to use the WaterLevelMax, WaterLevelMin, WaterBlock and IceBlock inside the [[WorldConfig]].
+
+`WaterLevelMax:64`
+
+`WaterLevelMin:0`
+
+> Set water level. Every empty block between these levels will be filled with the block from WaterBlock. Only works if UseWorldWaterLevel is set to false.
+
+`WaterBlock:9`
+
+> BlockId used as water in WaterLevel. Only works if UseWorldWaterLevel is set to false.
+
+`IceBlock:79`
+
+> BlockId used as ice. Only works if UseWorldWaterLevel is set to false.
+
+##<a name="wiki-biome-visual-settings"></a>Visuals and weather
+*[Back to top](#top)*
+
+> Warning: most of these settings will only work for clients with the single player version of Terrain Control installed!
+
+`BiomeTemperature:0.8`
+
+> Biome temperature from 0.0 to 1.0. Set it to (a value near) 0 to enable snow and ice. Players without the TC client mod will see snow on the ground but rain in the air.
+
+`BiomeWetness:0.4`
+
+> Biome wetness from 0.0 to 1.0. Set it to 0 to disable rain.
+
+> The following colors are hexadecimal colors. The first two digits are the red component (from 00 to ff), the third and fourth digit are the green component and the last two digits are the blue component. [Here](http://www.computerhope.com/htmcolor.htm) you could find a lot of possible values, but remember that you have to replace the # with 0x (so #7ba5ff is 0x7ba5ff). Most of these values are multipliers, so that the color you choose gets multiplied with the default color.
 
 `SkyColor:0x7ba5ff` 
 
@@ -168,7 +167,6 @@
 
 `GrassColorIsMultiplier:true`
 
-> ***New in [2.3.2-dev](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-3-2-dev)***
 > Whether the grass color is a multiplier.
 > If you set it to true, the color will be based on this value, the `BiomeTemperature` and the `BiomeWetness`.
 > This was the default behaviour before 2.3.2.
@@ -178,18 +176,7 @@
 
 `FoliageColorIsMultiplier:true`
 
-> Color for the oak leaves. Works just like `GrassColor` and `GrassColorIsMultiplier`. `GrassColorIsMultiplier` was added in 2.3.2-dev. Doesn't affect birch, jungle and pine leaves.
-
-##<a name="sapling-settings"></a>Sapling settings
-> ***New in [[2.3.1-dev|Version history#wiki-tc-2-3-1-dev]]***. This setting is the place of the Sapling resource. Because it isn't a resource that affects the initial generation, it has been placed apart from other resources in the Resources queue (see below). However, the syntax of the Sapling resource is almost identical to the syntax of the [[Tree resource|Resources queue#wiki-tree]]. Only the first argument is different: instead of being the frequency it is the SaplingType. The SaplingType can be ALL, 0 (oak), 1 (redwood), 2 (birch) or 3 (jungle).
-
-`Sapling(SaplingType,Tree,TreeChance[,AnotherTree,AnotherTreeChance[,...]])`
-
-> Example: 
-
->`Sapling(2,Forest,50,MyCustomBirch,100)`
-
-> Only affects birch saplings. 50% chance to spawn a normal birch tree, 50% chance to spawn the BO2 MyCustomBirch.
+> Color for the oak leaves. Works just like `GrassColor` and `GrassColorIsMultiplier`. Doesn't affect birch, jungle and pine leaves.
 
 ##<a name="resources-queue"></a>Resources queue
 *[Back to top](#top)*
@@ -216,6 +203,19 @@
 As of [[2.4.5-dev|Version history#wiki-tc-2-4-5-dev]], Vein has been added:
 
     Vein(Block[.Data],MinRadius,MaxRadius,Rarity,OreSize,OreFrequency,OreRarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,..])
+
+##<a name="sapling-settings"></a>Sapling settings
+*[Back to top](#top)*
+
+> This is the place of the Sapling resource. Because it isn't a resource that affects the initial generation, it has been placed apart from other resources in the Resources queue (see above). However, the syntax of the Sapling resource is almost identical to the syntax of the [[Tree resource|Resources queue#wiki-tree]]. Only the first argument is different: instead of being the frequency it is the SaplingType. The SaplingType can be ALL, 0 (oak), 1 (redwood), 2 (birch) or 3 (jungle).
+
+`Sapling(SaplingType,Tree,TreeChance[,AnotherTree,AnotherTreeChance[,...]])`
+
+> Example: 
+
+>`Sapling(2,Forest,50,MyCustomBirch,100)`
+
+> Only affects birch saplings. 50% chance to spawn a normal birch tree, 50% chance to spawn the BO2 MyCustomBirch.
 
 ##<a name="custom-objects"></a>Custom objects
 *[Back to top](#top)*
