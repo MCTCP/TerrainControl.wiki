@@ -7,7 +7,10 @@
 * [Settings for BiomeMode:Normal](#biome-generator-variables)
 * [Settings for BiomeMode:FromImage](#biome-image-generator-variables)
 * [Terrain generator variables](#terrain-generator-variables)
-* [Map objects](#map-objects)
+* [Strongholds](#strongholds)
+* [Villages](#villages)
+* [Rare buildings](#rare-buildings)
+* [Other structures](#other-structures)
 * [World visual settings](#world-visual-settings)
 * [Cave variables](#cave-variables)
 * [Canyon variables](#canyon-variables)
@@ -85,6 +88,26 @@
 
 > Max biome rarity from 1 to infinity. By default this is 100, but you can raise it for fine-grained control, or to create biomes with a chance of occurring smaller than 1/100.
 
+### Biome lists
+
+`NormalBiomes:Desert,Forest,Extreme Hills,Swampland,Plains,Taiga,Jungle`
+
+> The biomes used in the normal biome algorithm. Biome name is case sensitive and whitespace sensitive. Don't type a space after the comma.
+
+`IceBiomes:Ice Plains`
+
+> The biomes used in the ice biome algorithm. The name is a little misleading: adding biomes to this section won't make them frozen, the `BiomeTemperature` settings in the [[BiomeConfigs]] can do that instead. Biome name is case sensitive.
+
+`IsleBiomes:MushroomIsland,Ice Mountains,DesertHills,ForestHills,TaigaHills,River,JungleHills`
+
+> Biomes which used as isles. Biome name is case sensitive. Inside the biome config of the biome you can decide in which biome this isle should spawn. Please note that the Hills-biomes are actually 'islands' inside a biome. [Jeb_](/jebox) has done this in Minecraft 1.1 to make the terrain generator more interesting: players were complaining that the biomes were too flat.
+
+`BorderBiomes:MushroomIslandShore,Beach,Extreme Hills Edge`
+
+> Biomes that are used as borders. Biome name is case sensitive. In the biome config of the biome you can specify next to which biome this border should spawn. You can also set there next to which biome this border should **not** spawn.
+
+### Landmass settings (for NormalBiomes)
+
 `LandRarity:97`
 
 > Land rarity from 100 to 1. Higher numbers give more land. Values are quite sensitive, look at the image. Set it to 100 to completely disable oceans.
@@ -103,6 +126,8 @@
 
 > ![Comparing...](http://i.imgur.com/lQXiJ.png)
 
+### Ice area settings (for IceBiomes)
+
 `IceRarity:90`
 
 > Ice areas rarity from 100 to 1. This setting controls the rarity of the `IceBiomes`. It doesn't control the `NormalBiomes` that have a low temperature, like Taiga in the default settings. Comparing `IceRarity:90` with `IceRarity:97` gives this result:
@@ -119,6 +144,8 @@
 
 > Make the oceans near an `IceBiome` frozen. By default, Taiga is added as a `NormalBiome` (not an `IceBiome`!), so oceans near taigas are not frozen, even if you set this to true.
 
+### River settings
+
 `RiverRarity:4`
 
 > River rarity. Must be from 0 to `GenerationDepth`.
@@ -132,22 +159,6 @@
 `RiversEnabled:true`
 
 > Enable or disable rivers. If you just want rivers in some biomes, set this to true and disable the rivers in the [[BiomeConfigs]] instead.
-
-`NormalBiomes:Desert,Forest,Extreme Hills,Swampland,Plains,Taiga,Jungle`
-
-> The biomes used in the normal biome algorithm. Biome name is case sensitive and whitespace sensitive. Don't type a space after the comma.
-
-`IceBiomes:Ice Plains`
-
-> The biomes used in the ice biome algorithm. The name is a little misleading: adding biomes to this section won't make them frozen, the `BiomeTemperature` settings in the [[BiomeConfigs]] can do that instead. Biome name is case sensitive.
-
-`IsleBiomes:MushroomIsland,Ice Mountains,DesertHills,ForestHills,TaigaHills,River,JungleHills`
-
-> Biomes which used as isles. Biome name is case sensitive. Inside the biome config of the biome you can decide in which biome this isle should spawn. Please note that the Hills-biomes are actually 'islands' inside a biome. [Jeb_](/jebox) has done this in Minecraft 1.1 to make the terrain generator more interesting: players were complaining that the biomes were too flat.
-
-`BorderBiomes:MushroomIslandShore,Beach,Extreme Hills Edge`
-
-> Biomes that are used as borders. Biome name is case sensitive. In the biome config of the biome you can specify next to which biome this border should spawn. You can also set there next to which biome this border should **not** spawn.
 
 ##<span id="biome-image-generator-variables">Settings for BiomeMode:FromImage</span>
 *[Back to top](#top)*
@@ -237,7 +248,7 @@
 
 > Block id used as bedrock. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for possible values.
 
-##<a name="map-objects"></a>Map Objects
+##<span id="strongholds">Strongholds</span>
 *[Back to top](#top)*
 
 > Generate-structures in the server.properties file is ignored by Terrain Control. Use these settings instead.
@@ -254,9 +265,12 @@
 
 `StrongholdSpread:3`
 
+##<span id="villages">Villages</span>
+*[Back to top](#top)*
+
 `VillagesEnabled:true`
 
-> Whether the villages are enabled for the world.
+> Whether the villages are enabled for the world. `generate-structures` in the server.properties file is ignored.
 
 `VillageSize:0`
 
@@ -266,9 +280,14 @@
 
 > The minimum distance between the village centers in chunks. Minimum value is 9.
 
+##<span id="rare-buildings">Rare buildings</span>
+*[Back to top](#top)*
+
+> Rare buildings are either desert pyramids, jungle temples or swamp huts. Which type of rare building will spawn can be changed in the [[BiomeConfigs]].
+
 `RareBuildingsEnabled:true`
 
-> Whether the rare buildings are enabled. Rare buildings are either desert pyramids, jungle temples or swamp huts.
+> Whether the rare buildings are enabled. `generate-structures` in the server.properties file is ignored.
 
 `MinimumDistanceBetweenRareBuildings:`
 
@@ -278,13 +297,16 @@
 
 > The maximum distance between rare buildings in chunks.
 
+##<span id="other-structures">Other structures</span>
+*[Back to top](#top)*
+
 `MineshaftsEnabled:true`
 
-> Whether the underground abandoned mineshafts are enabled.
+> Whether the underground abandoned mineshafts are enabled. `generate-structures` in the server.properties file is ignored.
 
 `NetherFortressesEnabled:false`
 
-> Whether the Nether fortresses are enabled. Can spawn even in the overworld if this is set to true.
+> Whether the Nether fortresses are enabled. Can spawn even in the overworld if this is set to true. `generate-structures` in the server.properties file is ignored.
 
 ##<a name="world-visual-settings"></a>World visual settings
 *[Back to top](#top)*
@@ -345,7 +367,7 @@
 ##<a name="canyon-variables"></a>Canyon Variables
 *[Back to top](#top)*
 
-> Use this variables to control the spawning of the canyons/ravines.
+> What the plugin calls "canyons" are actually ravines. You can find the settings for them here. They haven't really been investigated yet. Feel free to add more information.
 
 `canyonRarity:2`
 
