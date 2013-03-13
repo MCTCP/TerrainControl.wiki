@@ -37,7 +37,7 @@
         2.4.7 for Bukkit and Forge 1.4.7
       </a>
       <h4>Dev version</h4>
-      <em>None at the moment.</em>
+      <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/#p1">See here. Forge version is updated for 1.5</a>
     </td>
   </tr>
   <tr valign="top">
