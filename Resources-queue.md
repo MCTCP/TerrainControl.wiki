@@ -1,4 +1,4 @@
-<a name="wiki-top"></a>In each [[BiomeConfig|BiomeConfigs]] you will find the resources queue. Here all the things that populate your biomes can be added, removed or modified.
+<a name="wiki-top"></a>In each [[BiomeConfig|BiomeConfigs]] you will find the resources queue. Here most of the things that populate your biomes can be added, removed or modified.
 
 ##Jump to
 
@@ -99,7 +99,7 @@ Generates those circles at the bottom of water lakes.
 
 `CustomObject(Object[,AnotherObject,...])`
 
-Spawns all custom objects in the list. You can use the keywords [[UseBiome|BO2 Objects#wiki-usebiome]] and [[UseWorld|BO2 Objects#wiki-useworld]].
+Spawns all custom objects in the list. You can use the keywords [[UseBiome|BO3 Objects#wiki-keywords]] and [[UseWorld|BO3 Objects#wiki-keywords]].
 
 Note: before Terrain Control 2.3 the syntax was simply `CustomObject()`. It spawned one of the objects that was in the `BOBPlugins` folder, the predecessor of the `WorldObjects` folder. Terrain Control 2.3  will automatically replace `CustomObject()` with `CustomObject(UseWorld)`, which does exactly the same as the old `CustomObject()` did.
 
@@ -110,15 +110,13 @@ Note<sup>2</sup>: it won't spawn the branches of the object. Use the [CustomStru
 
 `CustomStructure([Object,Chance[,AnotherObject,Chance[,...]]])`
 
-***Only available in the dev versions.***
-
 This resource does two things. First of all, it starts a BO3 structure in the current chunk based on the arguments given. It doesn't accept BO3s which don't have branches attached to them. It also doesn't accept keywords like `UseWorld`.
 
 It will also finish existing structures from other chunks. It will ignore it's own settings here, it will just look if there are any unfinished structures nearby. (Keep in mind that a chunk nearby may have another biome with another `CustomStructure(...)`.) An empty `CustomStructure()` will just finish structures from nearby chunks.
 
 `CustomStructure` uses more resources that `CustomObject` or `Tree`, because the objects it spawns are usually much more complex and because it has to search nearby chunks for unfinished structures.
 
-It searches in a square with 5-chunk radius around the current chunk. This means that structures can be up to 11x11 (5+1+5x5+1+5) chunks large, which makes structures have a maximum size of 176x256x176 blocks.
+It searches in a square with 5-chunk radius around the current chunk. This means that structures can be up to 11x11 (`(5+1+5) x (5+1+5)`) chunks large, which makes structures have a maximum size of 176x256x176 blocks.
 
 ##<a name="tree"></a>Tree
 *[Back to top](#top)*
@@ -129,9 +127,9 @@ Generates a tree. Possible TreeTypes are Tree (the standard Minecraft tree), Big
 
 `Tree(10,Forest,20,BigTree,10,Tree,100)` means that Terrain Control tries to generate ten trees in a chunk. It first tries to generate a birch tree with a 20% chance. If it fails to generate a birch tree it tries to generate a BigTree with a 10% chance. If that also fails, it tries to generate a normal tree with a 100% chance.  
 
-Please note that a 100% chance does not guarantee a tree generates, there still needs to be enough space. There are never 10 trees in a chunk, simply because there isn't enough space for that.
+Please note that a 100% chance does not guarantee a tree generates, there still needs to be enough space. There are never 10 trees in a chunk, simply because there isn't enough space for that. However, `Tree(50,Tree,100)` will cause more trees to spawn than `Tree(8,Tree,100)`, simply because Terrain Control tries more spots out to place a tree.
 
-See the [[BO2 objects]] page for more information about keywords like `UseWorld` and a syntax to override BO2 settings.
+See the [[BO3 objects]] page for more information about keywords like `UseWorld` and a syntax to override BO2/BO3 settings.
 
 Note: before Terrain Control 2.3 you couldn't use custom object names in the Tree resource.
 
@@ -195,8 +193,6 @@ This generates vines against hills, trees and inside caves. Most vines on the Ju
 ##<a name="vein"></a>Vein
 *[Back to top](#top)*
 
-***Only available in the dev versions.***
-
 `Vein(Block[:BlockData],MinRadius,MaxRadius,Rarity,OreSize,OreFrequency,OreRarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,..])`
 
 Generates a large area where ores of a certain kind will be more common.
@@ -211,10 +207,8 @@ Block[.Data], OreSize, OreFrequency, OreRarity, MinAltitude, MaxAltitude and Blo
 
 ##<span id="well">Well</span>
 *[Back to top](#top)*
-
-***Only available in the dev versions.***
     Well(SandStoneBlock[:BlockData],SlabBlock[:BlockData],WaterBlock[:BlockData],Frequency,Rarity,MinAltitude,MaxAltitude,SourceBlock[,AnotherSourceBlock[,...]])
 
 Generates a well. Used to generate the desert wells in the default settings. The block types are not validated: `SandStoneBlock` can also be, for example, wood.
 
-On each place attempt the resource picks a random x, y and z position and scans down until it finds a block. If the block type is one of the `SourceBlocks` the well will be placed.
+On each place attempt the resource picks a random x, y and z position and scans down until it finds a block. If the block type is one of the `SourceBlocks` the well will be placed. This means that wells can generate underground.
