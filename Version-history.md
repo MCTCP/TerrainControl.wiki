@@ -7,7 +7,7 @@
 * [Biome Mod](#bm)
 
 ## Stable builds
-[2.5.9 for MC 1.5.1](#tc-2-4-9) - [2.4.8 for MC 1.5.0](#tc-2-4-8) - [2.4.7 for MC 1.4.7](#tc-2-4-7) - [2.3.7 for MC 1.4.7](#tc-2-3-7) - [2.3.6 for MC 1.4.6](#tc-2-3-6) - [2.3.4 for MC 1.4.5](#tc-2-3-4) - [2.2.4 for MC 1.3.1](#tc-2-2-4) - [2.1.8 for MC 1.2.5](#tc-2-1-8)
+[2.4.9 for MC 1.5.1](#tc-2-4-9) - [2.4.8 for MC 1.5.0](#tc-2-4-8) - [2.4.7 for MC 1.4.7](#tc-2-4-7) - [2.3.7 for MC 1.4.7](#tc-2-3-7) - [2.3.6 for MC 1.4.6](#tc-2-3-6) - [2.3.4 for MC 1.4.5](#tc-2-3-4) - [2.2.4 for MC 1.3.1](#tc-2-2-4) - [2.1.8 for MC 1.2.5](#tc-2-1-8)
 
 ##<a name="wiki-tc"></a>Terrain Control
 *[Back to top](#top)*
