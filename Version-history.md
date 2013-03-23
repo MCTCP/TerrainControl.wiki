@@ -17,8 +17,9 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 ###<span id="tc-2-4-9">2.4.9 for Minecraft 1.5.1</span>
 * Updated to Minecraft 1.5.1.
 * Fixed BO3s not placing tile entities.
+* •Fixed crash bug with NBT files that had tags in the root of the file.
 
-[Download for Bukkit and Forge](http://dev.bukkit.org/server-mods/terrain-control/files/19-terrain-control-v2-4-9/)
+[Download for Bukkit and Forge](http://dev.bukkit.org/server-mods/terrain-control/files/20-terrain-control-v2-4-9/)
 
 ###<span id="tc-2-4-8">2.4.8 for Minecraft 1.5.0</span>
 * Updated to Minecraft 1.5.
