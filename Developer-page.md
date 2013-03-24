@@ -17,7 +17,7 @@ public String getBiomeName(Location location)
             return biomeName;
         }
     }
-    return location.getWorld().getBiome(location.getBlockX(), location.getBlockZ()).toString());
+    return location.getWorld().getBiome(location.getBlockX(), location.getBlockZ()).toString();
 }
 ```
 
