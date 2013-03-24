@@ -1,4 +1,4 @@
-This page is made for plugin developers. It explains how to compile Terrain Control.
+This page is made for plugin developers. It explains how to compile Terrain Control, as well as how to make plugins that work with custom biomes.
 
 ##<a name="api"></a>The Terrain Control interface
 ###<a name="biome-lookups"></a>Biome lookups
@@ -60,12 +60,12 @@ Here's a small Windows .bat file to automate the copying and recompiling process
     @echo off
     cd mcp
     rmdir "src\minecraft\com" /S /Q
-    xcopy "C:\Users\Rutger\Documents\GitHub\TerrainControl\common\src" "src\minecraft" /E /I /Q
-    xcopy "C:\Users\Rutger\Documents\GitHub\TerrainControl\forge\src" "src\minecraft" /E /I /Q
+    xcopy "C:\Users\Rutger\Documents\GitHub\TerrainControl\common\src" "src\minecraft" /E /I /Q /Y
+    xcopy "C:\Users\Rutger\Documents\GitHub\TerrainControl\forge\src" "src\minecraft" /E /I /Q /Y
     runtime\bin\python\python_mcp runtime\recompile.py %*
     runtime\bin\python\python_mcp runtime\reobfuscate.py %*
-
-Note: this script hasn't been updated for the mcmod.info file and the logo yet, so for now you'll need to manually add them to the root of the JAR/ZIP file.
+    copy "src\minecraft\mcmod.info" "reobf\minecraft\mcmod.info" /Y
+    copy "src\minecraft\tclogo.png" "reobf\minecraft\tclogo.png" /Y
 
 ##<span id="formatting">Code formatting</span>
 Try to follow these guidelines. Only important if you want to send your code back to us.
