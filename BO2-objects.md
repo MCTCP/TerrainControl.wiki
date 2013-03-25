@@ -35,11 +35,11 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 
 `spawnDarkness=True`
 
-> A flag if this object can spawn in total darkness. <font color="#ccc">This includes skylight, so if you set this to false, this BO2 won't spawn if an area is generated at night. ([source](http://dev.bukkit.org/server-mods/terrain-control/forum/41851-entire-regions-no-bo2-generation/#p2))</font> *Is that still the case?*
+> A flag if this object can spawn in total darkness. <font color="#ccc">This includes skylight, so if you set this to false, this BO2 won't spawn if an area is generated at night. ([source](http://dev.bukkit.org/server-mods/terrain-control/forum/41851-entire-regions-no-bo2-generation/#p2))</font> *Is that still the case?* *Yes, confirmed in TC 2.4.8*
 
 `spawnWater=False`
 
-> A flag if this object can spawn under water. Note if the object is tall enough, it might portrude from the water.
+> A flag if this object can spawn under water. Note if the object is tall enough, it might protrude from the water.
 
 `spawnLava=False`
 
