@@ -207,8 +207,9 @@ Block[.Data], OreSize, OreFrequency, OreRarity, MinAltitude, MaxAltitude and Blo
 
 ##<span id="well">Well</span>
 *[Back to top](#top)*
-    Well(SandStoneBlock[:BlockData],SlabBlock[:BlockData],WaterBlock[:BlockData],Frequency,Rarity,MinAltitude,MaxAltitude,SourceBlock[,AnotherSourceBlock[,...]])
 
-Generates a well. Used to generate the desert wells in the default settings. The block types are not validated: `SandStoneBlock` can also be, for example, wood.
+`Well(SandStoneBlock[:Data],SlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2[,...]])`
+
+Generates a well. Used to generate the desert wells in the default settings. You can use any block for the well, not just sandstone and water, but also for example netherbrick and lava.
 
 On each place attempt the resource picks a random x, y and z position and scans down until it finds a block. If the block type is one of the `SourceBlocks` the well will be placed. This means that wells can generate underground.
