@@ -1,1 +1,0 @@
-***Use [this](http://dev.bukkit.org/server-mods/terrain-control/forum/38018-cave-variables-explained/) tutorial by thedeadlytao for now***
