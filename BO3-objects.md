@@ -1,4 +1,4 @@
-BO3 objects (also called custom objects or biome objects (BOBs) version 3) are the successor of the [[BO2 objects]]. It are objects consisting of blocks that can spawn in your biomes. Using the branch system, other objects can be attached to them, forming large structures. However, *they can only be found in the dev builds*.
+BO3 objects (also called custom biome objects (BOBs) version 3) are the successor of the [[BO2 objects]]. It are objects consisting of blocks that can spawn in your biomes. They can represent trees, ores, dungeons and many more things. Unlike BO2s, they support NBT data (for items in chests and mobs in spawners) and random blocks. Using the branch system, other objects, including BO2s, can be attached to them, forming large structures.
 
 ##<a name="getting-bo3s"></a>Getting BO3s
 Although BO3s are quite new, there are already multiple tools to create BO3s.
