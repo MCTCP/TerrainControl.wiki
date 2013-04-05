@@ -45,17 +45,16 @@
       <h3>Tutorials</h3>
       <ul>
         <!-- Start -->
-        <li><a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation guide</a></li>
+        <li><a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation guide</a> - <em>Beginners</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a></li>
 
         <!-- Beginner -->
-        <li><a href="/Wickth/TerrainControl/wiki/Beginners'-tutorial-without-the-UI">Beginners' tutorial without the User Interface</a> - <em>Beginners</em></li>
-        <li><a href="/Wickth/TerrainControl/wiki/Beginners'-tutorial-with-the-UI" class="internal absent">Beginners' tutorial with the User Interface</a> - <em>Beginners</em></li>
+        <li><a href="/Wickth/TerrainControl/wiki/Beginners'-tutorial-without-the-UI">Beginners' tutorial</a> - <em>Beginners</em></li>
 
         <!-- Intermediate -->
         <li><a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image">How to create a world from an image</a> - <em>Intermediate</em></li>
-        <li><a href="/Wickth/TerrainControl/wiki/Basic-world-customization" class="internal absent">Basic world customization</a> - <em>Intermediate</em></li>
-        <li><a href="/Wickth/TerrainControl/wiki/Basic-biomes-creation-customization">Basic biomes creation/customization</a> - <em>Intermediate</em></li>
+        <li><a href="/Wickth/TerrainControl/wiki/Basic-world-customization">Basic world customization</a> - <em>Intermediate</em></li>
+        <li><a href="/Wickth/TerrainControl/wiki/Basic-biomes-customization">Basic biomes customization</a> - <em>Intermediate</em></li>
 
          <!-- Advanced -->
          <li><a href="/Wickth/TerrainControl/wiki/Advanced-world-customization" class="internal absent">Advanced world customization</a> - <em>Advanced</em></li>
