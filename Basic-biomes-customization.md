@@ -1,6 +1,6 @@
 This page focuses on the basics of creating and editing biomes including changing ground and water blocks, ore generation, tree/plant spawning and creating hills/pits.  For info on the `ReplacedBlocks` feature, using `CustomHeightControl` and more difficult features like waterfalls see Advance Biomes Customization (Under Construction).
 
-Biome editing may be broken into four main parts: biome placement, terrain shape, biome population and appearance. For information on placement see the <a href="https://github.com/Wickth/TerrainControl/wiki/Biome-Placement">biome placement</a> page.
+Biome editing may be broken into four main parts: biome placement, terrain shape, biome population and appearance. For information on biome placement see [[this tutorial|Basic world customization]].
 
 ## Terrain shape
 The basic shape of the terrain is affected by a lt of variables. You can change the height, how hilly it is and up to what level air blocks should be filled with water blocks. The shape of the terrain is forming during the first pass of terrain generation, just after the biomes have been calculated.
@@ -41,4 +41,6 @@ During the second pass of terrain generation the biomes are populated with resou
 You can find all resources in the [[Resources queue]].
 
 ## Appearance
-After the terrain has generated, there are still some things you might want to change. You can edit the colors and weather of the biome. Sadly, the vanilla singleplayer client will ignore all of those settings. It will display custom biomes with the colors and weather of the plains biome. Players will need to install the Forge version of Terrain Control.
+There are things that haven't got anything to do with terrain generation, but that you still want to change. For exampe, uou can edit the colors and weather of the biome. Sadly, the vanilla singleplayer client will ignore all those settings. It will also display custom (non-vanilla) biomes with the colors and weather of the plains biome. Players will need to install the Forge version of Terrain Control to fix this.
+
+These settings, along with a description, can be found [[here|BiomeConfigs#wiki-biome-visual-settings]].
