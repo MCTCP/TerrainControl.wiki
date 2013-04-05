@@ -44,11 +44,9 @@
     <td>
       <h3>Tutorials</h3>
       <ul>
-        <!-- Start -->
+        <!-- Beginner -->
         <li><a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation guide</a> - <em>Beginners</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a></li>
-
-        <!-- Beginner -->
         <li><a href="/Wickth/TerrainControl/wiki/Beginners'-tutorial-without-the-UI">Beginners' tutorial</a> - <em>Beginners</em></li>
 
         <!-- Intermediate -->
