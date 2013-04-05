@@ -39,7 +39,7 @@ Sometimes you just need to change one thing of the generator (add a BO2 for exam
 
 Instead, you should set `BiomeMode` to `Default` and `TerrainMode` to `Normal`. If you don't change the [[BiomeConfigs]] the terrain settings will already look almost like vanilla. Biome placement is even with the default settings different from vanilla, but because `BiomeMode` is set to `Default` the terrain generator will use the biomes of vanilla.
 
-There is just one little difference that remains: Terrain Control's default water level is one block higher. 
+On **Terrain Control 2.3 and older** there is just one little difference that remains: Terrain Control's default water level is one block higher. 
 
 ![Image of the water level difference](http://i.imgur.com/1VjHRl.png)
 
