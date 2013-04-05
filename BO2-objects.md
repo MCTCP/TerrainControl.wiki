@@ -1,9 +1,9 @@
-**This page is about the BO2 objects in Terrain Control 2.3. The old page about the BO2s in Terrain Control 2.2 (and 2.1) can be found [[here|BO2 objects in 2.2]]. See [[here|BO3 Objects]] for the BO3 objects.**
+BO2 objects (also called BO2 plugins or BOBs v2) used to be one of the most powerful features of Terrain Control. They were custom objects that can be added to your world.
 
-BO2 objects (also called BO2 plugins or BOBs v2) are one of the most powerful features of Terrain Control. They are custom objects that can be added to your world. That could be anything (if it is not too large), like custom trees, bushes, buildings, ruins, ponds, etc.
+As of Terrain Control 2.4 they have been superseded by the [[BO3 objects]], which have much more features and an easier to understand configuration file. However, there are no plans at the moment to drop BO2 support, so feel free to use them.
 
 ## Getting BO2s
-You can create BO2 objects using one of the following tools:
+You can still create BO2 objects using one of the following tools:
 
 * [Better BOB](http://faskerstudio.com/minecraft/BBOB/) - an application that builds 3D objects for minecraft in 2D layer by layer. Can also import schematic files. Windows-only.
 * [[s2b by MassiveCraft]] - schematic to bo2 converter. Can convert a lot of schematic files at once. Requires Ruby.
@@ -23,7 +23,7 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 
 `version=2.0`
 
-> The version of the BOB object. Currently we are at version 2.0, that's why the file extension is .bo2. Don't change this!
+> The version of the BOB object. BO2s always use 2.0.
 
 `spawnOnBlockType=2`
 
