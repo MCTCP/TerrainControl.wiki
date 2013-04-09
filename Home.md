@@ -33,8 +33,8 @@
       <a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation instructions</a><br />
       <a href="/Wickth/TerrainControl/wiki/Version-history">Version history</a>
       <h4>Stable version</h4>
-      <a href="http://dev.bukkit.org/server-mods/terrain-control/files/20-terrain-control-v2-4-9/">
-        2.4.9 for Bukkit and Forge 1.5.1
+      <a href="http://dev.bukkit.org/server-mods/terrain-control/files/21-terrain-control-v2-4-10/">
+        2.4.10 for Bukkit and Forge 1.5.1
       </a>
       <h4>Dev version</h4>
       <em>None at the moment.</em>
