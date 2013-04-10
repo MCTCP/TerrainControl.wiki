@@ -179,6 +179,8 @@ The syntax is:
 
 ObjectName is the name of another object. It doesn't have to be a BO3 object, it can also be a BO2 object.
 
-ObjectRotation is the rotation in which the object will spawn - NORTH, SOUTH, EAST or WEST (assuming that the current BO3 structure is spawning with the rotation set to NORTH; Terrain Control will automatically adjust this as needed). The `RotateRandomly` setting of the object is ignored.
+ObjectRotation is the rotation in which the object will spawn - NORTH, SOUTH, EAST or WEST. This is relative to the object it is attached to. The `RotateRandomly` setting of the branch is ignored.
 
-The y-coordinate won't do anything if the `SpawnHeight` of the object that started the structure is set to `highestBlock` or `highestSolidBlock`. Instead, the branch will spawn on the highest (solid) block.
+The y-coordinate won't do anything if the `SpawnHeight` of the object that started the structure is set to `highestBlock` or `highestSolidBlock`. Instead, all branches will spawn on the highest (solid) block.
+
+Any object that can have branches won't execute it's spawn checks (BlockCheck, LightCheck, etc.). This had to be done because of technical restrictions ([see here](http://dev.bukkit.org/server-mods/terrain-control/forum/51193-strange-behavior-with-bo3-branching/?post=10)).
