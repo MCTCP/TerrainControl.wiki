@@ -1,4 +1,4 @@
-<a name="wiki-top"></a>The *WorldConfig.ini* is the main settings file used by the TerrainControl plugin. It controls most of the biome placement, cave and canyon distribution, structure spawning and some other settings. Settings that are biome specific can be found in the [[BiomeConfigs]]. On the following page the settings of this file will each be explained in detail.
+<span id="top"></span>The *WorldConfig.ini* is the main settings file used by the TerrainControl plugin. It controls most of the biome placement, cave and canyon distribution, structure spawning and some other settings. Settings that are biome specific can be found in the [[BiomeConfigs]]. On the following page the settings of this file will each be explained in detail.
 
 ##Jump to
 
@@ -246,7 +246,23 @@
 
 `BedrockobBlock:7`
 
-> Block id used as bedrock. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for possible values.
+> Block id used as bedrock. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for possible values. 
+
+`ResourcesSeed:`
+
+> Allows you to use another seed for the resources than the world seed, so that the resources are generated in a different place.
+
+> This can be useful if you are frequently regenerating areas (mining areas, minigames): just change the `ResourcesSeed` and the ores, trees and structures will have a new position. Players won't be able anymore to write down the coordinates of where ores will regenerate.
+
+<s>`objectSpawnRatio:1`</s>
+
+> ***Deprecated.*** Forces the [[UseWorld keyword|BO3 objects#wiki-keywords]] to try harder to spawn an object. This setting is a relic from the old custom object spawn system. Don't use this. You won't need it. It doesn't even appear in new configs, but you can still manually add it.
+
+> If you are really curious to what this setting did, read on. Prior to Terrain Control 2.3 there was a very strange spawn system. The resource `Tree(...)` couldn't spawn custom objects, `CustomStructure(...)` and `Sapling(...)` didn't exist yet. The only way to spawn custom objects was by writing down `CustomObject()`. That resource didn't accept any parameters. For each chunk, it picked one BO2 from the `BOBPlugins` folder (the old `WorldObjects` folder). The BO2 failed to spawn if, for example, the biome in the chunk didn't match the `spawnInBiome` setting. The `CustomObject()` resource would try `objectSpawnRatio` times to spawn an object before giving up.
+
+> This means that if you had a lot of biomes, Terrain Control would pick an object that cannot spawn in the biome in the chunk very frequently. This also means that if you add a BO2 to the `BOBPlugins` folder that spawns in just a few biomes, all other biomes would have less BO2s. In both cases the solution was to give `objectSpawnRatio` a higher value.
+
+> Nowadays, you can make a list of objects to spawn in each [[BiomeConfig]]. The keyword [[UseWorld|BO3 objects#wiki-keywords]] has been added to mimic the old behaviour. It is recommend however to use `UseWorldAll` which processes each object in the `WorldObjects` folder individually. As long as `objectSpawnRatio` is kept at 1, `UseWorld` essentially functions as "pick one object from the `WorldObjects` folder and try to spawn it".
 
 ##<span id="strongholds">Strongholds</span>
 *[Back to top](#top)*
@@ -263,7 +279,11 @@
 
 `StrongholdDistance:32.0`
 
+> Seems to be the distance in chunks between strongholds.
+
 `StrongholdSpread:3`
+
+> Unknown. Sorry.
 
 ##<span id="villages">Villages</span>
 *[Back to top](#top)*
