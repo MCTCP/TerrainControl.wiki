@@ -37,7 +37,7 @@
         2.4.10 for Bukkit and Forge 1.5.1
       </a>
       <h4>Dev version</h4>
-      <em>None at the moment.</em>
+      <a href="https://dl.dropboxusercontent.com/u/23288978/terraincontrol/TerrainControl.jar">Fix for MCPC+ 1.5.1</a><br /><em>Launch as Bukkit plugin</em>
     </td>
   </tr>
   <tr valign="top">
