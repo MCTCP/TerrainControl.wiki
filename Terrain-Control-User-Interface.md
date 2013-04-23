@@ -1,9 +1,5 @@
-***
-
-## Currently this Tool is WORK IN PROGRESS. 
-
-***
-
+## Important notice
+Sadly, this User Interface (UI) is **outdated**. You can still use it to create maps, but you'll also need an old version of Terrain Control (2.2.4) and an old version of Minecraft (1.3.1). Maps exported by it still work fine on the modern versions of Terrain Control. The UI cannot properly load modern Terrain Control configs.
 
 ## So, what is this so called TerrainControl UI?
 
