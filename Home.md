@@ -4,26 +4,20 @@
   </tr>
   <tr valign="top">
     <td>
-      Terrain Control grants you ultimate control over your Minecraft world's terrain and the objects which
-      populate it, from diamond-crusted depths to snow-capped mountains. It is a fork of R-T-B's <a 
-      href="http://www.minecraftforum.net/topic/313991-phoenixterrainmod/">PhoenixTerrainMod</a>, which 
-      itself is a successor to Bucyruss' <a href="http://www.minecraftforum.net/topic/71565-biomemod/">
-      BiomeTerrainMod</a>.
-      Terrain Control is maintained by <a href="http://dev.bukkit.org/profiles/Khoorn/">Khoorn</a> (known 
-      as <a href="https://github.com/Wickth">Wickth</a> on GitHub).
-
-      With Terrain Control, you can:
+      Terrain Control is an advanced world generator. Through various configuration files it gives the user control over almost every aspect of Minecraft terrain generation, with no knowledge of Java required. It can be used on Bukkit or Forge servers and on singleplayer with Forge. Terrain Control is the successor to the old <a href="http://www.minecraftforum.net/topic/313991-phoenixterrainmod/">PhoenixTerrainMod</a>, which was based on the popular <a href="http://www.minecraftforum.net/topic/71565-biomemod/">BiomeTerrainMod</a>. Terrain Control is maintained by <a href="http://dev.bukkit.org/profiles/Khoorn/">Khoorn</a> (known as <a href="/Wickth">Wickth</a> on GitHub).
 
       <ul>
-        <li>Adjust the ratio of land to ocean and the size of continents</li>
-        <li>Control global and per-biome terrain parameters</li>
-        <li>Tweak settings for Minecraft's built-in biomes and your own custom biomes</li>
-        <li>Fine-tune resource distribution to your taste</li>
-        <li>Add custom objects and trees to your world</li>
-        <li>Enable or disable Minecraft's villages, strongholds, pyramids and abandoned mines</li>
-        <li>Has an <a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">User Interface</a> (by <a href="/Genae">Genae</a>) to easily modify the config files</li>
-        <li>Revert to Minecraft Beta 1.7's terrain generator to continue expanding your legacy worlds</li>
-        <li>Generate a map from an Image</li>
+        <li>Control horizontal and vertical noise of terrain generation</li>
+        <li>Control terrain height and volatility per biome</li>
+        <li>Generating biome maps from images</li>
+        <li>Control the size of biomes, islands and continents</li>
+        <li>Custom biomes</li>
+        <li>Many options for caves, canyons</li>
+        <li>Control vanilla structures like mineshafts, strongholds and villages</li>
+        <li>Full control of ores, plants, dungeons, ponds and many more</li>
+        <li>Custom trees and other objects (BO2 and BO3)</li>
+        <li>Block replacement</li>
+        <li>Visual settings like custom foliage colors (TerrainControl client required)</li>
       </ul>
       To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>all of Terrain
       Control's features</strong></a>!
