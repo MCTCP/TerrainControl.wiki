@@ -42,7 +42,7 @@ There are several keywords available which can be used as an object name in all 
 * `UseBiome` tries to spawn one of the objects of the `BiomeObjects` setting in the BiomeConfig.
 * `UseBiomeAll` tries to spawn all of the objects of the `BiomeObjects` setting in the BiomeConfig.
 
-## The settings in the BO3 file
+## <span id="settings">The settings in the BO3 file</span>
 
 ### BO3 object
 
