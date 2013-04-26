@@ -1,5 +1,3 @@
-***This tutorial is about getting you started with Terrain Control without the User Interface. It is written for both singleplayer and multiplayer. You will directly edit the configuration files. If you would like to use the User Interface, read [[this tutorial|Beginners' tutorial with the UI]].***
-
 Welcome, new user!
 
 After you have succesfully [[installed Terrain Control|Installation instructions]], you can start creating your own worlds. Create a world on creative with `TerrainControl` as the generator and 12 as the seed. We re using this seed so that your world will be identical to the tutorial world. If you don't need any help creating a Terrain Control world with a specified seed, just skip this list.
@@ -24,9 +22,9 @@ Now log in once on your world to let Terrain Control generate it's configuration
 
 Locate your Terrain Control settings folder. See the [[installation instructions]] to find out how. You should see something like this:
 
-![Two folders, BiomeConfigs and BOBPlugins and the file WorldConfig.ini](http://i.imgur.com/C4rj6.png)
+![Two folders, BiomeConfigs and WorldObjects and the file WorldConfig.ini](http://i.imgur.com/GCsm0LY.png)
 
-(The BOBPlugins folder is replaced by the WorldObjects folder nowadays.) Let's open the [[WorldConfig.ini|WorldConfig]]. Using Notepad is fine. However, don't use a text editor which supports styles.
+Let's open the [[WorldConfig.ini|WorldConfig]]. Using Notepad is fine. However, don't use a text editor which supports styles.
 
 All lines starting with a # are comments. They give a brief description of each variable. On the [[WorldConfig]] page on the wiki, you can usually find a more detailed description.
 
