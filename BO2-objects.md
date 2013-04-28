@@ -31,11 +31,11 @@ In each BO2 file you can find some settings to customize how the BO2 object will
 
 `spawnSunlight=True`
 
-> A flag if this object can spawn on sunlit ground.
+> A flag if this object can spawn on sunlit ground. As of Terrain Control 2.4.10 nighttime is ignored: light values are calculated like it would be day.
 
 `spawnDarkness=True`
 
-> A flag if this object can spawn in total darkness. <font color="#ccc">This includes skylight, so if you set this to false, this BO2 won't spawn if an area is generated at night. ([source](http://dev.bukkit.org/server-mods/terrain-control/forum/41851-entire-regions-no-bo2-generation/#p2))</font> *Is that still the case?* *Yes, confirmed in TC 2.4.8*
+> A flag if this object can spawn in total darkness. As of Terrain Control 2.4.10 nighttime is ignored: light values are calculated like it would be day. 
 
 `spawnWater=False`
 
