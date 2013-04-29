@@ -31,7 +31,7 @@
         2.4.10 for Bukkit and Forge 1.5.1
       </a>
       <h4>Dev version</h4>
-      <a href="https://dl.dropboxusercontent.com/u/23288978/terraincontrol/TerrainControl.jar">Fix for MCPC+ 1.5.1</a><br /><em>Launch as Bukkit plugin</em>
+      <a href="https://dl.dropboxusercontent.com/u/23288978/terraincontrol/TerrainControl.jar">Fix for MCPC+ 1.5.1</a><br /><em>Install <a href="https://github.com/Wickth/TerrainControl/wiki/Installation-instructions#wiki-multiplayer">like the Bukkit version</a>, Forge classes are omitted. This file is needed for servers with MCPC+, the normal 2.4.10 won't work.</em>
     </td>
   </tr>
   <tr valign="top">
