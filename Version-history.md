@@ -14,6 +14,11 @@
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/) is being used instead. You can get a list of all development builds since March 2012 [here](https://dl.dropbox.com/u/23288978/tcdownloads/downloads.html).
 
+###<span id="tc-2-4-10-1-dev">2.4.10.1 (development version) for Minecraft 1.5.1</span>
+* Fixed compability with MCPC+.
+
+[Download for Bukkit](https://dl.dropboxusercontent.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.10.1dev.jar)
+
 ###<span id="tc-2-4-10">2.4.10 for Minecraft 1.5.1</span>
 * `GroundBlock` and `SurfaceBlock` now also accept block ids 128-255.
 * Added some stuff which Rutger will need for BO3Tools to save tile entities.
