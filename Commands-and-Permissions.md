@@ -1,12 +1,17 @@
+*Sorry for the ugly layout, it really needs to be put into a table.*
+
 **Commands:** 
- 
-/<command> <check> [world] - Checks TC is enable for this world.  
-/<command> <reload> [world] - Reload config  
-/<command> <biome> [-f] - Show current chunk biome and block stats  
+
+``` 
+/tc <check> [world] - Checks TC is enable for this world.  
+/tc <reload> [world] - Reload config  
+/tc <biome> [-f] - Show current chunk biome and block stats  
 aliases: [terraincontrol]  
+```
 
 **Permissions:** 
- 
+
+``` 
 tc.*:  
         default: false  
         children:  
@@ -49,4 +54,5 @@ tc.cmd.reload:
     
 tc.cmd.spawn:  
         default: op  
-        description: spawn bo2 where you look  
+        description: spawn bo2 where you look
+```
