@@ -1,58 +1,46 @@
-*Sorry for the ugly layout, it really needs to be put into a table.*
+Here all commands and permissions are listed. They only work on the Bukkit version.
 
-**Commands:** 
+You can give a player permission for all commands with the node `tc.cmd.*` or `tc.*`.
 
-``` 
-/tc <check> [world] - Checks TC is enable for this world.  
-/tc <reload> [world] - Reload config  
-/tc <biome> [-f] - Show current chunk biome and block stats  
-aliases: [terraincontrol]  
-```
-
-**Permissions:** 
-
-``` 
-tc.*:  
-        default: false  
-        children:  
-            tc.cmd.*: true  
-    
-tc.cmd.*:  
-        default: false  
-        children:  
-            tc.cmd.biome: true  
-            tc.cmd.check: true  
-            tc.cmd.help: true  
-            tc.cmd.list: true  
-            tc.cmd.map: true  
-            tc.cmd.reload: true  
-            tc.cmd.spawn: true  
-    
-tc.cmd.biome:  
-        default: op  
-        description: show chunk biome and block stats  
-    
-tc.cmd.check:  
-        default: op  
-        description: check/create TC settings for world  
-    
-tc.cmd.help:  
-        default: op  
-        description: show help  
-    
-tc.cmd.list:  
-        default: op  
-        description: list bo2 objects  
-    
-tc.cmd.map:  
-        default: op  
-        description: generate biome map image  
-    
-tc.cmd.reload:  
-        default: op  
-        description: reload world settings  
-    
-tc.cmd.spawn:  
-        default: op  
-        description: spawn bo2 where you look
-```
+<table>
+  <tr>
+    <th>Command syntax</th>
+    <th>Permission</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>/tc biome [-f]</td>
+    <td>tc.cmd.biome</td>
+    <td>Shows what biome you are currently in.</td>
+  </tr>
+  <tr>
+    <td>/tc check [foldername]</td>
+    <td>tc.cmd.check</td>
+    <td>Creates/reads the settings files with the given name.</td>
+  </tr>
+  <tr>
+    <td>/tc help</td>
+    <td>tc.cmd.help</td>
+    <td>Shows info about all Terrain Control commands</td>
+  </tr>
+  <tr>
+    <td>/tc list</td>
+    <td>tc.cmd.list</td>
+    <td>Lists all custom objects</td>
+  </tr>
+  <tr>
+    <td>/tc map [world]</td>
+    <td>tc.cmd.map</td>
+    <td>Outputs a biome map in the server root.</td>
+  </tr>
+  <tr>
+    <td>/tc reload [world]</td>
+    <td>tc.cmd.reload</td>
+    <td>Reloads the configuration.</td>
+  </tr>
+  <tr>
+    <td>/tc spawn [object]</td>
+    <td>tc.cmd.spawn</td>
+    <td>Spawns a custom object at the block you are looking at.</td>
+  </tr>
+</table>
