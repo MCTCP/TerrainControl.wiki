@@ -40,20 +40,18 @@
       <ul>
         <!-- Beginner -->
         <li><a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation guide</a> - <em>Beginners</em></li>
-        <li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a></li>
         <li><a href="/Wickth/TerrainControl/wiki/Beginners'-tutorial-without-the-UI">Beginners' tutorial</a> - <em>Beginners</em></li>
+         <li><a href="/Wickth/TerrainControl/wiki/Common-problems">Common problems</a> - <em>Beginners</em></li>
 
         <!-- Intermediate -->
         <li><a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image">How to create a world from an image</a> - <em>Intermediate</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/Basic-world-customization">Basic world customization</a> - <em>Intermediate</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/Basic-biomes-customization">Basic biomes customization</a> - <em>Intermediate</em></li>
 
-         <!-- Advanced -->
-         <li><a href="/Wickth/TerrainControl/wiki/Advanced-world-customization" class="internal absent">Advanced world customization</a> - <em>Advanced</em></li>
-         <li><a href="/Wickth/TerrainControl/wiki/Advanced-biomes-customization" class="internal absent">Advanced biomes customization</a> - <em>Advanced</em></li>
-
          <!-- Other -->
          <li><a href="/Wickth/TerrainControl/wiki/Examples">Examples page</a></li>
+         <li><a href="/Wickth/TerrainControl/wiki/Commands-and-Permissions">Commands and Permissions</a></li>
+         <li><a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a></li>
       </ul>
     </td>
     <td>
@@ -68,7 +66,6 @@
         <li><a href="/Wickth/TerrainControl/wiki/BO3-objects">BO3 Objects</a> - <em>Summary</em> </li>
         <li><a href="/Wickth/TerrainControl/wiki/World-Height">World Height</a> - <em>Detailed</em>
         <li><a href="/Wickth/TerrainControl/wiki/Tekkit">Tekkit or other mods</a> - <em>Other</em></li>
-        <li><a href="/Wickth/TerrainControl/wiki/Commands-and-Permissions">Commands and Permissions</a> - <em>List</em></li></li>
       </ul>
     </td>
   </tr>
