@@ -7,12 +7,17 @@
 * [Biome Mod](#bm)
 
 ## Most stable build for each Minecraft version 
-[2.4.10 for MC 1.5.1](#tc-2-4-10) - [2.4.8 for MC 1.5.0](#tc-2-4-8) - [2.3.7 for MC 1.4.7](#tc-2-3-7) - [2.3.6 for MC 1.4.6](#tc-2-3-6) - [2.3.4 for MC 1.4.5](#tc-2-3-4) - [2.2.4 for MC 1.3.1](#tc-2-2-4) - [2.1.8 for MC 1.2.5](#tc-2-1-8)
+[2.4.11 for MC 1.5.2](#tc-2-4-11) - [2.4.10 for MC 1.5.1](#tc-2-4-10) - [2.4.8 for MC 1.5.0](#tc-2-4-8) - [2.3.7 for MC 1.4.7](#tc-2-3-7) - [2.3.6 for MC 1.4.6](#tc-2-3-6) - [2.3.4 for MC 1.4.5](#tc-2-3-4) - [2.2.4 for MC 1.3.1](#tc-2-2-4) - [2.1.8 for MC 1.2.5](#tc-2-1-8)
 
 ##<a name="wiki-tc"></a>Terrain Control
 *[Back to top](#top)*
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/) is being used instead. You can get a list of all development builds since March 2012 [here](https://dl.dropbox.com/u/23288978/tcdownloads/downloads.html).
+
+###<span id="tc-2-4-11">2.4.11 for Minecraft 1.5.2</span>
+* Updated to be compatible with CraftBukkit 1.5.2.
+
+[Download for Bukkit and Forge](http://dev.bukkit.org/server-mods/terrain-control/files/22-terrain-control-v2-4-11/)
 
 ###<span id="tc-2-4-10-1-dev">2.4.10.1 (development version) for Minecraft 1.5.1</span>
 * Fixed compability with MCPC+.
