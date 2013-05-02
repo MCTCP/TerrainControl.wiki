@@ -27,8 +27,8 @@
       <a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation instructions</a><br />
       <a href="/Wickth/TerrainControl/wiki/Version-history">Version history</a>
       <h4>Stable version</h4>
-      <a href="http://dev.bukkit.org/server-mods/terrain-control/files/21-terrain-control-v2-4-10/">
-        2.4.10 for Bukkit and Forge 1.5.1
+      <a href="http://dev.bukkit.org/server-mods/terrain-control/files/22-terrain-control-v2-4-11/">
+        2.4.11 for Bukkit and Forge 1.5.2
       </a>
       <h4>Dev version</h4>
       <a href="https://dl.dropboxusercontent.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.10.1dev.jar">Fix (2.4.10.1) for MCPC+ 1.5.1</a><br /><em>Install <a href="https://github.com/Wickth/TerrainControl/wiki/Installation-instructions#wiki-multiplayer">like the Bukkit version</a>, Forge classes are omitted. This file is needed for servers with MCPC+, the normal 2.4.10 won't work.</em>
