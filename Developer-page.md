@@ -55,7 +55,7 @@ For Craftbukkit it's easy: just (in the first workspace) select Export, Java, JA
 
 For Forge it's more complicated. We need to get the compiled classes reobfuscated, so that it works with the original Minecraft classes. Therefore we are going to copy all Terrain Control files from the first workspace (with TC) to the second (with MCP and Forge). Copy the forge and common classes (the `com` folders) from the first workspace to the `Forge/mcp/src/minecraft` folder in the second workspace. You can now run (in this order) `Forge/mcp/recompile.bat` and `Forge/mcp/reobfuscate.bat` (Windows) or `Forge/mcp/recompile.sh` and `Forge/mcp/reobfuscate.sh` (Mac or Linux). It will output all Terrain Control files to `Forge/mcp/reofb/minecraft`. You can add them to the JAR file of the Craftbukkit version to create a universal build, or you can put them in a ZIP file.
 
-Here's a small Windows .bat file to automate the copying and recompiling process. Place it in the Forge folder. You'll need to adjust the paths on line 4 and 5 a little bit for your computer, of course.
+Here's a small Windows .bat file to automate the copying and recompiling process. Place it in the Forge folder. You'll need to adjust the paths on line 4 and 5 for your computer, of course.
 
     @echo off
     cd mcp
@@ -63,9 +63,10 @@ Here's a small Windows .bat file to automate the copying and recompiling process
     xcopy "C:\Users\Rutger\Documents\GitHub\TerrainControl\common\src" "src\minecraft" /E /I /Q /Y
     xcopy "C:\Users\Rutger\Documents\GitHub\TerrainControl\forge\src" "src\minecraft" /E /I /Q /Y
     runtime\bin\python\python_mcp runtime\recompile.py %*
-    runtime\bin\python\python_mcp runtime\reobfuscate.py %*
+    runtime\bin\python\python_mcp runtime\reobfuscate.py --srgnames %*
     copy "src\minecraft\mcmod.info" "reobf\minecraft\mcmod.info" /Y
     copy "src\minecraft\tclogo.png" "reobf\minecraft\tclogo.png" /Y
+    pause
 
 ##<span id="formatting">Code formatting</span>
 Try to follow these guidelines. Only important if you want to send your code back to us.
