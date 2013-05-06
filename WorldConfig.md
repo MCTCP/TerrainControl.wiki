@@ -275,15 +275,15 @@
 
 `StrongholdCount:3`
 
-> The number of stronholds in the world.
+> The number of strongholds in the world. 
 
 `StrongholdDistance:32.0`
 
-> Seems to be the distance in chunks between strongholds.
+> According to [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Superflat#Preset_code_format), this determines how far strongholds are from the spawn and other strongholds (minimum is 1.0, default is 32.0).
 
 `StrongholdSpread:3`
 
-> Unknown. Sorry.
+> According to [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Superflat#Preset_code_format), this determines how concentrated strongholds are around the spawn (minimum is 1, default is 3). Lower number, lower concentration.
 
 ##<span id="villages">Villages</span>
 *[Back to top](#top)*
