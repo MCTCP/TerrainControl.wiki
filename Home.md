@@ -32,7 +32,7 @@
       </a>
       <h4>Dev version</h4>
       <a href="https://dl.dropboxusercontent.com/u/23288978/terraincontrol/TerrainControl.jar">
-        Experimental fix for torches and redstone popping off in BO3s. Needs more testing. For Bukkit 1.5.2.
+        Experimental fix for torches and redstone popping off in BO3s, as well as weird grass and snow generating. For Bukkit, MCPC+ (install as Bukkit plugin) and Forge 1.5.2.
       </a>
     </td>
   </tr>
