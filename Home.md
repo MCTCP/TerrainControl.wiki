@@ -27,13 +27,11 @@
       <a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation instructions</a><br />
       <a href="/Wickth/TerrainControl/wiki/Version-history">Version history</a>
       <h4>Stable version</h4>
-      <a href="http://dev.bukkit.org/server-mods/terrain-control/files/22-terrain-control-v2-4-11/">
-        2.4.11 for Bukkit and Forge 1.5.2
+      <a href="http://dev.bukkit.org/server-mods/terrain-control/files/23-terrain-control-v2-4-12/">
+        2.4.12 for Bukkit and Forge 1.5.2
       </a>
       <h4>Dev version</h4>
-      <a href="https://dl.dropboxusercontent.com/u/23288978/terraincontrol/TerrainControl.jar">
-        Experimental fix for torches and redstone popping off in BO3s, as well as weird grass and snow generating. For Bukkit, MCPC+ (install as Bukkit plugin) and Forge 1.5.2.
-      </a>
+      <em>None at the moment.</em>
     </td>
   </tr>
   <tr valign="top">
