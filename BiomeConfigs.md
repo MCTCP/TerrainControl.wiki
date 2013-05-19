@@ -93,7 +93,7 @@
 
 `CustomHeightControl:0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0`
 
-> List of custom height factor, 17 double entries, each entire control of about 7 blocks height from down. Positive entry - better chance of spawn blocks, negative - smaller. Used to surpress or force landmass on a certain height. You can for example make underground caves or floating islands with this. [[Read More|World Height#wiki-customheightcontrol]]
+> List of custom height factors represented by floating point numbers, each entry controls about 7 blocks height. Used to force or surpress blocks a certain altitudes. The left most 0.0 affects biome floor, the right most 0.0 affects biome ceiling. [[Read More|World Height#wiki-customheightcontrol]]
 
 ##<span id="blocks">Blocks</span>
 *[Back to top](#top)*
