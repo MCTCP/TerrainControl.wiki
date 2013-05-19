@@ -84,14 +84,18 @@ Disables default block chance from height: normally lower areas are filled with 
 ##<a name="customheightcontrol"></a>CustomHeightControl
 *[Back to top](#top)*
 
-List of custom height factors, 17 double entries, each entire control of about 7 blocks height from down. Positive entry - better chance of spawn blocks, negative - smaller. You can for example make underground caves or floating islands with this.
+List of custom height factors represented by floating point numbers, each entry controls about 7 blocks height. Used to force or surpress blocks a certain altitudes. The left most 0.0 affects biome floor, the right most 0.0 affects biome ceiling.
 
-Values which affect your configuration can only be found by experimenting. Values may be very high or very low, like ~3000.0 depends from height
+For 7-bits worlds (WorldHeightBit is set to 7 in the [[WorldConfig]]) there are 17 numbers, for 8-bits worlds there are 33 numbers.
+
+Negative numbers will cause less blocks to spawn at a certain altitude, positive numbers will cause more blocks to spawn. 
+
+Values which affect your configuration can only be found by experimenting. Values may be very high or very low, like ~3000.0 depends from height.
 
 Example:
 
 `CustomHeightControl:0.0,-2500.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0`
 
-Makes empty layer above bedrock layer. Looks like an underground cave.
+Makes empty layer above bedrock layer. Looks like some kind of underground cave.
 
 You can also create skylands with this if you set first 8 values to something near -2500.0.
