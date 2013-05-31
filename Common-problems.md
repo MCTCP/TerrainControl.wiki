@@ -14,4 +14,4 @@ Don't worry, it is there. Keep swimming. Alternatively, you can change the seed 
 ## This specific setting doesn't work (but other settings do)
 Most settings are case sensitive and whitespace sensitive, so be precise. Some settings need higher values to give a noticeable effect. Other settings need the Terrain Control client (see the comments in the files and/or this wiki). Some settings are dependant on another setting (again, see the comments in the files and/or this wiki).
 
-If you are not experienced with Terrain Control, always make sure that `SettingsMode` is set to `WriteAll`. This will make Terrain Ontrol reset or remove everything it doesn't understand, so that you'll immediatly notice that something was wrong.
+If you are not experienced with Terrain Control, always make sure that `SettingsMode` is set to `WriteAll`. This will make Terrain Ontrol reset or remove everything it doesn't understand, so that you'll immediately notice that something was wrong.
