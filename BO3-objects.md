@@ -21,16 +21,14 @@ Placing the BO3 in your world consists of two steps. First you place the object 
 
 There are two different BOB folders. One folder is the global folder; all your Terrain Control worlds can use the BO3. On Bukkit it's path is `plugins/TerrainControl/GlobalObjects` and on Forge it is  `mods/TerrainControl/GlobalObjects`. The other folder is the local folder; only the world in which you have placed the BO3 in can use it. The path is `plugins/TerrainControl/worlds/*worldname*/WorldObjects` for Bukkit and `mods/TerrainControl/worlds/*worldname*/WorldObjects` for Forge. If you plan to use the BO2 in multiple worlds, you can better place it in the global folder.
 
-After all the objects are placed in one of the folders you can add them to your world. There are several ways to spawn a BO2:
-
-In the BiomeConfigs, there are multiple ways to spawn a BO3. You can use the following resources:
+After all the objects are placed in one of the folders you can add them to your world. In the BiomeConfigs, there are multiple ways to spawn a BO3. You can use the following resources:
 
 `Tree(...)`, `CustomObject(...)`, `CustomStructure(...)` and `Sapling(...)`
 
-* `Tree` is used for both the vanilla trees and the custom trees spawning during chunk generation. BO3 objects that have `Tree` set to false won't be able to use this structure.
-* `CustomObject` can be used for all custom objects. It tries to spawn each object in it's list.
-* `CustomStructure` is slower than CustomObject and it can only be once in each BiomeConfig, but it will generate the branches of each object. It only accepts objects which actually have branches attached.
-* `Sapling` isn't used during world generation, but instead when a sapling grows. Just like `Tree`, it only accepts vanilla trees or objects which have `Tree` set to true.
+* [[Tree|Resources queue#wiki-tree]] is used for both the vanilla trees and the custom trees spawning during chunk generation. BO3 objects that have `Tree` set to false won't be able to use this structure.
+* [[CustomObject|Resources queue#wiki-customobject]] can be used for all custom objects. It tries to spawn each object in it's list.
+* [[CustomStructure|Resources queue#wiki-customstructure]] is slower than CustomObject and it can only be once in each BiomeConfig, but it will generate the branches of each object. It only accepts objects which actually have branches attached.
+* [[Sapling|BiomeConfigs#wiki-sapling-settings]] isn't used during world generation, but instead when a sapling grows. Just like `Tree`, it only accepts vanilla trees or objects which have `Tree` set to true.
 
 ###<a name="keywords"></a>Keywords
 There are several keywords available which can be used as an object name in all the resources except `CustomStructure`:
