@@ -207,7 +207,7 @@ As of [[2.4.5-dev|Version history#wiki-tc-2-4-5-dev]], Vein has been added:
 ##<a name="sapling-settings"></a>Sapling settings
 *[Back to top](#top)*
 
-> This is the place of the Sapling resource. Because it isn't a resource that affects the initial generation, it has been placed apart from other resources in the Resources queue (see above). However, the syntax of the Sapling resource is almost identical to the syntax of the [[Tree resource|Resources queue#wiki-tree]]. Only the first argument is different: instead of being the frequency it is the SaplingType. The SaplingType can be ALL, 0 (oak), 1 (redwood), 2 (birch) or 3 (jungle).
+> This is the place of the Sapling resource. Because it isn't a resource that affects the initial generation, it has been placed apart from other resources in the Resources queue (see above). However, the syntax of the Sapling resource is almost identical to the syntax of the [[Tree resource|Resources queue#wiki-tree]]. Only the first argument is different: instead of being the frequency it is the SaplingType. The SaplingType can be `All`, `Oak`, `Redwood`, `Birch`, `SmallJungle`, `BigJungle` (grows when 2x2 jungle saplings are placed), `RedMushroom` and `BrownMushroom`.
 
 `Sapling(SaplingType,Tree,TreeChance[,AnotherTree,AnotherTreeChance[,...]])`
 
