@@ -42,7 +42,7 @@ After you have created the project, a lot of errors will show up. You need to ad
 ### Adding Forge
 There are still errors in the Forge version. The Forge version is a lot more difficult to compile. If you don't know how make a simple Forge mod, it is strongly recommend to follow [a Forge tutorial](http://www.minecraftforge.net/wiki/Category:Tutorials) first, otherwise you will have a hard time compiling Terrain Control. Feel free to delete the Forge folder if you are only interested in the CraftBukkit version.
 
-Why is compiling the Forge version so difficult? As you might know, the Minecraft JAR file is obfuscated: every class, field and method has been renamed to a meaningless term, like `a` or `nb`. The [MCP team](http://mcp.ocean-labs.de/) has given many of those a meaningful name to help modders. Using MCP you can get a nice, deobfuscated source code. MCP has also made a script to convert the deobfuscated names back to the original, so that your mod works with the original Minecraft (obfuscated) names again.
+Why is compiling the Forge version so difficult? As you might know, the Minecraft JAR file is obfuscated: every class, field and method has been renamed to a meaningless term, like `c` or `ad`. The [MCP team](http://mcp.ocean-labs.de/) has given many of those a meaningful name to help modders. Using MCP you can get a nice, deobfuscated source code. MCP has also made a script to convert the deobfuscated names back to the original, so that your mod works with the original Minecraft (obfuscated) names again.
 
 The Bukkit team is directly distributing an already deobfucated JAR file, made with their own tools. They don't reobfuscate it, so that plugins working with Bukkit also don't need to. For Forge, will we have to create a JAR file similar to the Craftbukkit one by ourselves, and we will also have to reobfuscate our mod.
 
@@ -55,7 +55,7 @@ For Craftbukkit it's easy: just (in the first workspace) select Export, Java, JA
 
 For Forge it's more complicated. We need to get the compiled classes reobfuscated, so that it works with the original Minecraft classes. Therefore we are going to copy all Terrain Control files from the first workspace (with TC) to the second (with MCP and Forge). Copy the forge and common classes (the `com` folders) from the first workspace to the `Forge/mcp/src/minecraft` folder in the second workspace. You can now run (in this order) `Forge/mcp/recompile.bat` and `Forge/mcp/reobfuscate.bat` (Windows) or `Forge/mcp/recompile.sh` and `Forge/mcp/reobfuscate.sh` (Mac or Linux). It will output all Terrain Control files to `Forge/mcp/reofb/minecraft`. You can add them to the JAR file of the Craftbukkit version to create a universal build, or you can put them in a ZIP file.
 
-Here's a small Windows .bat file to automate the copying and recompiling process. Place it in the Forge folder. You'll need to adjust the paths on line 4 and 5 for your computer, of course.
+Here's a small Windows .bat file to automate the copying and recompiling process. Place it in the Forge folder, next to `install.cmd`. You'll need to adjust the paths on line 4 and 5 for your computer, of course.
 
     @echo off
     cd mcp
