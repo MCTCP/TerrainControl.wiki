@@ -154,7 +154,7 @@ There are several keywords available which can be used as an object name in all 
 
 > You can add as many checks to the BO3 as you want. If any of these checks fails, the BO3 will fail to spawn. Everything is checked before the BO3 spawns.
 
-`BlockCheck(x,y,z,id[.data][,id[.data][,...]])`
+<span id="blockcheck">`BlockCheck(x,y,z,id[.data][,id[.data][,...]])`</span>
 
 > Require a block to be on this location before the BO3 spawns there. Examples:
 
