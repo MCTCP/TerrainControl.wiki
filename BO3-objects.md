@@ -92,7 +92,7 @@ There are several keywords available which can be used as an object name in all 
 
 `MaxHeight:256`
 
-> The minimum and maximum height for the BO3 to spawn.
+> The minimum and maximum height for the BO3 to spawn. Inclusive.
 
 `MaxBranchDepth:9`
 
@@ -100,9 +100,9 @@ There are several keywords available which can be used as an object name in all 
 
 `ExcludedBiomes:`
 
-> When spawned with the UseWorld keyword, this BO3 should NOT spawn in the following biomes.
+> When spawned with the `UseWorld` or `UseWorldAll` keywords, this BO3 should NOT spawn in the following biomes.
 
-> If you write the BO3 name directly in the BiomeConfigs, this will be ignored.
+> If you don't use `UseWorld` or `UseWorldAll` to spawn this object, this will have no effect.
 
 > `ExcludedBiomes:All` will make this object not spawn in UseWorld.
 
@@ -134,7 +134,7 @@ There are several keywords available which can be used as an object name in all 
 
 ### Blocks
 
-> All the blocks used in the BO3 are listed here.
+> All the blocks used in the BO3 are listed here. Blocks can have NBT files attached to them to provide extra data, like the contents of the chest or the instructions for a mob spawner.
 
 > There are two block functions:
 > * `Block(x,y,z,id[:data][,nbtfile.nbt])`
@@ -142,13 +142,13 @@ There are several keywords available which can be used as an object name in all 
 
 > Example: `RandomBlock(0,0,0,CHEST,chest.nbt,50,CHEST,anotherchest.nbt,100)` will spawn a chest at the BO3 origin, and give it a 50% chance to have the contents of chest.nbt, or, if that fails, a 100% percent chance to have the contents of anotherchest.nbt.
 
-> The NBT file needs to contain a compound tag, which should contain [a properly structured](http://www.minecraftwiki.net/wiki/Chunk_format#Tile_Entity_Format) Tile Entity. Location data is ignored, so don't worry if your NBT editor adds it.
+> The NBT attachement file needs to contain a compound tag, which should contain [a properly structured](http://www.minecraftwiki.net/wiki/Chunk_format#Tile_Entity_Format) Tile Entity. Location data is ignored, so don't worry if your NBT editor adds it.
 
 > ![chest.nbt > Compound tag Data > some other tags. with (String) id set to Chest](http://i.imgur.com/1T31X.png)
 
 > *Screenshot of a properly formatted chest*
 
-> You can use relative paths in your BO3. So `chests/chest.nbt` will search for chest.nbt inside the chests folder, which should be placed next to the BO3. Absolute paths are not accepted. Windows is case-insensitive and also allows you to use the blackslash(`\`), other operating systems don't.
+> You can use relative paths in your BO3. So `chests/chest.nbt` will search for chest.nbt inside the chests folder, which should be placed next to the BO3. Absolute paths like `C:/Users/Bob/Minecraft/file.nbt` are not accepted, but it is possible to use `../` to move up one or more folders. Windows is case-insensitive (`Chest.nbt` and `chest.nbt` are the same) and also allows you to use both slashes (`\` and `/`), other operating systems are case-sensitive and only allow only the forward slash (`/`).
 
 ### BO3 checks
 
@@ -181,4 +181,4 @@ ObjectRotation is the rotation in which the object will spawn - NORTH, SOUTH, EA
 
 The y-coordinate won't do anything if the `SpawnHeight` of the object that started the structure is set to `highestBlock` or `highestSolidBlock`. Instead, all branches will spawn on the highest (solid) block.
 
-Any object that can have branches won't execute it's spawn checks (BlockCheck, LightCheck, etc.). This had to be done because of technical restrictions ([see here](http://dev.bukkit.org/server-mods/terrain-control/forum/51193-strange-behavior-with-bo3-branching/?post=10)).
+Any object that can have branches won't execute it's spawn checks (`BlockCheck`, `LightCheck`, etc.). This had to be done because of technical restrictions ([see here](http://dev.bukkit.org/server-mods/terrain-control/forum/51193-strange-behavior-with-bo3-branching/?post=10)). However, starting from Terrain Control 2.4.13 the spawn checks will be executed, which can cause parts of the structures to be missing (it's not that the whole structure will be cancelled if one BO3 fails to spawn).
