@@ -129,6 +129,8 @@ Generates a tree. Possible TreeTypes are Tree (the standard Minecraft tree), Big
 
 Please note that a 100% chance does not guarantee a tree generates, there still needs to be enough space. There are never 10 trees in a chunk, simply because there isn't enough space for that. However, `Tree(50,Tree,100)` will cause more trees to spawn than `Tree(8,Tree,100)`, simply because Terrain Control tries more spots out to place a tree.
 
+You can limit a tree type to certain height values by appending `(MinHeight=number;MaxHeight=number)` to the tree type. For example, `Tree(10,Forest(MinHeight=70),20,BigTree(MinHeight=80;MaxHeight=130),50,Tree,100)` will make the big trees only spawn between y=80 and y=130 and the birch trees only above y=70, while normal trees will still spawn at all altitudes. As you can see from the example, you don't need to specify both the `MinHeight` and `MaxHeight`, writing only one of the two is also valid. Please note that the `;` instead of a `,` is not a typo.
+
 See the [[BO3 objects]] page for more information about keywords like `UseWorld` and a syntax to override BO2/BO3 settings.
 
 Note: before Terrain Control 2.3 you couldn't use custom object names in the Tree resource.
