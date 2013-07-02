@@ -14,6 +14,13 @@
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/) is being used instead. You can get a list of all development builds since March 2012 [here](https://dl.dropbox.com/u/23288978/tcdownloads/downloads.html).
 
+###<span id="tc-2-4-13">2.4.13 for Minecraft 1.6.1</span>
+* Included Metrics, which sends some stats to mcstats.org. Find more information about it [here (thread in TC forums)](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/54743-tc-to-be-added-to-mcstats/) and [here (wiki page)](https://github.com/Wickth/TerrainControl/wiki/Metrics).
+* Updated to Minecraft 1.6.1.
+
+[Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/24-terrain-control-v2-4-13/)
+
+
 ###<span id="tc-2-4-12">2.4.12 for Minecraft 1.5.2</span>
 * Fixed torches/redstone dust/etc. popping off in BO3s.
 * Fixed /tc spawn spawning things in blocks instead of on blocks.
