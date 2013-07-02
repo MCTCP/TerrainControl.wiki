@@ -31,8 +31,9 @@
         2.4.12 for Bukkit and Forge 1.5.2
       </a>
       <h4>Dev version</h4>
-      <em>None at the moment.</em>
-    </td>
+      <a href="http://dev.bukkit.org/server-mods/terrain-control/files/24-terrain-control-v2-4-13/">
+        2.4.13 for Bukkit and Forge 1.6.1
+      </a>    </td>
   </tr>
   <tr valign="top">
     <td>
