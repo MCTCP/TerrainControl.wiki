@@ -1,4 +1,6 @@
-As of Terrain Control 2.4.13, the plugin sends some stats to mcstats.org, a service by Hidendra. You can view the stats [here](http://mcstats.org/plugin/TerrainControl) (currently empty, but that will soon change). Terrain Control won't upload your configs, it will only send your `BiomeMode` along with some information of your computer.
+As of Terrain Control 2.4.13, the plugin sends some stats to mcstats.org, a service by Hidendra. You can view the stats [here](http://mcstats.org/plugin/TerrainControl). Terrain Control won't upload your configs, it will only send your `BiomeMode` along with some information of your computer.
+
+<center>[![MCStats](http://api.mcstats.org/signature/TerrainControl.png)](http://mcstats.org/plugin/TerrainControl)</center>
 
 ## Collected data
 The following data will be tracked:
