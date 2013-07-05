@@ -72,7 +72,7 @@ There are several keywords available which can be used as an object name in all 
 
 `Frequency:1`
 
-> The frequency of the BO3 from 1 to 200. Tries this many times to spawn this BO3 in a chunk when using the CustomObject(...) resource.
+> The frequency of the BO3 from 1 to 200. This setting manages the number of attempts to spawn the object for each chunk hen using the `CustomObject` [[resource|Resources queue#wiki-customobject]] (`Tree` and `CustomStructure` have their own parameters, `Sapling` always tries to spawn exactly one tree). If you have very strict spawn conditions you might want to increase this.
 
 `Rarity:100.0`
 
@@ -82,11 +82,11 @@ There are several keywords available which can be used as an object name in all 
 
 `RotateRandomly:false`
 
-> If you set this to true, the BO3 will be placed with a random rotation.
+> If you set this to true, the BO3 will be placed with a random rotation. So one time the BO3 faces north, another time the BO3 faces east. This should usually be set to true.
 
 `SpawnHeight:highestBlock`
 
-> The spawn height of the BO3 - randomY, highestBlock or highestSolidBlock.
+> The spawn height of the BO3 - `randomY`, `highestBlock` or `highestSolidBlock`. Case-sensitive.
 
 `MinHeight:0`
 
@@ -96,13 +96,13 @@ There are several keywords available which can be used as an object name in all 
 
 `MaxBranchDepth:9`
 
-> Objects can have other objects attacthed to it: branches. Branches can also have branches attached to it, which can also have branches, etc. This maximum branch depth for this object.
+> When spawned as a structure, objects can have other objects attacthed to it: [branches](#branches). Branches can also have branches attached to it, which can also have branches, etc. This maximum branch depth for this object. When you aren't using branches, you won't need this.
 
-`ExcludedBiomes:`
+`ExcludedBiomes:All`
 
-> When spawned with the `UseWorld` or `UseWorldAll` keywords, this BO3 should NOT spawn in the following biomes.
+> When spawned with the `UseWorld` or `UseWorldAll` [keywords](#keywords), this BO3 should NOT spawn in the following biomes.
 
-> If you don't use `UseWorld` or `UseWorldAll` to spawn this object, this will have no effect.
+> If you don't use `UseWorld` or `UseWorldAll` to spawn this object, for example because you use `CustomObject(thisObjectName)` in the [[BiomeConfigs]], this will have no effect.
 
 > `ExcludedBiomes:All` will make this object not spawn in UseWorld.
 
@@ -110,15 +110,15 @@ There are several keywords available which can be used as an object name in all 
 
 `SourceBlock:0`
 
-> The id of the block the BO3 should spawn in.
+> The id of the block the BO3 should spawn in. Used in combination with the next setting.
 
 `OutsideSourceBlock:placeAnyway`
 
 > What to do when the BO3 should do when it is about to place a block on a location where there is no source block.
 
-> `dontPlace` - cancel the block placement on that location.
+> `dontPlace` - cancel the block placement on that location, so that the terrain will overwrite the BO3.
 
-> `placeAnyway` - place the block anyway.
+> `placeAnyway` - place the block anyway, so that the BO3 will override the terrain.
 
 `MaxPercentageOutsideSourceBlock:100`
 
