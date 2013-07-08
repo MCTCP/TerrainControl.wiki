@@ -25,7 +25,7 @@ If you are using Multiverse, you can create a new Terrain Control world using:
 
 `/mv create your_world_name normal -g TerrainControl`
 
-***There seems to be a bug ([#107](/Wickth/TerrainControl/issues/107)) when using Multiverse to set Terrain Control as the generator in one of the vanilla worlds. As a workaround, set TerrainControl as the generator in both bukkit.yml and worlds.yml, otherwise /tc map won't work.***
+***If you're instructing your multiworld plugin to use Terrain Control for one of the default worlds, also add Terrain Control to the bukkit.yml as described above. Terrain Control needs this to be properly initialised fir a world.***
 
 If you are using another multiworld management plugin, look up the documentation for that plugin. Use `TerrainControl` (without a space between Terrain and Control) as the generator name.
 
