@@ -20,7 +20,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * Fixed skylight calculation for BO2s and BO3s (was broken in 2.4.13).
 * Updated to Minecraft 1.6.2.
 
-[Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/26-terrain-control-v2-4-14/)
+[Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/27-terrain-control-v2-4-14/)
 
 ###<span id="tc-2-4-13-dev">2.4.13 (development version) for Minecraft 1.6.1</span>
 * Included Metrics, which sends some stats to mcstats.org. Find more information about it [here (thread in TC forums)](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/54743-tc-to-be-added-to-mcstats/) and [here (wiki page)](https://github.com/Wickth/TerrainControl/wiki/Metrics).
