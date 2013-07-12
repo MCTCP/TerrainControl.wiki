@@ -1,4 +1,4 @@
-## Modern versions of Terrain Control are NOT COMPATIBLE with Tekkit 3.1.2. Use [[TC 2.1.8|Version history#wiki-tc-2-1-8]] or [[TC 2.2.2-dev|Version history#wiki-tc-2-2-2-dev]]
+<div class="facebox-alert">Modern versions of Terrain Control are <b>not compatible</b> with Tekkit 3.1.2. Use <a href="Version history#wiki-tc-2-1-8">Terrain Control 2.1.8</a> or <a href="Version history#wiki-tc-2-2-2-dev">Terrain Control 2.2.2-dev</a></div>
 
 **Terain Control** can be used with Tekkit out of the box, however the extra blocks and ores in some of the mods (IndustrialCraft2 and Redpower) will not be created during world generation.  Each biome configuration must be edited to generate the Tekkit blocks.  Trees can also be planted this way, or custom [[BO2 Object|BO2-objects]] Trees can be created.
 
