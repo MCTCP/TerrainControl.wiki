@@ -12,7 +12,7 @@
 ##<a name="wiki-tc"></a>Terrain Control
 *[Back to top](#top)*
 
-Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. As of version 2.2, Khoorn is using [this thread on the forums](http://dev.bukkit.org/server-mods/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/server-mods/terrain-control/forum/45632-terrain-control-2-4/) is being used instead. You can get a list of all development builds since March 2012 [here](https://dl.dropbox.com/u/23288978/tcdownloads/downloads.html).
+Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. For version 2.2 and 2.3, Khoorn was using [this thread on the forums](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/45632-terrain-control-2-4/) was being used instead. For version 2.5 [this thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/55872-terrain-control-2-5/) is used. You can get a list of all development builds since March 2012 [here](https://dl.dropbox.com/u/23288978/tcdownloads/downloads.html).
 
 ###<span id="tc-2-4-14">2.4.14 for Minecraft 1.6.2</span>
 * Removed the small water lakes from the desert in the default configs. This is to reflect a change made by Mojang to the vanilla generator.
