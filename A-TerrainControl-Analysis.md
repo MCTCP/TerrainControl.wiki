@@ -1,91 +1,127 @@
-Slice It Up
-A TerrainControl Analysis
-by Mister_Tesseract
-Introduction
-The chosen “default” values for the variables
-Generation Process
-IceSize and Ice Biomes
-Border and Isle Biomes
-BiomeRarity
-BiomeColor
-BiomeRivers
-BiomeTemperature and BiomeWetness
-ReplaceToBiomeName
-BiomeHeight
-FractureHorizontal and FractureVertical
-BiomeVolatility
-MaxAverageHeight and MaxAverageDepth
-Volatility1 and Volatility2
-VolatilityWeight1 and VolatilityWeight2
-DisableBiomeHeight
-CustomHeightControl
-SurfaceBlock and GroundBlock
-UseWorldWaterLevel
-WaterBlock and IceBlock
-ReplacedBlocks
-Biome visual settings
-Credits
-Introduction
+# Slice It Up
+*A TerrainControl Analysis by Mister_Tesseract, modified by the community*
+
+*This page has been copied from [here](https://docs.google.com/document/d/1pVqAE28zkS-eVFyxt3HtnLwEkJrGcPShEORhoGxZbOk/edit) over to the wiki.*
+
+## Table of contents
+* Introduction
+* The chosen “default” values for the variables
+* Generation Process
+* IceSize and Ice Biomes
+* Border and Isle Biomes
+* BiomeRarity
+* BiomeColor
+* BiomeRivers
+* BiomeTemperature and BiomeWetness
+* ReplaceToBiomeName
+* BiomeHeight
+* FractureHorizontal and FractureVertical
+* BiomeVolatility
+* MaxAverageHeight and MaxAverageDepth
+* Volatility1 and Volatility2
+* VolatilityWeight1 and VolatilityWeight2
+* DisableBiomeHeight
+* CustomHeightControl
+* SurfaceBlock and GroundBlock
+* UseWorldWaterLevel
+* WaterBlock and IceBlock
+* ReplacedBlocks
+* Biome visual settings
+* Credits
+
+## Introduction
 Hello and thank you for your interest in this research about TerrainControl. I call it a “research” and not a “tutorial” because it is more than a tutorial in that it tries to understand how the plugin works beyond what you really need to make it work in a general purpose. It is also less than a tutorial because it doesn’t provide many how-to’s (but perhaps I will do that a little more in the future). My ambition with this research is that after reading this once it is complete, you should be able to understand the deep mechanics that rule the TerrainControl generator enough to make virtually every possible biome in Minecraft.
-Why not a simple step-by-step tutorial ? I see two main reasons for this.
+
+Why not a simple step-by-step tutorial? I see two main reasons for this.
+
 The first one is that TerrainControl is such a complex and vaste plugin that you cannot learn much from a step-by-step tutorial that would teach you how to make just one biome and then leave you on your own. There are so many parameters in TerrainControl that a tutorial would need to guide you through the creation of at least ten different biomes in order to have you get a glimpse of what it can do.
+
 The second reason, a more personal one, is that it’s not my style to make that kind of tutorial. I have studied physics (and epistemology a little) and all that science gives you a methodology you cannot get out of your head just like that (and it’s so cool). So I set up an experimental protocol, I take measurements, I estimate margins of error, and I try to find applications for the newly acquired knowledge, which is pretty much what researchers do. This method cannot lead to a how-to tutorial without loss of information. But in the future I’m probably going to try and make a “generic” how-to which will explain in what order it is best to build a biome.
+
 Obviously, I could look inside the source code and find the exact laws that rule the TerrainControl plugin and the Minecraft generator (or maybe I’ll find nothing at all) but believe me or not, I do this as if it was part of the game ; and I actually find it interesting and funny. In other words, I’m like a Minecraft crazy scientist trying to find the laws of the creation the universe.
-I intend to hold this research like a wiki page. You are invited to comment on the related Bukkit forum thread so I can update this document. You will of course be credited here for your contributions.
+
+I intend to hold this research like a wiki page. You are invited to comment on the related [Bukkit forum thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/43563-a-terrain-control-analysis/) so I can update this document. You will of course be credited here for your contributions.
+
 Sometimes I might not be very clear in my explanations, and I apologize in advance for anything you couldn’t understand and that is due to my lack of clarity. Such clarity is one of my objectives but my priority was to finish a first version in order to release it as soon as possible. Hopefully that clarity will soon stop being a problem thanks to your feedback.
-I try to use generated map images (with the command /tc map) as much as possible but sometimes I had to make more precise measurements, or it just didn’t help to have a map image (for instance when the image doesn’t show altitude). Here is the method I followed when a map image was not enough to fulfill the requirements in precision :
+
+I try to use generated map images (with the command /tc map) as much as possible but sometimes I had to make more precise measurements, or it just didn’t help to have a map image (for instance when the image doesn’t show altitude). Here is the method I followed when a map image was not enough to fulfill the requirements in precision:
+
 1. Create a world config with only one Biome in addition to Ocean and use it in a new world.
 2. Delete the region folder if there is one.
 3. Start the game in that world and make measurements about height, slope and shape of the terrain, and vegetation and ores.
 4. Change a setting in the Biome config and save.
 5. Quit the game.
 6. Repeat from 2. until having enough measurements to have an accurate enough idea of the curve’s behaviour.
+
 What I am looking for in this research is pertinence in terms of utility and not necessarily finding the exact inflection point of a function. For example, sometimes I will indicate what happens if you set a value inferior to -0.25 for MaxAverageHeight, but if you go at -0.20 it won't change very much so I could have put -0.20 to be more precise in my work. But the value -0.25 is safe and precise enough to be used as a zero and the lost information is a low cost compared to the time it would take to find the limit with better precision. This is what I mean by ‘utility’.
+
 This partially explains the absence of regular intervals in the tables. You will also find odd values like 3.62 followed by 4.0 which seem close enough but I kept the measurement made at 3.62 because it gives a better idea of how strong you have to go down from 256.
+
 There is also the default irregularity in terrain when all values are zero or close to their minimal effect. This doesn’t allow a perfect output in layer numbers because the terrain is not perfectly flat, even in the flattest areas (with most settings). I decided to choose the layer of floor that seemed to be the most represented in my environment after looking around a little, which was closest to the idea of an average/median value.
+
 This study is evaluating every separate variable all other things being equal. If you have different results it is probably because you changed two variables at once. Some combinations of several variable changes will give expected results and some won’t. It is already a huge work to study each variable separately ; I probably won’t step into the details of studying every couple or triplet because it would take a very long time.
-A very important point about all this research is that I write things here as I discover them. The facts (measurements) are obviously real and you will be able to reproduce them at will ; but my interpretation is relative and it is always possible that a new fact comes burn my paradigm down to ashes. It happened to me when I came to Border and Isle biomes, as their size couldn’t match my interpretation. I then had to start from square one with world generation.
-Conclusion : take every interpretation I make about this with a grain of salt. This is science, and as Karl Popper established it, if it’s science, then it can be tested. Even the most certain knowledge can be rammed down by the tiniest new fact. That is why I encourage you to comment and tell me when I’m wrong so the interpretation can be rebuilt and our knowledge in TerrainControl can see progress.
-The chosen “default” values for the variables
-The values and effects provided here were determined with using this WorldConfig.ini with a flat, resourceless PlainsBiomeConfig.ini biome. There are a few differences with default/vanilla settings :
-- WorldHeightBits = 8 (max land height = 28 = 256) so regular land will be at layer 128 (instead of 64 for vanilla Minecraft). The default value for this is usually 7, which prevents land from appearing above layer 128.
-- Almost every biome value is 0.0. The values that differ from zero are VolatilityWeight1 and VolatilityWeight2 because their default values are repectively 0.5 and 0.45. Sometimes BiomeVolatility is 0.1 instead of 0.0 because it looks like other variables are multiplied by BiomeVolatility and 0.0 would nullify them.
-- No resources at all, for faster generation : it’s a lot of work for the computer to generate a new map at every game, and finding ores is of course not the objective. This is true for doing research like mine, but it is also true when it comes to creating custom biomes. There will be a point where you’ll be reloading a new map every 60 seconds and change the value by 0.05 in order to get the fine tune. Then you want to go as fast as possible and resource generation takes a lot of processing time. That is why ore, trees and mob distribution is the thing you want to create in last position in your biome, especially with a slow computer. Of course, when it will come to researching about ore generation, it will be included as well.
-Generation Process
+
+A very important point about all this research is that I write things here as I discover them. The facts (measurements) are obviously real and you will be able to reproduce them at will; but my interpretation is relative and it is always possible that a new fact comes burn my paradigm down to ashes. It happened to me when I came to Border and Isle biomes, as their size couldn’t match my interpretation. I then had to start from square one with world generation.
+
+Conclusion: take every interpretation I make about this with a grain of salt. This is science, and as Karl Popper established it, if it’s science, then it can be tested. Even the most certain knowledge can be rammed down by the tiniest new fact. That is why I encourage you to comment and tell me when I’m wrong so the interpretation can be rebuilt and our knowledge in TerrainControl can see progress.
+
+## The chosen “default” values for the variables
+The values and effects provided here were determined with using this [WorldConfig.ini](http://pastebin.com/RdG7BEGx) with a flat, resourceless [PlainsBiomeConfig.ini](http://pastebin.com/npbudUdJ) biome. There are a few differences with default/vanilla settings:
+
+* WorldHeightBits = 8 (max land height = 28 = 256) so regular land will be at layer 128 (instead of 64 for vanilla Minecraft). The default value for this is usually 7, which prevents land from appearing above layer 128.
+* Almost every biome value is 0.0. The values that differ from zero are VolatilityWeight1 and VolatilityWeight2 because their default values are repectively 0.5 and 0.45. Sometimes BiomeVolatility is 0.1 instead of 0.0 because it looks like other variables are multiplied by BiomeVolatility and 0.0 would nullify them.
+* No resources at all, for faster generation: it’s a lot of work for the computer to generate a new map at every game, and finding ores is of course not the objective. This is true for doing research like mine, but it is also true when it comes to creating custom biomes. There will be a point where you’ll be reloading a new map every 60 seconds and change the value by 0.05 in order to get the fine tune. Then you want to go as fast as possible and resource generation takes a lot of processing time. That is why ore, trees and mob distribution is the thing you want to create in last position in your biome, especially with a slow computer. Of course, when it will come to researching about ore generation, it will be included as well.
+
+## Generation Process
 This part is about how I view how terrain generation works. I have acquired a good comprehension of it after reading this thread on the forums of dev.bukkit.org and I have developed my own way to formulating it but it’s basically the same explanation.
+
 I wanted to explain separately WorldConfig.ini and xBiomeConfig.ini but it’s not possible to do without gaps or redundancy so I’m going to explain both of them as a whole. You will just have to figure out yourself where each variable stands.
+
 One thing that I want to point at is that you can use any seed for TerrainControl. I noticed on the bukkit forums that some people kept using the seed “tim1998+steps1956” (which is not more special than any other seed). It is not mandatory at all. Every seed will work with TerrainControl, just like every seed works in the vanilla game.
-The smallest unit of size that the generator can create is 1 chunk. By default, GenerationDepth has a value which is around 10. Every new increase of 1 for GenerationDepth is a double in size for the largest thing the generator will be able to generate. The biggest possible size for a generated surface will then be 2GenerationDepth.
-Important note : the following description is not true for biomes set as Border or Isle, only for normal Biomes. Borders and Isles will be explained right after.
-At first, the world is a full Ocean. Once GenerationDepth is determined, the generator will add land areas (not biomes yet, only landmass) on that Ocean. This depends on two parameters : LandSize, LandRarity and LandFuzzy.
+
+The smallest unit of size that the generator can create is 1 chunk. By default, GenerationDepth has a value which is around 10. Every new increase of 1 for GenerationDepth is a double in size for the largest thing the generator will be able to generate. The biggest possible size for a generated surface will then be 2<sup>GenerationDepth</sup>.
+
+**Important note:** the following description is not true for biomes set as Border or Isle, only for normal Biomes. Borders and Isles will be explained right after.
+
+At first, the world is a full Ocean. Once GenerationDepth is determined, the generator will add land areas (not biomes yet, only landmass) on that Ocean. This depends on three parameters : LandSize, LandRarity and LandFuzzy.
+
 LandRarity has “useful” values from 90 to 99 (100 if you want very little or no Ocean). It’s not a linear function, so below 94 it’s very difficult to find any land.
+
 LandSize will determine size of landmasses, and then the generator will add ice areas with IceSize the same way.
 
+IMAGE1
+
 LandFuzzy adds irregularities to the landmass borders (maybe biome borders ?). Its value has to be between 0 and GenerationDepth - LandSize because those irregularities use the accuracy of the generator. with value 0 there won’t be any fuzzy added to the land borders, and maximum LandFuzzy values will add lots of irregularities which size will vary from half of the landsize (LandSize -1) to 1 chunk.
+
 After that, the generator will fill in the biomes, from the largest (small BiomeSize value) to the tiniest (large BiomeSize value).
-I’ve determined that the biggest sized item the generator can create will be roughly 2GenerationDepth times bigger than 1 chunk.
-Demonstration :
+
+I’ve determined that the biggest sized item the generator can create will be roughly 2<sup>GenerationDepth</sup> times bigger than 1 chunk.
+
+Demonstration:
 1. Open a reset world.
 2. Go to coordinates 0,0 and look towards east.
 3. Go forward until you step on a new biome, then stop.
 4. Note your coordinates which are at the limit between biomes (x or z should be 0).
 5. Increase GenerationDepth by 1. Reset the world and open it again.
 6. Repeat steps 2 to 5 as many times as desired.
+
 These are the results I got :
-GenerationDepth
-Distance
-9
-34
-10
-67
-11
-136
-12
-269
+<table>
+<tr><th>GenerationDepth</th><th>Distance</th></tr>
+<tr><td>9</td><td>34</td></tr>
+<tr><td>10</td><td>67</td></tr>
+<tr><td>11</td><td>136</td></tr>
+<tr><td>12</td><td>269</td></tr>
+</table>
+
 If you look well you may notice that the distance doubles when increasing GenerationDepth by 1. In every direction it’s the same pattern.
+
 The following table is a direct consequence of that. With a biome taken from the first line, you can find biomes smaller than half a chunk because of other settings. I made it with a special biome with a very high BiomeHeight. It made it easier to spot while researching for GenerationDepth and other size variables.
+
 Note that the same table can be used for BiomeSize and IceSize instead of LandSize.
+
 Because the values in this table are theoretical, the size of biomes, land and iceland will differ from the values indicated here but a biome A with 1 more in BiomeSize  than a biome B will always have approximately 4 times the surface of biome B. I have still to determine an acceptable margin of error for this ; until then it should be accepted as a good enough approximation that two biomes with the same size class have a surface ratio inferior to 4, and two biomes with 1 in size class difference should have a surface ratio between 2 and 8.
+
 LandSize
 GD - LandSize
 Land size in chunks
