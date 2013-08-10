@@ -122,97 +122,80 @@ Note that the same table can be used for BiomeSize and IceSize instead of LandSi
 
 Because the values in this table are theoretical, the size of biomes, land and iceland will differ from the values indicated here but a biome A with 1 more in BiomeSize  than a biome B will always have approximately 4 times the surface of biome B. I have still to determine an acceptable margin of error for this ; until then it should be accepted as a good enough approximation that two biomes with the same size class have a surface ratio inferior to 4, and two biomes with 1 in size class difference should have a surface ratio between 2 and 8.
 
-LandSize
-GD - LandSize
-Land size in chunks
-Land size in blocks
-GD
-0
-1
-16x16 = 256
-GD - 1
-1
-4 (not 2 because it’s a surface and 2*2=4)
-32x32 = 1.024
-GD - 2
-2
-16
-64x64 = 4.096
-GD - 3
-3
-64
-128x128 = 16.384
-GD - 4
-4
-256
-256x256 = 65.536
-GD - 5
-5
-1024
-512x512 = 260.000
-GD - 6
-6
-4096
-1024x1024 = 1.000.000
-...
-...
-...
-...
-1
-GD - 1
-4GD-1
-2GD-1x2GD-1
-0
-GD
-4GD
-2GDx2GD
-Recap :
-- GenerationDepth : Largest possible size for an item.
-- GenerationDepth - Landsize : The bigger it is, the bigger the land size.
-- GenerationDepth - Icesize : The bigger it is, the bigger the ice size.
-- GenerationDepth - BiomeSize : The bigger it is, the bigger the biome size (not true for Isle Biomes).
-- A decrease of 1 in size class means a double size in blocks.
+<table>
+<tr><th>LandSize</th><th>GD - LandSize</th><th>Land size in chunks</th><th>Land size in blocks</th></tr>
+<tr><td>GD</td><td>0</td><td>1</td><td>16x16 = 256</td></tr>
+<tr><td>GD - 1</td><td>1</td><td>4 (not 2 because it’s a surface and 2*2=4)</td><td>32x32 = 1.024</td></tr>
+<tr><td>GD - 2</td><td>2</td><td>16</td><td>64x64 = 4.096</td></tr>
+<tr><td>GD - 3</td><td>3</td><td>64</td><td>128x128 = 16.384</td></tr>
+<tr><td>GD - 4</td><td>4</td><td>256</td><td>256x256 = 65.536</td></tr>
+<tr><td>GD - 5</td><td>5</td><td>1024</td><td>512x512 = 260.000</td></tr>
+<tr><td>GD - 6</td><td>6</td><td>4096</td><td>1024x1024 = 1.000.000</td></tr>
+<tr><td>...</td><td>...</td><td>...</td><td>...</td></tr>
+<tr><td>1</td><td>GD - 1</td><td>4GD-1</td><td>2GD-1x2GD-1</td></tr>
+<tr><td>0</td><td>GD</td><td>4GD</td><td>2GDx2GD</td></tr>
+</table>
 
-IceSize and Ice Biomes
+Recap :
+* GenerationDepth : Largest possible size for an item.
+* GenerationDepth - Landsize : The bigger it is, the bigger the land size.
+* GenerationDepth - Icesize : The bigger it is, the bigger the ice size.
+* GenerationDepth - BiomeSize : The bigger it is, the bigger the biome size (not true for Isle Biomes).
+* A decrease of 1 in size class means a double size in blocks.
+
+IMAGE2
+
+## IceSize and Ice Biomes
 IceSize is another type of landmass that will be filled only with the biomes listed in IceBiomes. I’ll have to check this but I think that it doesn’t force you to put snow biomes in there ; nor will it make the biomes you put in the list snowy. It can be a handful workaround if you want two classes of biomes that don’t get mixed together. If I’m right, you could for instance have normal biomes and use IceBiomes to put a whole bunch of Nether-style biomes that will stick together in a large common area. This has to be investigated further, of course.
-Border and Isle Biomes
+
+## Border and Isle Biomes
 If you trust the previous chapter to add Border and Isle Biomes you will encounter several issues. On the bukkit dev forums, thedeadlytao had noticed there was a problem. This is an explanation for it.
+
 A biome that is set as a border appears only in specific biomes, as indicated in the biome config file (BiomeIsBorder:). When the generator reaches the size class of that border (reminder : the generator draws the biomes from the largest size class first, then goes more and more little until the smallest ones have been drawn), it proceeds to draw it within the boundaries of the biome of which it is the border, from the outside towards the center. The border size determines the distance from the edge to the center.
+
 Please have a look here : http://i.imgur.com/inpf4.png. This picture summarizes pretty well how the border is painted in another biome. This also explains why the border size should not be too close to the inner biome size, else the inner biome will disappear completely. The Border BiomeSize should be between GenerationDepth and the inner biome’s BiomeSize value + 1. If you set the maximum possible value (GenerationDepth) the Border will be approximately one chunk width.
+
 I tried several settings for BiomeRarity on the border, but nothing happened. For now we’ll assume that BiomeRarity has absolutely no effect on borders but I’ll explore this more in depth later if possible.
+
 Something rather important to note is that the border makes the inner biome smaller, so you might want to make the biome bigger before putting a border in it.
+
 Isle Biome : http://i.imgur.com/3DG10.png. Have first a look at the bottom of the picture (rarity 100).
-(please don’t pay attention to the blue biomes in this picture, they change because I was running several experiments at once but the relevant information here is given by the same colors as in the previous image, i.e. those colors :)
-Isle Biomes work pretty much the same way as Border Biomes. The generator tries to find the outer limits of the isle biome by going from the edge of the outer biome towards its center. Then it paints the isle biome inside of the limit (instead of outside like it does for Border Biomes). There is an example showing it approximately with distance arrows at the bottom of the picture. All this leads to the fact that unlike other biomes, Isle Biome size increases with BiomeSize value.
+(please don’t pay attention to the blue biomes in this picture, they change because I was running several experiments at once but the relevant information here is given by the same colors as in the previous image, i.e. those colors :IMAGE3)
+
+Isle Biomes work pretty much the same way as Border Biomes. The generator tries to find the outer limits of the isle biome by going from the edge of the outer biome towards its center. Then it paints the isle biome inside of the limit (instead of outside like it does for Border Biomes). There is an example showing it approximately with distance arrows at the bottom of the picture. All this leads to the fact that **unlike other biomes, Isle Biome size increases with BiomeSize value**.
+
 If you set the maximum possible value (GenerationDepth) the remaining part of the outer biome will be a “border” of approximately one chunk width.
+
 In fact, the boundary law for Borders and Isles is exactly the same. If you take a Biome A and put a Border B and an Isle C in it with BiomeSizeB = BiomeSizeC, Biome A will completely disappear under the two others.
+
 BiomeRarity has an influence on surface distribution here (see next chapter). Also, if there are several Isle Biomes in the same Biome, they will not compete in order to appear (contrary to normal biomes). My theory is that the generator will put the Isle Biome which ID is lowest first (Biome IDs are integers, indicated in WorldConfig.ini).
+
 NotBorderNear is a list of biomes you don’t want the border biome to touch. It works only on border biomes, so there is no simple way to prevent two normal biomes to share a boundary.
-BiomeRarity
+
+## BiomeRarity
 For normal Biomes : biomes of the same size class compete in order to appear on the map. Their BiomeRarity value will be used to weigh their probability of appearance. The value for BiomeRarity can go from 0 to BiomeRarityScale.
+
 For Border Biomes : no effect. If several borders are set for the same biome, they will simply stack without overlapping. The first border drawn will be on the outside of the base biome, then the second one will be drawn on the outside of the remains of the base biome and so on. Their order is probably the same as their biomeID order.
-For Isle Biomes : I generated several maps and used the ImageJ software with the 3D Color Inspector plugin in order to determine the surface distribution for each color. After eliminating the values for the other biomes represented in the map, these are my results (with the Border BiomeSize equal to GenerationDepth) :
-Rarity
-Measured covered area
-Likely theoretical covered area
-100
-99%
-100%
-99
-49%
-50%
-98
-22.5%
-25%
-97
-12%
-12.5%
+
+For Isle Biomes : I generated several maps and used the [ImageJ](hhttp://rsbweb.nih.gov/ij/) software with the [3D Color Inspector plugin](http://rsb.info.nih.gov/ij/plugins/color-inspector.html) in order to determine the surface distribution for each color. After eliminating the values for the other biomes represented in the map, these are my results (with the Border BiomeSize equal to GenerationDepth):
+
+<table>
+<tr><th>Rarity</th><th>Measured covered area</th><th>Likely theoretical covered area</th></tr>
+<tr><td>100</td><td>99%</td><td>100%</td></tr>
+<tr><td>99</td><td>49%</td><td>50%</td></tr>
+<tr><td>98</td><td>22.5%</td><td>25%</td></tr>
+<tr><td>97</td><td>12%</td><td>12.5%</td></tr>
+</table>
         
-        As you can see, every decrease of 1 point from 100 divides the surface distribution of the biome by 2. Unfortunately, BiomeRarity must be an integer so it’s not possible to fine-tune it in order to have precise values such as 75% with just one biome.
+As you can see, every decrease of 1 point from 100 divides the surface distribution of the biome by 2. Unfortunately, BiomeRarity must be an integer so it’s not possible to fine-tune it in order to have precise values such as 75% with just one biome.
+
 There is a workaround for this, though. You can make a copy of the Isle biome file (with a different name, of course) with exactly the same settings except for BiomeRarity. If for instance you want it to cover 75% of the area, give BiomeRarity a value of 99 (50%) in the first Isle biome and 98 (25%) for the clone biome. Their total surface will be 50%+25% = 75%. (Not sure whether this works but it should).
-Note : I am not sure yet whether LandRarity works the same way or not.
-BiomeColor
-BiomeColor is used when you make a map in FromImage mode. I’m not covering this part for now as mysource’s tutorials explain an acceptable part of it. Using FromImage is highly recommended when you create the settings for your biomes (as you won’t have to search for them). Nonetheless here is a link for hexadecimal colors in case you want to create a FromImage template : http://www.allprofitallfree.com/color-wheel2.html
+
+Note: I am not sure yet whether LandRarity works the same way or not.
+
+## BiomeColor
+BiomeColor is used when you make a map in FromImage mode. I’m not covering this part for now as [mysource’s tutorials](http://kartwork.de/annocraft2165/index.html) explain an acceptable part of it. Using FromImage is highly recommended when you create the settings for your biomes (as you won’t have to search for them). Nonetheless here is a link for hexadecimal colors in case you want to create a FromImage template: http://www.allprofitallfree.com/color-wheel2.html
+
 BiomeRivers
 Pretty much straightforward. Specifies whether rivers can cross this biome (true) or not (false).
 BiomeTemperature and BiomeWetness
