@@ -151,14 +151,14 @@ If you trust the previous chapter to add Border and Isle Biomes you will encount
 
 A biome that is set as a border appears only in specific biomes, as indicated in the biome config file (BiomeIsBorder:). When the generator reaches the size class of that border (reminder : the generator draws the biomes from the largest size class first, then goes more and more little until the smallest ones have been drawn), it proceeds to draw it within the boundaries of the biome of which it is the border, from the outside towards the center. The border size determines the distance from the edge to the center.
 
-Please have a look here : http://i.imgur.com/inpf4.png. This picture summarizes pretty well how the border is painted in another biome. This also explains why the border size should not be too close to the inner biome size, else the inner biome will disappear completely. The Border BiomeSize should be between GenerationDepth and the inner biome’s BiomeSize value + 1. If you set the maximum possible value (GenerationDepth) the Border will be approximately one chunk width.
+Please have a look here: http://i.imgur.com/inpf4.png. This picture summarizes pretty well how the border is painted in another biome. This also explains why the border size should not be too close to the inner biome size, else the inner biome will disappear completely. The Border BiomeSize should be between GenerationDepth and the inner biome’s BiomeSize value + 1. If you set the maximum possible value (GenerationDepth) the Border will be approximately one chunk width.
 
 I tried several settings for BiomeRarity on the border, but nothing happened. For now we’ll assume that BiomeRarity has absolutely no effect on borders but I’ll explore this more in depth later if possible.
 
 Something rather important to note is that the border makes the inner biome smaller, so you might want to make the biome bigger before putting a border in it.
 
 Isle Biome : http://i.imgur.com/3DG10.png. Have first a look at the bottom of the picture (rarity 100).
-(please don’t pay attention to the blue biomes in this picture, they change because I was running several experiments at once but the relevant information here is given by the same colors as in the previous image, i.e. those colors :IMAGE3)
+(please don’t pay attention to the blue biomes in this picture, they change because I was running several experiments at once but the relevant information here is given by the same colors as in the previous image, i.e. those colors: IMAGE3)
 
 Isle Biomes work pretty much the same way as Border Biomes. The generator tries to find the outer limits of the isle biome by going from the edge of the outer biome towards its center. Then it paints the isle biome inside of the limit (instead of outside like it does for Border Biomes). There is an example showing it approximately with distance arrows at the bottom of the picture. All this leads to the fact that **unlike other biomes, Isle Biome size increases with BiomeSize value**.
 
@@ -171,11 +171,11 @@ BiomeRarity has an influence on surface distribution here (see next chapter). Al
 NotBorderNear is a list of biomes you don’t want the border biome to touch. It works only on border biomes, so there is no simple way to prevent two normal biomes to share a boundary.
 
 ## BiomeRarity
-For normal Biomes : biomes of the same size class compete in order to appear on the map. Their BiomeRarity value will be used to weigh their probability of appearance. The value for BiomeRarity can go from 0 to BiomeRarityScale.
+For normal Biomes: biomes of the same size class compete in order to appear on the map. Their BiomeRarity value will be used to weigh their probability of appearance. The value for BiomeRarity can go from 0 to BiomeRarityScale.
 
-For Border Biomes : no effect. If several borders are set for the same biome, they will simply stack without overlapping. The first border drawn will be on the outside of the base biome, then the second one will be drawn on the outside of the remains of the base biome and so on. Their order is probably the same as their biomeID order.
+For Border Biomes: no effect. If several borders are set for the same biome, they will simply stack without overlapping. The first border drawn will be on the outside of the base biome, then the second one will be drawn on the outside of the remains of the base biome and so on. Their order is probably the same as their biomeID order.
 
-For Isle Biomes : I generated several maps and used the [ImageJ](hhttp://rsbweb.nih.gov/ij/) software with the [3D Color Inspector plugin](http://rsb.info.nih.gov/ij/plugins/color-inspector.html) in order to determine the surface distribution for each color. After eliminating the values for the other biomes represented in the map, these are my results (with the Border BiomeSize equal to GenerationDepth):
+For Isle Biomes: I generated several maps and used the [ImageJ](hhttp://rsbweb.nih.gov/ij/) software with the [3D Color Inspector plugin](http://rsb.info.nih.gov/ij/plugins/color-inspector.html) in order to determine the surface distribution for each color. After eliminating the values for the other biomes represented in the map, these are my results (with the Border BiomeSize equal to GenerationDepth):
 
 <table>
 <tr><th>Rarity</th><th>Measured covered area</th><th>Likely theoretical covered area</th></tr>
@@ -194,68 +194,61 @@ Note: I am not sure yet whether LandRarity works the same way or not.
 ## BiomeColor
 BiomeColor is used when you make a map in FromImage mode. I’m not covering this part for now as [mysource’s tutorials](http://kartwork.de/annocraft2165/index.html) explain an acceptable part of it. Using FromImage is highly recommended when you create the settings for your biomes (as you won’t have to search for them). Nonetheless here is a link for hexadecimal colors in case you want to create a FromImage template: http://www.allprofitallfree.com/color-wheel2.html
 
-BiomeRivers
+## BiomeRivers
 Pretty much straightforward. Specifies whether rivers can cross this biome (true) or not (false).
-BiomeTemperature and BiomeWetness
+
+## BiomeTemperature and BiomeWetness
 Those two variables alter the foliage and grass color through the biome diagram.
+
 Low temperature values (like 0.15, I haven’t looked for the limit temperature as of yet) will make your biome a snow biome.
-ReplaceToBiomeName
+
+## ReplaceToBiomeName
 This one is important. If you give your map to someone who doesn’t have TerrainControl, or if people on your server who don’t have TerrainControl, the biome will pretend to be one of the default biomes. The utility of this is mainly consistency with the colors of sky, water, foliage and grass.
-BiomeHeight
+
+## BiomeHeight
 Everything from BiomeVolatility to Volatility2 has value 0.0
-VolatilityWeight1:0.5
-VolatilityWeight2:0.45
+
+    VolatilityWeight1:0.5
+    VolatilityWeight2:0.45
+
 BiomeHeight influences what will be the zero floor level for this biome. If the Biome is flat the main altitude will be determined by this variable.
+
 Changes with BiomeHeight:
-BiomeHeight
-Most represented block level
--4.0
-<0
--3.62
-3
--3.6
-6
--3.5
-10
--3.0
-24
--2.001
-60
--2.0
--∞ ?
--1.999
-62
--1.99
-62
--1.9
-62
--1.8
-66
--1.5
-77
--1.0
-94
-0.0
-128
-1.0
-161
-2.0
-193
-3.0
-227
-3.5
-240
-3.62
-247
-4.0
-255
+
+<table>
+<tr><th>BiomeHeight</th><th>Most represented block level</th></tr>
+<tr><td>-4.0</td><td>&lt;0</td></tr>
+<tr><td>-3.62</td><td>3</td></tr>
+<tr><td>-3.6</td><td>6</td></tr>
+<tr><td>-3.5</td><td>10</td></tr>
+<tr><td>-3.0</td><td>24</td></tr>
+<tr><td>-2.001</td><td>60</td></tr>
+<tr><td>-2.0</td><td>-∞ ?</td></tr>
+<tr><td>-1.999</td><td>62</td></tr>
+<tr><td>-1.99</td><td>62</td></tr>
+<tr><td>-1.9</td><td>62</td></tr>
+<tr><td>-1.8</td><td>66</td></tr>
+<tr><td>-1.5</td><td>77</td></tr>
+<tr><td>-1.0</td><td>94</td></tr>
+<tr><td>0.0</td><td>128</td></tr>
+<tr><td>1.0</td><td>161</td></tr>
+<tr><td>2.0</td><td>193</td></tr>
+<tr><td>3.0</td><td>227</td></tr>
+<tr><td>3.5</td><td>240</td></tr>
+<tr><td>3.62</td><td>247</td></tr>
+<tr><td>4.0</td><td>255</td></tr>
+</table>
+
 This is only useful for relative altitude between biomes and according to the water level.
-FractureHorizontal and FractureVertical
+
+## FractureHorizontal and FractureVertical
 Those two values appear in the WorldConfig.ini file. If you change them, they will have an effect on all the biomes.
-BiomeVolatility
+
+## BiomeVolatility
 Everything else from BiomeHeight to Volatility2 has value 0.0
-VolatilityWeight1:0.5
-VolatilityWeight2:0.45
+
+    VolatilityWeight1:0.5
+    VolatilityWeight2:0.45
      
 Changes with BiomeVolatility:
 BiomeVolatility
