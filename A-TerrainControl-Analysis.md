@@ -276,7 +276,8 @@ Liquid
 10.0
 Liquid
 Note : BiomeVolatility seems to have no effect near the (0,0) coordinates for values near zero.
-MaxAverageHeight and MaxAverageDepth
+
+## MaxAverageHeight and MaxAverageDepth
 MaxAverageHeight behaves like a multiplicator applied to the height levels only for the part of the map that is above BiomeHeight.
 MaxAverageDepth is very similar to MaxAverageHeight except it works for slopes going down, i.e. the changes in altitude that go from BiomeHeight or any other lower value to any other lower value.
 Example : with BiomeHeight:0.0 (block level about 128), MaxAverageDepth would concern slopes from 120 to 90, from 127 to 90, and from 87 to 20.
@@ -351,9 +352,11 @@ Unlike with Volatility1, there are no shards mid-air.
 500.0
 Not so different from 100.0.
                 
-VolatilityWeight1 and VolatilityWeight2
-DisableBiomeHeight
-CustomHeightControl
+## VolatilityWeight1 and VolatilityWeight
+
+## DisableBiomeHeight
+
+## CustomHeightControl
 CustomHeightControl is a tool for enabling/disabling some strata. On WorldHeightBits:8, there are 33 strata which makes them roughly 7.7 blocks thick each (this raises a big question by the way : why not a whole number of blocks ?). The first number is for the lowest stratum and the last one is for the top one.
 The comments in the file explain how it should be used pretty well so I’m just going to paraphrase them : positive values will increase the chance of block spawning and negative values will decrease it.
 Like many other variables, this set of variables seems to act like a multiplicator. This one is very difficult to quantify and I have not thought of a method for this as of yet, so this is an example of one of my biomes called SkyDrops that uses CustomHeightControl :
@@ -363,18 +366,24 @@ There are many other settings that make SkyDrops a special biome but what Custom
 Keep in mind that the other values in my SkyDrops biome file are not default (it has a very high BiomeVolatility).
 Of course, I used negative values here but positive values would have added landmass instead of removing it.
 I’m thinking that maybe a good way to comprehend CustomHeightControl is this : let’s say you have a column naturally formed in your terrain. Using positive CustomHeightControl values will make the column more fat, and negative values will make it thinner.
-SurfaceBlock and GroundBlock
+
+## SurfaceBlock and GroundBlock
 Those values are meant to give the general appearance to your biome : use the block IDs for Surfaceblock and Groundblock. SurfaceBlock concerns the top layer of ground (generally grass) and GroundBlock gives value to the 3 (sometimes 4) block layers underneath it (generally dirt). Those variables cannot replace the stone underground ; use ReplacedBlocks instead.
-UseWorldWaterLevel
+
+## UseWorldWaterLevel
 Determines whether this biome should be filled with water at WorldWaterLevel. If this is set to false, there will be water between WaterLevelMin and WaterLevelMax. In both cases, underground structures, caves and canyons will not be filled with water because they are dug into the terrain after terrain generation.
 Be careful : if two biomes that share a boundary that reaches below world water level and one of them has UseWorldWaterLevel set to true and the other biome has it set to false, you will have a wall of water at the boundary. This can be avoided by creating borders that will help for the transition.
-WaterBlock and IceBlock
-ReplacedBlocks
+
+## WaterBlock and IceBlock
+
+
+## ReplacedBlocks
 ReplacedBlocks:2=3(100-128),13=20 means :
 - Between layers 100 and 128 included, replace all blocks with ID 2 to blocks with ID 3.
 - Replace all blocks with ID 13 with blocks with ID 20.
 This is applied before resource generation, so if for instance you replace all stone with, say, dirt, you will have to change occurences of stone with dirt or the ores won’t be able to generate.
-Biome visual settings
+
+## Biome visual settings
 SkyColor, WaterColor, GrassColor and FoliageColor. These allow you to change the colors, like it says. Note that GrassColor and FoliageColor will override the grass and foliage colors that are normally determined by BiomeTemperature and BiomeWetness. Here is a tool for converting colors into hexadecimal values : http://www.allprofitallfree.com/color-wheel2.html
 
 
