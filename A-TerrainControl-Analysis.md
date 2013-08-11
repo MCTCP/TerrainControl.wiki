@@ -251,31 +251,23 @@ Everything else from BiomeHeight to Volatility2 has value 0.0
     VolatilityWeight2:0.45
      
 Changes with BiomeVolatility:
-BiomeVolatility
-Height amplitude
-< -0.11        
-inverted world : air and land are swapped
--0.11
-Ultra flat
--0.01
-rather flat
-0.0
-almost flat
-0.25
-Hills reaching about +20
-0.5
-Hills reaching about +30
-0.75
-Hills reaching about +100
-1.5
-Extreme Hills
-3.0
-Ultra Hills
-5.0
-Liquid
-10.0
-Liquid
-Note : BiomeVolatility seems to have no effect near the (0,0) coordinates for values near zero.
+
+<table>
+<tr><th>BiomeVolatility</th><th>Height amplitude</th></tr>
+<tr><td>&lt; -0.11</td><td>inverted world : air and land are swapped</td></tr>
+<tr><td>-0.11</td><td>Ultra flat</td></tr>
+<tr><td>-0.01</td><td>rather flat</td></tr>
+<tr><td>0.0</td><td>almost flat</td></tr>
+<tr><td>0.25</td><td>Hills reaching about +20</td></tr>
+<tr><td>0.5</td><td>Hills reaching about +30</td></tr>
+<tr><td>0.75</td><td>Hills reaching about +100</td></tr>
+<tr><td>1.5</td><td>Extreme Hills</td></tr>
+<tr><td>3.0</td><td>Ultra Hills</td></tr>
+<tr><td>5.0</td><td>Liquid</td></tr>
+<tr><td>10.0</td><td>Liquid</td></tr>
+</table>
+
+Note: BiomeVolatility seems to have no effect near the (0,0) coordinates for values near zero.
 
 ## MaxAverageHeight and MaxAverageDepth
 MaxAverageHeight behaves like a multiplicator applied to the height levels only for the part of the map that is above BiomeHeight.
