@@ -1,8 +1,8 @@
 <span id="top"></span>
 # Slice It Up
-*A TerrainControl Analysis by Mister_Tesseract, modified by the community*
+*A TerrainControl Analysis by Mister_Tesseract, modified by the community.*
 
-*This page has been copied from [here](https://docs.google.com/document/d/1pVqAE28zkS-eVFyxt3HtnLwEkJrGcPShEORhoGxZbOk/edit) over to the wiki.*
+*This page has been copied from [here](https://docs.google.com/document/d/1pVqAE28zkS-eVFyxt3HtnLwEkJrGcPShEORhoGxZbOk/edit) over to the wiki. Discuss this article in [this forum thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/43563-a-terrain-control-analysis/).*
 
 ## Table of contents
 * [Introduction](#introduction)
