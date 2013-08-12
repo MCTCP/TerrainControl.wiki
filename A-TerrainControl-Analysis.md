@@ -11,7 +11,7 @@
 * Border and Isle Biomes
 * BiomeRarity
 * BiomeColor
-* BiomeRivers
+* RiverBiome
 * BiomeTemperature and BiomeWetness
 * ReplaceToBiomeName
 * BiomeHeight
@@ -191,8 +191,8 @@ Note: I am not sure yet whether LandRarity works the same way or not.
 ## BiomeColor
 BiomeColor is used when you make a map in FromImage mode. I’m not covering this part for now as [mysource’s tutorials](http://kartwork.de/annocraft2165/index.html) explain an acceptable part of it. Using FromImage is highly recommended when you create the settings for your biomes (as you won’t have to search for them). Nonetheless here is a link for hexadecimal colors in case you want to create a FromImage template: http://www.allprofitallfree.com/color-wheel2.html
 
-## BiomeRivers
-Pretty much straightforward. Specifies whether rivers can cross this biome (true) or not (false).
+## RiverBiome
+Pretty much straightforward. Specifies what biome is used as river in this biome. Leave blank to disable rivers in this biome.
 
 ## BiomeTemperature and BiomeWetness
 Those two variables alter the foliage and grass color through the biome diagram.
@@ -362,13 +362,15 @@ Determines whether this biome should be filled with water at WorldWaterLevel. If
 Be careful : if two biomes that share a boundary that reaches below world water level and one of them has UseWorldWaterLevel set to true and the other biome has it set to false, you will have a wall of water at the boundary. This can be avoided by creating borders that will help for the transition.
 
 ## ReplacedBlocks
-ReplacedBlocks:2=3(100-128),13=20 means:
-- Between layers 100 and 128 included, replace all blocks with ID 2 to blocks with ID 3.
-- Replace all blocks with ID 13 with blocks with ID 20.
+`ReplacedBlocks:(GRASS,DIRT,100,128),(GRAVEL,GLASS)` means:
+
+* Between layers 100 and **127** included, replace all grass blocks to dirt blocks.
+* Replace all gravel blocks with glass blocks.
+
 This is applied before resource generation, so if for instance you replace all stone with, say, dirt, you will have to change occurences of stone with dirt or the ores won’t be able to generate.
 
 ## Biome visual settings
 SkyColor, WaterColor, GrassColor and FoliageColor. These allow you to change the colors, like it says. Note that GrassColor and FoliageColor will override the grass and foliage colors that are normally determined by BiomeTemperature and BiomeWetness. Here is a tool for converting colors into hexadecimal values : http://www.allprofitallfree.com/color-wheel2.html
 
 ## Credits
-mysource for the tutorials that helped me put the first toe in TerrainControl.
+mysource for the [tutorials](http://www.kartwork.de/annocraft2165/html/tutorial.html) that helped me put the first toe in TerrainControl.
