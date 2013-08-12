@@ -30,7 +30,7 @@
 ##<span id="introduction">Introduction</span>
 *[Back to top](#top)*
 
-Hello and thank you for your interest in this research about TerrainControl. I call it a “research” and not a “tutorial” because it is more than a tutorial in that it tries to understand how the plugin works beyond what you really need to make it work in a general purpose. It is also less than a tutorial because it doesn’t provide many how-to’s (but perhaps I will do that a little more in the future). My ambition with this research is that after reading this once it is complete, you should be able to understand the deep mechanics that rule the TerrainControl generator enough to make virtually every possible biome in Minecraft.
+Hello and thank you for your interest in this research about TerrainControl. I, Mister_Tesseract, call it a “research” and not a “tutorial” because it is more than a tutorial in that it tries to understand how the plugin works beyond what you really need to make it work in a general purpose. It is also less than a tutorial because it doesn’t provide many how-to’s (but perhaps I will do that a little more in the future). My ambition with this research is that after reading this once it is complete, you should be able to understand the deep mechanics that rule the TerrainControl generator enough to make virtually every possible biome in Minecraft.
 
 Why not a simple step-by-step tutorial? I see two main reasons for this.
 
@@ -51,7 +51,7 @@ I try to use generated map images (with the command /tc map) as much as possible
 5. Quit the game.
 6. Repeat from 2. until having enough measurements to have an accurate enough idea of the curve’s behaviour.
 
-What I am looking for in this research is pertinence in terms of utility and not necessarily finding the exact inflection point of a function. For example, sometimes I will indicate what happens if you set a value inferior to -0.25 for MaxAverageHeight, but if you go at -0.20 it won't change very much so I could have put -0.20 to be more precise in my work. But the value -0.25 is safe and precise enough to be used as a zero and the lost information is a low cost compared to the time it would take to find the limit with better precision. This is what I mean by ‘utility’.
+What I am looking for in this research is pertinence in terms of utility and not necessarily finding the exact inflection point of a function. For example, sometimes I will indicate what happens if you set a value inferior to -0.25 for `MaxAverageHeight`, but if you go at -0.20 it won't change very much so I could have put -0.20 to be more precise in my work. But the value -0.25 is safe and precise enough to be used as a zero and the lost information is a low cost compared to the time it would take to find the limit with better precision. This is what I mean by ‘utility’.
 
 This partially explains the absence of regular intervals in the tables. You will also find odd values like 3.62 followed by 4.0 which seem close enough but I kept the measurement made at 3.62 because it gives a better idea of how strong you have to go down from 256.
 
@@ -68,8 +68,8 @@ Conclusion: take every interpretation I make about this with a grain of salt. Th
 
 The values and effects provided here were determined with using this [WorldConfig.ini](http://pastebin.com/RdG7BEGx) with a flat, resourceless [PlainsBiomeConfig.ini](http://pastebin.com/npbudUdJ) biome. There are a few differences with default/vanilla settings:
 
-* WorldHeightBits = 8 (max land height = 28 = 256) so regular land will be at layer 128 (instead of 64 for vanilla Minecraft). The default value for this is usually 7, which prevents land from appearing above layer 128.
-* Almost every biome value is 0.0. The values that differ from zero are VolatilityWeight1 and VolatilityWeight2 because their default values are repectively 0.5 and 0.45. Sometimes BiomeVolatility is 0.1 instead of 0.0 because it looks like other variables are multiplied by BiomeVolatility and 0.0 would nullify them.
+* `WorldHeightBits` = 8 (max land height = 28 = 256) so regular land will be at layer 128 (instead of 64 for vanilla Minecraft). The default value for this is usually 7, which prevents land from appearing above layer 128.
+* Almost every biome value is 0.0. The values that differ from zero are `VolatilityWeight1` and `VolatilityWeight2` because their default values are repectively 0.5 and 0.45. Sometimes `BiomeVolatility` is 0.1 instead of 0.0 because it looks like other variables are multiplied by `BiomeVolatility` and 0.0 would nullify them.
 * No resources at all, for faster generation: it’s a lot of work for the computer to generate a new map at every game, and finding ores is of course not the objective. This is true for doing research like mine, but it is also true when it comes to creating custom biomes. There will be a point where you’ll be reloading a new map every 60 seconds and change the value by 0.05 in order to get the fine tune. Then you want to go as fast as possible and resource generation takes a lot of processing time. That is why ore, trees and mob distribution is the thing you want to create in last position in your biome, especially with a slow computer. Of course, when it will come to researching about ore generation, it will be included as well.
 
 ##<span id="generation-process">Generation Process</span>
@@ -77,7 +77,7 @@ The values and effects provided here were determined with using this [WorldConfi
 
 This part is about how I view how terrain generation works. I have acquired a good comprehension of it after reading this thread on the forums of dev.bukkit.org and I have developed my own way to formulating it but it’s basically the same explanation.
 
-I wanted to explain separately WorldConfig.ini and xBiomeConfig.ini but it’s not possible to do without gaps or redundancy so I’m going to explain both of them as a whole. You will just have to figure out yourself where each variable stands.
+I wanted to explain separately `WorldConfig.ini` and `xBiomeConfig.ini` but it’s not possible to do without gaps or redundancy so I’m going to explain both of them as a whole. You will just have to figure out yourself where each variable stands.
 
 One thing that I want to point at is that you can use any seed for TerrainControl. I noticed on the bukkit forums that some people kept using the seed “tim1998+steps1956” (which is not more special than any other seed). It is not mandatory at all. Every seed will work with TerrainControl, just like every seed works in the vanilla game.
 
@@ -85,17 +85,17 @@ The smallest unit of size that the generator can create is 1 chunk. By default, 
 
 **Important note:** the following description is not true for biomes set as Border or Isle, only for normal Biomes. Borders and Isles will be explained right after.
 
-At first, the world is a full Ocean. Once GenerationDepth is determined, the generator will add land areas (not biomes yet, only landmass) on that Ocean. This depends on three parameters : LandSize, LandRarity and LandFuzzy.
+At first, the world is a full Ocean. Once `GenerationDepth` is determined, the generator will add land areas (not biomes yet, only landmass) on that Ocean. This depends on three parameters: `LandSize`, `LandRarity` and `LandFuzzy`.
 
-LandRarity has “useful” values from 90 to 99 (100 if you want very little or no Ocean). It’s not a linear function, so below 94 it’s very difficult to find any land.
+`LandRarity` has “useful” values from 90 to 99 (100 if you want very little or no Ocean). It’s not a linear function, so below 94 it’s very difficult to find any land.
 
-LandSize will determine size of landmasses, and then the generator will add ice areas with IceSize the same way.
+`LandSize` will determine size of landmasses, and then the generator will add ice areas with `IceSize` the same way.
 
 IMAGE1
 
-LandFuzzy adds irregularities to the landmass borders (maybe biome borders ?). Its value has to be between 0 and GenerationDepth - LandSize because those irregularities use the accuracy of the generator. with value 0 there won’t be any fuzzy added to the land borders, and maximum LandFuzzy values will add lots of irregularities which size will vary from half of the landsize (LandSize -1) to 1 chunk.
+`LandFuzzy` adds irregularities to the landmass borders (maybe biome borders ?). Its value has to be between 0 and `GenerationDepth - LandSize` because those irregularities use the accuracy of the generator. with value 0 there won’t be any fuzzy added to the land borders, and maximum `LandFuzzy` values will add lots of irregularities which size will vary from half of the landsize `(LandSize - 1)` to 1 chunk.
 
-After that, the generator will fill in the biomes, from the largest (small BiomeSize value) to the tiniest (large BiomeSize value).
+After that, the generator will fill in the biomes, from the largest (small `BiomeSize` value) to the tiniest (large `BiomeSize` value).
 
 I’ve determined that the biggest sized item the generator can create will be roughly 2<sup>GenerationDepth</sup> times bigger than 1 chunk.
 
@@ -116,11 +116,11 @@ These are the results I got :
 <tr><td>12</td><td>269</td></tr>
 </table>
 
-If you look well you may notice that the distance doubles when increasing GenerationDepth by 1. In every direction it’s the same pattern.
+If you look well you may notice that the distance doubles when increasing `GenerationDepth` by 1. In every direction it’s the same pattern.
 
-The following table is a direct consequence of that. With a biome taken from the first line, you can find biomes smaller than half a chunk because of other settings. I made it with a special biome with a very high BiomeHeight. It made it easier to spot while researching for GenerationDepth and other size variables.
+The following table is a direct consequence of that. With a biome taken from the first line, you can find biomes smaller than half a chunk because of other settings. I made it with a special biome with a very high BiomeHeight. It made it easier to spot while researching for `GenerationDepth` and other size variables.
 
-Note that the same table can be used for BiomeSize and IceSize instead of LandSize.
+Note that the same table can be used for `BiomeSize` and `IceSize` instead of `LandSize`.
 
 Because the values in this table are theoretical, the size of biomes, land and iceland will differ from the values indicated here but a biome A with 1 more in BiomeSize  than a biome B will always have approximately 4 times the surface of biome B. I have still to determine an acceptable margin of error for this ; until then it should be accepted as a good enough approximation that two biomes with the same size class have a surface ratio inferior to 4, and two biomes with 1 in size class difference should have a surface ratio between 2 and 8.
 
@@ -139,10 +139,10 @@ Because the values in this table are theoretical, the size of biomes, land and i
 </table>
 
 Recap :
-* GenerationDepth : Largest possible size for an item.
-* GenerationDepth - Landsize : The bigger it is, the bigger the land size.
-* GenerationDepth - Icesize : The bigger it is, the bigger the ice size.
-* GenerationDepth - BiomeSize : The bigger it is, the bigger the biome size (not true for Isle Biomes).
+* `GenerationDepth` : Largest possible size for an item.
+* `GenerationDepth - Landsize`: The bigger it is, the bigger the land size.
+* `GenerationDepth - Icesize` : The bigger it is, the bigger the ice size.
+* `GenerationDepth - BiomeSize` : The bigger it is, the bigger the biome size (not true for Isle Biomes).
 * A decrease of 1 in size class means a double size in blocks.
 
 IMAGE2
@@ -150,42 +150,42 @@ IMAGE2
 ##<span id="icesize-and-ice-biomes">IceSize and Ice Biomes</span>
 *[Back to top](#top)*
 
-IceSize is another type of landmass that will be filled only with the biomes listed in IceBiomes. I’ll have to check this but I think that it doesn’t force you to put snow biomes in there ; nor will it make the biomes you put in the list snowy. It can be a handful workaround if you want two classes of biomes that don’t get mixed together. If I’m right, you could for instance have normal biomes and use IceBiomes to put a whole bunch of Nether-style biomes that will stick together in a large common area. This has to be investigated further, of course.
+`IceSize` is another type of landmass that will be filled only with the biomes listed in `IceBiomes`. It doesn’t force you to put snow biomes in there; nor will it make the biomes you put in the list snowy. It can be a handful workaround if you want two classes of biomes that don’t get mixed together. If I’m right, you could for instance have normal biomes and use `IceBiomes` to put a whole bunch of Nether-style biomes that will stick together in a large common area. This has to be investigated further, of course.
 
 ##<span id="border-and-isle-biomes">Border and Isle Biomes</span>
 *[Back to top](#top)*
 
 If you trust the previous chapter to add Border and Isle Biomes you will encounter several issues. On the bukkit dev forums, thedeadlytao had noticed there was a problem. This is an explanation for it.
 
-A biome that is set as a border appears only in specific biomes, as indicated in the biome config file (BiomeIsBorder:). When the generator reaches the size class of that border (reminder : the generator draws the biomes from the largest size class first, then goes more and more little until the smallest ones have been drawn), it proceeds to draw it within the boundaries of the biome of which it is the border, from the outside towards the center. The border size determines the distance from the edge to the center.
+A biome that is set as a border appears only in specific biomes, as indicated in the biome config file (`BiomeIsBorder`). When the generator reaches the size class of that border (reminder: the generator draws the biomes from the largest size class first, then goes more and more little until the smallest ones have been drawn), it proceeds to draw it within the boundaries of the biome of which it is the border, from the outside towards the center. The border size determines the distance from the edge to the center.
 
-Please have a look here: http://i.imgur.com/inpf4.png. This picture summarizes pretty well how the border is painted in another biome. This also explains why the border size should not be too close to the inner biome size, else the inner biome will disappear completely. The Border BiomeSize should be between GenerationDepth and the inner biome’s BiomeSize value + 1. If you set the maximum possible value (GenerationDepth) the Border will be approximately one chunk width.
+Please have a look here: http://i.imgur.com/inpf4.png. This picture summarizes pretty well how the border is painted in another biome. This also explains why the border size should not be too close to the inner biome size, else the inner biome will disappear completely. The Border `BiomeSize` should be between `GenerationDepth` and the inner biome’s `BiomeSize` value + 1. If you set the maximum possible value (`GenerationDepth`) the Border will be approximately one chunk width.
 
-I tried several settings for BiomeRarity on the border, but nothing happened. For now we’ll assume that BiomeRarity has absolutely no effect on borders but I’ll explore this more in depth later if possible.
+I tried several settings for `BiomeRarity` on the border, but nothing happened. For now we’ll assume that `BiomeRarity` has absolutely no effect on borders but I’ll explore this more in depth later if possible.
 
 Something rather important to note is that the border makes the inner biome smaller, so you might want to make the biome bigger before putting a border in it.
 
 Isle Biome : http://i.imgur.com/3DG10.png. Have first a look at the bottom of the picture (rarity 100).
 (please don’t pay attention to the blue biomes in this picture, they change because I was running several experiments at once but the relevant information here is given by the same colors as in the previous image, i.e. those colors: IMAGE3)
 
-Isle Biomes work pretty much the same way as Border Biomes. The generator tries to find the outer limits of the isle biome by going from the edge of the outer biome towards its center. Then it paints the isle biome inside of the limit (instead of outside like it does for Border Biomes). There is an example showing it approximately with distance arrows at the bottom of the picture. All this leads to the fact that **unlike other biomes, Isle Biome size increases with BiomeSize value**.
+Isle Biomes work pretty much the same way as Border Biomes. The generator tries to find the outer limits of the isle biome by going from the edge of the outer biome towards its center. Then it paints the isle biome inside of the limit (instead of outside like it does for Border Biomes). There is an example showing it approximately with distance arrows at the bottom of the picture. All this leads to the fact that **unlike other biomes, Isle Biome size increases with `BiomeSize` value**.
 
-If you set the maximum possible value (GenerationDepth) the remaining part of the outer biome will be a “border” of approximately one chunk width.
+If you set the maximum possible value (`GenerationDepth`) the remaining part of the outer biome will be a “border” of approximately one chunk width.
 
 In fact, the boundary law for Borders and Isles is exactly the same. If you take a Biome A and put a Border B and an Isle C in it with BiomeSizeB = BiomeSizeC, Biome A will completely disappear under the two others.
 
-BiomeRarity has an influence on surface distribution here (see next chapter). Also, if there are several Isle Biomes in the same Biome, they will not compete in order to appear (contrary to normal biomes). My theory is that the generator will put the Isle Biome which ID is lowest first (Biome IDs are integers, indicated in WorldConfig.ini).
+`BiomeRarity` has an influence on surface distribution here (see next chapter). Also, if there are several Isle Biomes in the same Biome, they will not compete in order to appear (contrary to normal biomes). My theory is that the generator will put the Isle Biome which ID is lowest first (Biome IDs are integers, indicated in WorldConfig.ini).
 
-NotBorderNear is a list of biomes you don’t want the border biome to touch. It works only on border biomes, so there is no simple way to prevent two normal biomes to share a boundary.
+`NotBorderNear` is a list of biomes you don’t want the border biome to touch. It works only on border biomes, so there is no simple way to prevent two normal biomes to share a boundary.
 
 ##<span id="biomerarity">BiomeRarity</span>
 *[Back to top](#top)*
 
-For normal Biomes: biomes of the same size class compete in order to appear on the map. Their BiomeRarity value will be used to weigh their probability of appearance. The value for BiomeRarity can go from 0 to BiomeRarityScale.
+For normal Biomes: biomes of the same size class compete in order to appear on the map. Their `BiomeRarity` value will be used to weigh their probability of appearance. The value for `BiomeRarity` can go from 0 to `BiomeRarityScale`.
 
 For Border Biomes: no effect. If several borders are set for the same biome, they will simply stack without overlapping. The first border drawn will be on the outside of the base biome, then the second one will be drawn on the outside of the remains of the base biome and so on. Their order is probably the same as their biomeID order.
 
-For Isle Biomes: I generated several maps and used the [ImageJ](hhttp://rsbweb.nih.gov/ij/) software with the [3D Color Inspector plugin](http://rsb.info.nih.gov/ij/plugins/color-inspector.html) in order to determine the surface distribution for each color. After eliminating the values for the other biomes represented in the map, these are my results (with the Border BiomeSize equal to GenerationDepth):
+For Isle Biomes: I generated several maps and used the [ImageJ](hhttp://rsbweb.nih.gov/ij/) software with the [3D Color Inspector plugin](http://rsb.info.nih.gov/ij/plugins/color-inspector.html) in order to determine the surface distribution for each color. After eliminating the values for the other biomes represented in the map, these are my results (with the Border `BiomeSize` equal to `GenerationDepth`):
 
 <table>
 <tr><th>Rarity</th><th>Measured covered area</th><th>Likely theoretical covered area</th></tr>
@@ -195,16 +195,16 @@ For Isle Biomes: I generated several maps and used the [ImageJ](hhttp://rsbweb.n
 <tr><td>97</td><td>12%</td><td>12.5%</td></tr>
 </table>
         
-As you can see, every decrease of 1 point from 100 divides the surface distribution of the biome by 2. Unfortunately, BiomeRarity must be an integer so it’s not possible to fine-tune it in order to have precise values such as 75% with just one biome.
+As you can see, every decrease of 1 point from 100 divides the surface distribution of the biome by 2. Unfortunately, `BiomeRarity` must be an integer so it’s not possible to fine-tune it in order to have precise values such as 75% with just one biome.
 
-There is a workaround for this, though. You can make a copy of the Isle biome file (with a different name, of course) with exactly the same settings except for BiomeRarity. If for instance you want it to cover 75% of the area, give BiomeRarity a value of 99 (50%) in the first Isle biome and 98 (25%) for the clone biome. Their total surface will be 50%+25% = 75%. (Not sure whether this works but it should).
+There is a workaround for this, though. You can make a copy of the Isle biome file (with a different name, of course) with exactly the same settings except for `BiomeRarity`. If for instance you want it to cover 75% of the area, give `BiomeRarity` a value of 99 (50%) in the first Isle biome and 98 (25%) for the clone biome. Their total surface will be 50%+25% = 75%. (Not sure whether this works but it should).
 
-Note: I am not sure yet whether LandRarity works the same way or not.
+Note: I am not sure yet whether `LandRarity` works the same way or not.
 
 ##<span id="biomecolor">BiomeColor</span>
 *[Back to top](#top)*
 
-BiomeColor is used when you make a map in FromImage mode. I’m not covering this part for now as [mysource’s tutorials](http://kartwork.de/annocraft2165/index.html) explain an acceptable part of it. Using FromImage is highly recommended when you create the settings for your biomes (as you won’t have to search for them). Nonetheless here is a link for hexadecimal colors in case you want to create a FromImage template: http://www.allprofitallfree.com/color-wheel2.html
+`BiomeColor` is used when you make a map in FromImage mode. I’m not covering this part for now as [mysource’s tutorials](http://kartwork.de/annocraft2165/index.html) explain an acceptable part of it. Using `FromImage` is highly recommended when you create the settings for your biomes (as you won’t have to search for them). Nonetheless here is a link for hexadecimal colors in case you want to create a `FromImage` template: http://www.allprofitallfree.com/color-wheel2.html
 
 ##<span id="riverbiome">RiverBiome</span>
 *[Back to top](#top)*
@@ -226,14 +226,14 @@ This one is important. If you give your map to someone who doesn’t have Terrai
 ##<span id="biomeheight">BiomeHeight</span>
 *[Back to top](#top)*
 
-Everything from BiomeVolatility to Volatility2 has value 0.0
+Everything from `BiomeVolatility` to `Volatility2` has value 0.0
 
     VolatilityWeight1:0.5
     VolatilityWeight2:0.45
 
 BiomeHeight influences what will be the zero floor level for this biome. If the Biome is flat the main altitude will be determined by this variable.
 
-Changes with BiomeHeight:
+Changes with `BiomeHeight`:
 
 <table>
 <tr><th>BiomeHeight</th><th>Most represented block level</th></tr>
@@ -264,17 +264,17 @@ This is only useful for relative altitude between biomes and according to the wa
 ##<span id="fracturehorizontal-and-fracturevertical">FractureHorizontal and FractureVertical</span>
 *[Back to top](#top)*
 
-Those two values appear in the WorldConfig.ini file. If you change them, they will have an effect on all the biomes.
+Those two values appear in the `WorldConfig.ini` file. If you change them, they will have an effect on all the biomes.
 
 ##<span id="biomevolatility">BiomeVolatility</span>
 *[Back to top](#top)*
 
-Everything else from BiomeHeight to Volatility2 has value 0.0
+Everything else from `BiomeHeight` to `Volatility2` has value 0.0
 
     VolatilityWeight1:0.5
     VolatilityWeight2:0.45
      
-Changes with BiomeVolatility:
+Changes with `BiomeVolatility`:
 
 <table>
 <tr><th>BiomeVolatility</th><th>Height amplitude</th></tr>
@@ -291,30 +291,30 @@ Changes with BiomeVolatility:
 <tr><td>10.0</td><td>Liquid</td></tr>
 </table>
 
-Note: BiomeVolatility seems to have no effect near the (0,0) coordinates for values near zero.
+Note: `BiomeVolatility` seems to have no effect near the (0,0) coordinates for values near zero.
 
 ##<span id="maxaverageheight-and-maxaveragedepth">MaxAverageHeight and MaxAverageDepth</span>
 *[Back to top](#top)*
 
-MaxAverageHeight behaves like a multiplicator applied to the height levels only for the part of the map that is above BiomeHeight.
+`MaxAverageHeight` behaves like a multiplicator applied to the height levels only for the part of the map that is above `BiomeHeight`.
 
-MaxAverageDepth is very similar to MaxAverageHeight except it works for slopes going down, i.e. the changes in altitude that go from BiomeHeight or any other lower value to any other lower value.
+`MaxAverageDepth` is very similar to `MaxAverageHeight` except it works for slopes going down, i.e. the changes in altitude that go from `BiomeHeight` or any other lower value to any other lower value.
 
-Example: with BiomeHeight:0.0 (block level about 128), MaxAverageDepth would concern slopes from 120 to 90, from 127 to 90, and from 87 to 20.
+Example: with `BiomeHeight:0.0` (block level about 128), `MaxAverageDepth` would concern slopes from 120 to 90, from 127 to 90, and from 87 to 20.
 
-A slope that goes from 140 to 120 for instance is split into 2 slopes from 140 to 128 and 128 to 120. The first one will be concerned with MaxAverageHeight and the other with MaxAverageDepth.
+A slope that goes from 140 to 120 for instance is split into 2 slopes from 140 to 128 and 128 to 120. The first one will be concerned with `MaxAverageHeight` and the other with `MaxAverageDepth`.
 
 IMAGE4
 
-In this graph, all slopes in green are considered going up and will be amplified or attenuated according to MaxAverageHeight. The blue ones are altered with MaxAverageDepth.
+In this graph, all slopes in green are considered going up and will be amplified or attenuated according to `MaxAverageHeight`. The blue ones are altered with `MaxAverageDepth`.
 
-Important: MaxAverageHeight depends on BiomeVolatility. It works only when BiomeVolatility is not zero.
-Every other value from BiomeHeight to Volatility2 has value 0.0 except for BiomeVolatility:0.1 because 0.0 would cancel MaxAverageHeight’s effect.
+Important: `MaxAverageHeight` depends on `BiomeVolatility`. It works only when `BiomeVolatility` is not zero.
+Every other value from `BiomeHeight` to `Volatility2` has value 0.0 except for `BiomeVolatility:0.1` because 0.0 would cancel `MaxAverageHeight`’s effect.
 
     VolatilityWeight1:0.5
     VolatilityWeight2:0.45
 
-Changes with MaxAverageHeight:
+Changes with `MaxAverageHeight`:
 
 <table>
 <tr><th>MaxAverageHeight</th><th>Block level reached by slopes</th></tr>
@@ -330,18 +330,18 @@ Changes with MaxAverageHeight:
 <tr><td>50.0</td><td>212</td></tr>
 </table>
 
-Also, it might be useful to note that MaxAverageHeight is a matter of height in a slope, not length. It means that if you take the same slope in a map generated with two different values of BiomeVolatility, the slope will grow in height, but not in length.
+Also, it might be useful to note that `MaxAverageHeight` is a matter of height in a slope, not length. It means that if you take the same slope in a map generated with two different values of `BiomeVolatility`, the slope will grow in height, but not in length.
 
 IMAGE5
 
-This means that the more you raise MaxAverageHeight, the more likely you will get cliffs in the terrain. In the same manner, raising MaxAverageDepth will eventually make pits in your terrain.
+This means that the more you raise `MaxAverageHeight`, the more likely you will get cliffs in the terrain. In the same manner, raising `MaxAverageDepth` will eventually make pits in your terrain.
 
 ##<span id="volatility1-and-volatility2">Volatility1 and Volatility2</span>
 *[Back to top](#top)*
 
-Volatility1 and Volatility2 both depend on BiomeVolatility. They work only when BiomeVolatility is not zero (which probably means there’s a multiplicator somewhere, so a change in BiomeVolatility will probably create a big change in the effect of Volatility1/2). It’s difficult to describe in a few words so I’ll just let the tables explain for me.
+`Volatility1` and `Volatility2` both depend on `BiomeVolatility`. They work only when `BiomeVolatility` is not zero (which probably means there’s a multiplicator somewhere, so a change in `BiomeVolatility` will probably create a big change in the effect of `Volatility1/2`). It’s difficult to describe in a few words so I’ll just let the tables explain for me.
 
-Changes with Volatility1:
+Changes with `Volatility1`:
 
 <table>
 <tr><th>Volatility1</th><th>Effect</th></tr>
@@ -354,7 +354,7 @@ Changes with Volatility1:
 <tr><td>500.0</td><td>Not so different from 100.0.</td></tr>
 </table>
 
-Changes with Volatility2:
+Changes with `Volatility2`:
 
 <table>
 <tr><th>Volatility2</th><th>Effect</th></tr>
@@ -370,32 +370,32 @@ Changes with Volatility2:
 ##<span id="customheightcontrol">CustomHeightControl</span>
 *[Back to top](#top)*
 
-CustomHeightControl is a tool for enabling/disabling some strata. On WorldHeightBits:8, there are 33 strata which makes them roughly 7.7 blocks thick each (this raises a big question by the way : why not a whole number of blocks ?). The first number is for the lowest stratum and the last one is for the top one.
+`CustomHeightControl` is a tool for enabling/disabling some strata. On `WorldHeightBits:8`, there are 33 strata which makes them roughly 7.7 blocks thick each (this raises a big question by the way: why not a whole number of blocks ?). The first number is for the lowest stratum and the last one is for the top one.
 
 The comments in the file explain how it should be used pretty well so I’m just going to paraphrase them: positive values will increase the chance of block spawning and negative values will decrease it.
 
-Like many other variables, this set of variables seems to act like a multiplicator. This one is very difficult to quantify and I have not thought of a method for this as of yet, so this is an example of one of my biomes called SkyDrops that uses CustomHeightControl:
+Like many other variables, this set of variables seems to act like a multiplicator. This one is very difficult to quantify and I have not thought of a method for this as of yet, so this is an example of one of my biomes called SkyDrops that uses `CustomHeightControl`:
 
     CustomHeightControl:-100.0,-100.0,-200.0,-300.0,-400.0,-500.0,-500.0,-350.0,-200.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-700.0,-600.0,-500.0,-400.0,-260.0,-210.0,-170.0,-120.0,-90.0,-60.0,-1500.0,-2000.0,-2000.0
 
-There are many other settings that make SkyDrops a special biome but what CustomHeightControl does here is that it kills off every landmass in the strata that appear in red, while it gives shape to the strata in blue. Here is a scheme:
+There are many other settings that make SkyDrops a special biome but what `CustomHeightControl` does here is that it kills off every landmass in the strata that appear in red, while it gives shape to the strata in blue. Here is a scheme:
 
 IMAGE6
 
-Keep in mind that the other values in my SkyDrops biome file are not default (it has a very high BiomeVolatility). Of course, if I used negative values here but positive values would have added landmass instead of removing it.
+Keep in mind that the other values in my SkyDrops biome file are not default (it has a very high `BiomeVolatility`). Of course, if I used negative values here but positive values would have added landmass instead of removing it.
 
-I’m thinking that maybe a good way to comprehend CustomHeightControl is this: let’s say you have a column naturally formed in your terrain. Using positive CustomHeightControl values will make the column more fat, and negative values will make it thinner.
+I’m thinking that maybe a good way to comprehend `CustomHeightControl` is this: let’s say you have a column naturally formed in your terrain. Using positive `CustomHeightControl` values will make the column more fat, and negative values will make it thinner.
 
 ##<span id="surfaceblock-and-groundblock">SurfaceBlock and GroundBlock</span>
 *[Back to top](#top)*
 
-Those values are meant to give the general appearance to your biome : use the block IDs for Surfaceblock and Groundblock. SurfaceBlock concerns the top layer of ground (generally grass) and GroundBlock gives value to the 3 (sometimes 4) block layers underneath it (generally dirt). Those variables cannot replace the stone underground ; use ReplacedBlocks instead.
+Those values are meant to give the general appearance to your biome: use the block IDs for `Surfaceblock` and `Groundblock`. `SurfaceBlock` concerns the top layer of ground (generally grass) and 'GroundBlock` gives value to the 3 (sometimes 4) block layers underneath it (generally dirt). Those variables cannot replace the stone underground; use `ReplacedBlocks` instead.
 
 ##<span id="useworldwaterlevel">UseWorldWaterLevel</span>
 *[Back to top](#top)*
 
-Determines whether this biome should be filled with water at WorldWaterLevel. If this is set to false, there will be water between WaterLevelMin and WaterLevelMax. In both cases, underground structures, caves and canyons will not be filled with water because they are dug into the terrain after terrain generation.
-Be careful : if two biomes that share a boundary that reaches below world water level and one of them has UseWorldWaterLevel set to true and the other biome has it set to false, you will have a wall of water at the boundary. This can be avoided by creating borders that will help for the transition.
+Determines whether this biome should be filled with water at WorldWaterLevel. If this is set to false, there will be water between `WaterLevelMin` and `WaterLevelMax`. In both cases, underground structures, caves and canyons will not be filled with water because they are dug into the terrain after terrain generation.
+Be careful: if two biomes that share a boundary that reaches below world water level and one of them has `UseWorldWaterLevel` set to true and the other biome has it set to false, you will have a wall of water at the boundary. This can be avoided by creating borders that will help for the transition.
 
 ##<span id="replacedblocks">ReplacedBlocks</span>
 *[Back to top](#top)*
@@ -410,7 +410,7 @@ This is applied before resource generation, so if for instance you replace all s
 ##<span id="biome-visual-settings">Biome visual settings</span>
 *[Back to top](#top)*
 
-SkyColor, WaterColor, GrassColor and FoliageColor. These allow you to change the colors, like it says. Note that GrassColor and FoliageColor will override the grass and foliage colors that are normally determined by BiomeTemperature and BiomeWetness. Here is a tool for converting colors into hexadecimal values : http://www.allprofitallfree.com/color-wheel2.html
+`SkyColor`, `WaterColor`, `GrassColor` and FoliageColor. These allow you to change the colors, like it says. Note that GrassColor and FoliageColor will override the grass and foliage colors that are normally determined by BiomeTemperature and BiomeWetness. Here is a tool for converting colors into hexadecimal values: http://www.allprofitallfree.com/color-wheel2.html
 
 ##<span id="credits">Credits</span>
 *[Back to top](#top)*
