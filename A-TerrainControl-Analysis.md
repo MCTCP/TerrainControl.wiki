@@ -271,44 +271,50 @@ Note: BiomeVolatility seems to have no effect near the (0,0) coordinates for val
 
 ## MaxAverageHeight and MaxAverageDepth
 MaxAverageHeight behaves like a multiplicator applied to the height levels only for the part of the map that is above BiomeHeight.
+
 MaxAverageDepth is very similar to MaxAverageHeight except it works for slopes going down, i.e. the changes in altitude that go from BiomeHeight or any other lower value to any other lower value.
-Example : with BiomeHeight:0.0 (block level about 128), MaxAverageDepth would concern slopes from 120 to 90, from 127 to 90, and from 87 to 20.
+
+Example: with BiomeHeight:0.0 (block level about 128), MaxAverageDepth would concern slopes from 120 to 90, from 127 to 90, and from 87 to 20.
+
 A slope that goes from 140 to 120 for instance is split into 2 slopes from 140 to 128 and 128 to 120. The first one will be concerned with MaxAverageHeight and the other with MaxAverageDepth.
 
+IMAGE4
+
 In this graph, all slopes in green are considered going up and will be amplified or attenuated according to MaxAverageHeight. The blue ones are altered with MaxAverageDepth.
-Important : MaxAverageHeight depends on BiomeVolatility. It works only when BiomeVolatility is not zero.
+
+Important: MaxAverageHeight depends on BiomeVolatility. It works only when BiomeVolatility is not zero.
 Every other value from BiomeHeight to Volatility2 has value 0.0 except for BiomeVolatility:0.1 because 0.0 would cancel MaxAverageHeight’s effect.
-VolatilityWeight1:0.5
-VolatilityWeight2:0.45
+
+    VolatilityWeight1:0.5
+    VolatilityWeight2:0.45
+
 Changes with MaxAverageHeight:
-MaxAverageHeight
-Block level reached by slopes
--50.0
-42
--20.0
-94
--10.0
-108
--5.0
-116
--1.0
-128, calm
-0.0
-128
-5.0
-136
-10.0
-149
-20.0
-167
-50.0
-212
+
+<table>
+<tr><th>MaxAverageHeight</th><th>Block level reached by slopes</th></tr>
+<tr><td>-50.0</td><td>42</td></tr>
+<tr><td>-20.0</td><td>94</td></tr>
+<tr><td>-10.0</td><td>108</td></tr>
+<tr><td>-5.0</td><td>116</td></tr>
+<tr><td>-1.0</td><td>128, calm</td></tr>
+<tr><td>0.0</td><td>128</td></tr>
+<tr><td>5.0</td><td>136</td></tr>
+<tr><td>10.0</td><td>149</td></tr>
+<tr><td>20.0</td><td>167</td></tr>
+<tr><td>50.0</td><td>212</td></tr>
+</table>
+
 Also, it might be useful to note that MaxAverageHeight is a matter of height in a slope, not length. It means that if you take the same slope in a map generated with two different values of BiomeVolatility, the slope will grow in height, but not in length.
 
+IMAGE5
+
 This means that the more you raise MaxAverageHeight, the more likely you will get cliffs in the terrain. In the same manner, raising MaxAverageDepth will eventually make pits in your terrain.
-Volatility1 and Volatility2
+
+## Volatility1 and Volatility2
 Volatility1 and Volatility2 both depend on BiomeVolatility. They work only when BiomeVolatility is not zero (which probably means there’s a multiplicator somewhere, so a change in BiomeVolatility will probably create a big change in the effect of Volatility1/2). It’s difficult to describe in a few words so I’ll just let the tables explain for me.
+
 Changes with Volatility1:
+
 Volatility1
 Effect
 <0
