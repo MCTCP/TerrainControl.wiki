@@ -346,14 +346,20 @@ Changes with Volatility2:
 
 ## CustomHeightControl
 CustomHeightControl is a tool for enabling/disabling some strata. On WorldHeightBits:8, there are 33 strata which makes them roughly 7.7 blocks thick each (this raises a big question by the way : why not a whole number of blocks ?). The first number is for the lowest stratum and the last one is for the top one.
-The comments in the file explain how it should be used pretty well so I’m just going to paraphrase them : positive values will increase the chance of block spawning and negative values will decrease it.
-Like many other variables, this set of variables seems to act like a multiplicator. This one is very difficult to quantify and I have not thought of a method for this as of yet, so this is an example of one of my biomes called SkyDrops that uses CustomHeightControl :
-CustomHeightControl:-100.0,-100.0,-200.0,-300.0,-400.0,-500.0,-500.0,-350.0,-200.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-700.0,-600.0,-500.0,-400.0,-260.0,-210.0,-170.0,-120.0,-90.0,-60.0,-1500.0,-2000.0,-2000.0
-There are many other settings that make SkyDrops a special biome but what CustomHeightControl does here is that it kills off every landmass in the strata that appear in red, while it gives shape to the strata in blue. Here is a scheme :
 
-Keep in mind that the other values in my SkyDrops biome file are not default (it has a very high BiomeVolatility).
-Of course, I used negative values here but positive values would have added landmass instead of removing it.
-I’m thinking that maybe a good way to comprehend CustomHeightControl is this : let’s say you have a column naturally formed in your terrain. Using positive CustomHeightControl values will make the column more fat, and negative values will make it thinner.
+The comments in the file explain how it should be used pretty well so I’m just going to paraphrase them: positive values will increase the chance of block spawning and negative values will decrease it.
+
+Like many other variables, this set of variables seems to act like a multiplicator. This one is very difficult to quantify and I have not thought of a method for this as of yet, so this is an example of one of my biomes called SkyDrops that uses CustomHeightControl:
+
+    CustomHeightControl:-100.0,-100.0,-200.0,-300.0,-400.0,-500.0,-500.0,-350.0,-200.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-3000.0,-700.0,-600.0,-500.0,-400.0,-260.0,-210.0,-170.0,-120.0,-90.0,-60.0,-1500.0,-2000.0,-2000.0
+
+There are many other settings that make SkyDrops a special biome but what CustomHeightControl does here is that it kills off every landmass in the strata that appear in red, while it gives shape to the strata in blue. Here is a scheme:
+
+IMAGE6
+
+Keep in mind that the other values in my SkyDrops biome file are not default (it has a very high BiomeVolatility). Of course, if I used negative values here but positive values would have added landmass instead of removing it.
+
+I’m thinking that maybe a good way to comprehend CustomHeightControl is this: let’s say you have a column naturally formed in your terrain. Using positive CustomHeightControl values will make the column more fat, and negative values will make it thinner.
 
 ## SurfaceBlock and GroundBlock
 Those values are meant to give the general appearance to your biome : use the block IDs for Surfaceblock and Groundblock. SurfaceBlock concerns the top layer of ground (generally grass) and GroundBlock gives value to the 3 (sometimes 4) block layers underneath it (generally dirt). Those variables cannot replace the stone underground ; use ReplacedBlocks instead.
@@ -366,7 +372,7 @@ Be careful : if two biomes that share a boundary that reaches below world water 
 
 
 ## ReplacedBlocks
-ReplacedBlocks:2=3(100-128),13=20 means :
+ReplacedBlocks:2=3(100-128),13=20 means:
 - Between layers 100 and 128 included, replace all blocks with ID 2 to blocks with ID 3.
 - Replace all blocks with ID 13 with blocks with ID 20.
 This is applied before resource generation, so if for instance you replace all stone with, say, dirt, you will have to change occurences of stone with dirt or the ores won’t be able to generate.
