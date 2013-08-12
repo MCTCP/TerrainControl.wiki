@@ -315,40 +315,30 @@ Volatility1 and Volatility2 both depend on BiomeVolatility. They work only when 
 
 Changes with Volatility1:
 
-Volatility1
-Effect
-<0
-No effect
-0.0
-Normal
-1.0
-Terrain slopes are a little unpredictable, they can be gentle or rough and make cliffs. There can be hungover pieces of land.
-10.0
-Pieces of dirt in the air and rather flat ground areas. A very “liquid” look in some areas.
-20.0
-Some plains and then some holes and high mountains. Some of the mountains can go up to 200 blocks high. They are thick and rarely crossed by tunnels, but there can be bridges between them above 128 height.
-100.0
-Gives a system of very deep and high caves until height 128, from which you can find some plateaus. Where there are no plateaus, the floor can dive down to bedrock. Upwards there are extreme mountains pretty much looking like Skylands with shelves every 16 blocks down from top layer. But the most interesting is certainly the shards everywhere through the air. Give it a try, it’s worth looking.
-500.0
-Not so different from 100.0.
-        Changes with Volatility2 :        
-Volatility2
-Effect
-<0
-No effect
-0.0
-Normal
-1.0
-Some hills
-5.0
-Some areas remain flat but some spots have become extreme. There are also rifts.
-10.0
-Still some flat areas. The extreme spots are even more extreme.
-100.0
-The terrain reaches layer 256 and can also go down to 0. The mountains are massive with a very liquid look and many galleries go through them but there still are some areas ; it looks like Volatility2 doesn’t work everywhere.
-Unlike with Volatility1, there are no shards mid-air.
-500.0
-Not so different from 100.0.
+<table>
+<tr><th>Volatility1</th><th>Effect</th></tr>
+<tr><td>&lt;0</td><td>No effect</td></tr>
+<tr><td>0.0</td><td>Normal</td></tr>
+<tr><td>1.0</td><td>Terrain slopes are a little unpredictable, they can be gentle or rough and make cliffs. There can be hungover pieces of land.</td></tr>
+<tr><td>10.0</td><td>Pieces of dirt in the air and rather flat ground areas. A very “liquid” look in some areas.</td></tr>
+<tr><td>20.0</td><td>Some plains and then some holes and high mountains. Some of the mountains can go up to 200 blocks high. They are thick and rarely crossed by tunnels, but there can be bridges between them above 128 height.</td></tr>
+<tr><td>100.0</td><td>Gives a system of very deep and high caves until height 128, from which you can find some plateaus. Where there are no plateaus, the floor can dive down to bedrock. Upwards there are extreme mountains pretty much looking like Skylands with shelves every 16 blocks down from top layer. But the most interesting is certainly the shards everywhere through the air. Give it a try, it’s worth looking.</td></tr>
+<tr><td>500.0</td><td>Not so different from 100.0.</td></tr>
+</table>
+
+
+Changes with Volatility2:
+
+<table>
+<tr><th>Volatility2</th><th>Effect</th></tr>
+<tr><td>&lt;0</td><td>No effect</td></tr>
+<tr><td>0.0</td><td>Normal</td></tr>
+<tr><td>1.0</td><td>Some hills</td></tr>
+<tr><td>5.0</td><td>Some areas remain flat but some spots have become extreme. There are also rifts.</td></tr>
+<tr><td>10.0</td><td>Still some flat areas. The extreme spots are even more extreme.</td></tr>
+<tr><td>100.0</td><td>The terrain reaches layer 256 and can also go down to 0. The mountains are massive with a very liquid look and many galleries go through them but there still are some areas; it looks like Volatility2 doesn’t work everywhere. Unlike with Volatility1, there are no shards mid-air.</td></tr>
+<tr><td>500.0</td><td>Not so different from 100.0.</td></tr>
+</table>
                 
 ## VolatilityWeight1 and VolatilityWeight
 
