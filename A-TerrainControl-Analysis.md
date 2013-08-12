@@ -19,12 +19,9 @@
 * BiomeVolatility
 * MaxAverageHeight and MaxAverageDepth
 * Volatility1 and Volatility2
-* VolatilityWeight1 and VolatilityWeight2
-* DisableBiomeHeight
 * CustomHeightControl
 * SurfaceBlock and GroundBlock
 * UseWorldWaterLevel
-* WaterBlock and IceBlock
 * ReplacedBlocks
 * Biome visual settings
 * Credits
@@ -339,10 +336,6 @@ Changes with Volatility2:
 <tr><td>100.0</td><td>The terrain reaches layer 256 and can also go down to 0. The mountains are massive with a very liquid look and many galleries go through them but there still are some areas; it looks like Volatility2 doesn’t work everywhere. Unlike with Volatility1, there are no shards mid-air.</td></tr>
 <tr><td>500.0</td><td>Not so different from 100.0.</td></tr>
 </table>
-                
-## VolatilityWeight1 and VolatilityWeight
-
-## DisableBiomeHeight
 
 ## CustomHeightControl
 CustomHeightControl is a tool for enabling/disabling some strata. On WorldHeightBits:8, there are 33 strata which makes them roughly 7.7 blocks thick each (this raises a big question by the way : why not a whole number of blocks ?). The first number is for the lowest stratum and the last one is for the top one.
@@ -368,9 +361,6 @@ Those values are meant to give the general appearance to your biome : use the bl
 Determines whether this biome should be filled with water at WorldWaterLevel. If this is set to false, there will be water between WaterLevelMin and WaterLevelMax. In both cases, underground structures, caves and canyons will not be filled with water because they are dug into the terrain after terrain generation.
 Be careful : if two biomes that share a boundary that reaches below world water level and one of them has UseWorldWaterLevel set to true and the other biome has it set to false, you will have a wall of water at the boundary. This can be avoided by creating borders that will help for the transition.
 
-## WaterBlock and IceBlock
-
-
 ## ReplacedBlocks
 ReplacedBlocks:2=3(100-128),13=20 means:
 - Between layers 100 and 128 included, replace all blocks with ID 2 to blocks with ID 3.
@@ -379,7 +369,6 @@ This is applied before resource generation, so if for instance you replace all s
 
 ## Biome visual settings
 SkyColor, WaterColor, GrassColor and FoliageColor. These allow you to change the colors, like it says. Note that GrassColor and FoliageColor will override the grass and foliage colors that are normally determined by BiomeTemperature and BiomeWetness. Here is a tool for converting colors into hexadecimal values : http://www.allprofitallfree.com/color-wheel2.html
-
 
 ## Credits
 mysource for the tutorials that helped me put the first toe in TerrainControl.
