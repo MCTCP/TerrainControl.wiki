@@ -91,7 +91,7 @@ At first, the world is a full Ocean. Once `GenerationDepth` is determined, the g
 
 `LandSize` will determine size of landmasses, and then the generator will add ice areas with `IceSize` the same way.
 
-IMAGE1
+![](http://i.imgur.com/lgANdfd.png)
 
 `LandFuzzy` adds irregularities to the landmass borders (maybe biome borders ?). Its value has to be between 0 and `GenerationDepth - LandSize` because those irregularities use the accuracy of the generator. with value 0 there won’t be any fuzzy added to the land borders, and maximum `LandFuzzy` values will add lots of irregularities which size will vary from half of the landsize `(LandSize - 1)` to 1 chunk.
 
@@ -145,7 +145,7 @@ Recap :
 * `GenerationDepth - BiomeSize` : The bigger it is, the bigger the biome size (not true for Isle Biomes).
 * A decrease of 1 in size class means a double size in blocks.
 
-IMAGE2
+![](http://i.imgur.com/r3dYDWQ.png)
 
 ##<span id="icesize-and-ice-biomes">IceSize and Ice Biomes</span>
 *[Back to top](#top)*
@@ -165,8 +165,8 @@ I tried several settings for `BiomeRarity` on the border, but nothing happened. 
 
 Something rather important to note is that the border makes the inner biome smaller, so you might want to make the biome bigger before putting a border in it.
 
-Isle Biome : http://i.imgur.com/3DG10.png. Have first a look at the bottom of the picture (rarity 100).
-(please don’t pay attention to the blue biomes in this picture, they change because I was running several experiments at once but the relevant information here is given by the same colors as in the previous image, i.e. those colors: IMAGE3)
+Isle Biome: http://i.imgur.com/3DG10.png. Have first a look at the bottom of the picture (rarity 100).
+(please don’t pay attention to the blue biomes in this picture, they change because I was running several experiments at once but the relevant information here is given by the same colors as in the previous image, i.e. those colors: ![](http://i.imgur.com/Bts2FLb.png))
 
 Isle Biomes work pretty much the same way as Border Biomes. The generator tries to find the outer limits of the isle biome by going from the edge of the outer biome towards its center. Then it paints the isle biome inside of the limit (instead of outside like it does for Border Biomes). There is an example showing it approximately with distance arrows at the bottom of the picture. All this leads to the fact that **unlike other biomes, Isle Biome size increases with `BiomeSize` value**.
 
@@ -304,7 +304,7 @@ Example: with `BiomeHeight:0.0` (block level about 128), `MaxAverageDepth` would
 
 A slope that goes from 140 to 120 for instance is split into 2 slopes from 140 to 128 and 128 to 120. The first one will be concerned with `MaxAverageHeight` and the other with `MaxAverageDepth`.
 
-IMAGE4
+![](http://i.imgur.com/pc4Q5rq.png)
 
 In this graph, all slopes in green are considered going up and will be amplified or attenuated according to `MaxAverageHeight`. The blue ones are altered with `MaxAverageDepth`.
 
@@ -332,7 +332,7 @@ Changes with `MaxAverageHeight`:
 
 Also, it might be useful to note that `MaxAverageHeight` is a matter of height in a slope, not length. It means that if you take the same slope in a map generated with two different values of `BiomeVolatility`, the slope will grow in height, but not in length.
 
-IMAGE5
+![](http://i.imgur.com/EjY0MsC.png)
 
 This means that the more you raise `MaxAverageHeight`, the more likely you will get cliffs in the terrain. In the same manner, raising `MaxAverageDepth` will eventually make pits in your terrain.
 
@@ -380,7 +380,7 @@ Like many other variables, this set of variables seems to act like a multiplicat
 
 There are many other settings that make SkyDrops a special biome but what `CustomHeightControl` does here is that it kills off every landmass in the strata that appear in red, while it gives shape to the strata in blue. Here is a scheme:
 
-IMAGE6
+![](http://i.imgur.com/kx6CneB.png)
 
 Keep in mind that the other values in my SkyDrops biome file are not default (it has a very high `BiomeVolatility`). Of course, if I used negative values here but positive values would have added landmass instead of removing it.
 
