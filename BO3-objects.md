@@ -181,4 +181,4 @@ ObjectRotation is the rotation in which the object will spawn - NORTH, SOUTH, EA
 
 The y-coordinate won't do anything if the `SpawnHeight` of the object that started the structure is set to `highestBlock` or `highestSolidBlock`. Instead, all branches will spawn on the highest (solid) block.
 
-Any object that can have branches won't execute it's spawn checks (`BlockCheck`, `LightCheck`, etc.). This had to be done because of technical restrictions ([see here](http://dev.bukkit.org/server-mods/terrain-control/forum/51193-strange-behavior-with-bo3-branching/?post=10)). However, starting from Terrain Control 2.4.13 the spawn checks will be executed, which can cause parts of the structures to be missing (it's not that the whole structure will be cancelled if one BO3 fails to spawn).
+Any object that can have branches will execute it's spawn checks (`BlockCheck`, `LightCheck`, etc.). However, if the object fails to spawn, it won't cancel the whole structure: just one part will be missing. This had to be done because of technical restrictions ([see here](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/51193-strange-behavior-with-bo3-branching/?post=10)).
