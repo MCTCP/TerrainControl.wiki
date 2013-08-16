@@ -40,7 +40,7 @@
       <ul>
         <!-- Beginner -->
         <li><a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation guide</a> - <em>Beginners</em></li>
-        <li><a href="/Wickth/TerrainControl/wiki/Beginners'-tutorial-without-the-UI">Beginners' tutorial</a> - <em>Beginners</em></li>
+        <li><a href="/Wickth/TerrainControl/wiki/Beginners-tutorial">Beginners tutorial</a> - <em>Beginners</em></li>
          <li><a href="/Wickth/TerrainControl/wiki/Common-problems">Common problems</a> - <em>Beginners</em></li>
 
         <!-- Intermediate -->
