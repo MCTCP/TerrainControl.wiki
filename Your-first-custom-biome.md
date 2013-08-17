@@ -12,9 +12,9 @@ If you restart the server/game now, you'll see that a new file in the BiomeConfi
 
 `NormalBiomes:Desert,Forest,Extreme Hills,Swampland,Plains,Taiga,Jungle,Flowerfield`
 
-Make sure the server is closed/world is unloaded, remove the region folder inside the world folder and start  the server/load the world again. If use the command `/tp -1010 78 -11` to teleport to that location, you can see the custom biome. It doesn't look very nice yet, but hey, we haven't yet changed any settings:
+Make sure the server is closed/world is unloaded, remove the region folder inside the world folder and start  the server/load the world again. If use the command `/tp -1010 78 -11` to teleport to that location, you can see the custom biome. It doesn't look very nice yet, but hey, we haven't yet changed any settings of the biome:
 
-IMAGE
+[![](http://i.imgur.com/nqYR66C.png)](http://imgur.com/nqYR66C)
 
 If you aren't using the Terrain Control mod on singleplayer, the colors will look a little bit different.
 
@@ -24,13 +24,13 @@ For this tutorial, we aren't going to use the color settings. Terrain Control ha
 
 Make sure the server is closed/world is unloaded, remove the region folder inside the world folder and start  the server/load the world again. If use the command `/tp -1010 78 -11` to teleport to that location, you can now see that the biome is a lot greener:
 
-IMAGE
+[![](http://i.imgur.com/5HUfxmN.png)](http://imgur.com/5HUfxmN)
 
 Now we are going to make the biome a bit more hilly. Open up the `FlowerfieldBiomeConfig.ini` again and set `BiomeVolatility` to `0.5`. If you would take a look now, you'll see that the land drops below sea level now on some places. We don't want this, so to fix this we raise the biome a bit, without making it more hilly. Set `BiomeHeight` to `0.5` to make the biome a bit higher.
 
 Close the server/world, remove the region folder and open the server/world again. You should now see some hills:
 
-IMAGE
+[![](http://i.imgur.com/Lc2crN1.png)](http://imgur.com/Lc2crN1)
 
 Now we are going to add some resources to the biome. Terrain Control has a powerful resource system. It consists of a long list of resources. Each resource can be an ore, a plant, a tree, a small lake, etc. Almost all resources have a frequency setting which tells how many times that resource must be processed for the chunk. Almost all resources also have a rarity setting, which determines the chance of success for each attempt. Usually the terrain is another limiting factor: if there is not enough space for a tree there, it simply won't spawn, regardless of a rarity of 100.
 
@@ -64,7 +64,7 @@ This should add 40 red roses and 80 yellow flowers to each chunk. Of course, the
 
 Nevertheless, if you close the server/world, remove the region folder and open the server/world again, you should see this:
 
-IMAGE
+[![](http://i.imgur.com/TzIKobm.png)](http://imgur.com/TzIKobm)
 
 That are a lot of flowers! Let's add some tall grass as well to the biome. There is already a tall grass resource in the resources queue, so let's just increase the frequency of that resource. Change this line:
 
@@ -76,7 +76,7 @@ To this line: *(note that the 10 is replaced with the 80)*
 
 Close the server/world, remove the region folder and open the server/world again. Looks a lot better, doesn't it:
 
-IMAGE
+[![](http://i.imgur.com/xEsSpEP.png)](http://imgur.com/xEsSpEP)
 
 We're almost done with this tutorial, but we still want to add some trees. Without trees, it is very difficult to survive in a biome. The syntax of the tree resource is as follows:
 
@@ -94,13 +94,13 @@ This means that there is just one attempt in each chunk. In that attempt, there 
 
 Close the server/world, remove the region folder and open the server/world again. Our biome is now technically finished:
 
-IMAGE
+[![](http://i.imgur.com/KFJM2Of.png)](http://imgur.com/KFJM2Of)
 
 However, if you are on Bukkit and use the command `/tc map`, the biome will show up as a block biome. You can change this by choosing another color for the `BiomeColor` setting. We will use `0xb8e65c`. Close the server/world, remove the region folder and open the server/world again. Execute the command `/tc map`. You should get a map like this one:
 
-IMAGE
+[![](http://i.imgur.com/5hp3qKQ.png)](http://imgur.com/5hp3qKQ)
 
-Congratulations, you have just created your own custom biome! You can now create as many custom biomes as you want. Some additional tips:
+Congratulations, you have just created your own custom biome! You can now create as many custom biomes as you want. You know how to create hills, forests, grass, flowers, etc. Some additional tips:
 
 * `BiomeTemperature:0` will cause the biome to be covered by snow. However, people without the TC mod on the client will see snow on the ground, but rain in the air. To fix this you can use `ReplaceToBiomeName:Taiga`.
 * Water is generated when the terrain falls under the sea level. Using the `BiomeVolatility` and `BiomeHeight` settings you can best control how the land is shaped.
