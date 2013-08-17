@@ -46,4 +46,4 @@ Maybe the stone in the cliff annoys you, wouldn't sandstone look better? Close t
 
 ![Hilly desert without stone](http://i.imgur.com/LLu5o.png)
 
-Now you have seen a tiny bit of the power of Terrain Control. It's time for the next step! If you just want to know what each setting does, you can take a look at the other settings in [[WorldConfig]] and the [[BiomeConfigs]]. On the [[home page|Home]] you could also find a lot of (external) tutorials. The [[examples]] page might also be useful.
+Now you have seen a tiny bit of the power of Terrain Control. It's time for the next step! If you just want to know what each setting does, you can take a look at the other settings in [[WorldConfig]] and the [[BiomeConfigs]]. If you want to start creating custom biomes, you should read [[this tutorial|Your first custom biome]], which start at the point where this tutorial ends. On the [[home page|Home]] you could also find a lot of other (external) tutorials. The [[examples]] page might also be useful.
