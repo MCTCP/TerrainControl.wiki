@@ -41,7 +41,8 @@
         <!-- Beginner -->
         <li><a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation guide</a> - <em>Beginners</em></li>
         <li><a href="/Wickth/TerrainControl/wiki/Beginners-tutorial">Beginners tutorial</a> - <em>Beginners</em></li>
-         <li><a href="/Wickth/TerrainControl/wiki/Common-problems">Common problems</a> - <em>Beginners</em></li>
+        <li><a href="/Wickth/TerrainControl/wiki/Your-first-custom-biome">Your first custom biome</a> - <em>Beginners</em></li>
+        <li><a href="/Wickth/TerrainControl/wiki/Common-problems">Common problems</a> - <em>Beginners</em></li>
 
         <!-- Intermediate -->
         <li><a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image">How to create a world from an image</a> - <em>Intermediate</em></li>
