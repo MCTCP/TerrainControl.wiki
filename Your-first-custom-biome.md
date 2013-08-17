@@ -72,7 +72,7 @@ That are a lot of flowers! Let's add some tall grass as well to the biome. There
 
 To this line: *(note that the 10 is replaced with the 80)*
 
-   Grass(LONG_GRASS,1,80,100.0,GRASS,DIRT)
+    Grass(LONG_GRASS,1,80,100.0,GRASS,DIRT)
 
 Close the server/world, remove the region folder and open the server/world again. Looks a lot better, doesn't it:
 
@@ -88,7 +88,7 @@ Some tree types have bad names. For example, `Forest` is actually a birch tree. 
 
 Add this line to the end of the resources queue:
 
-   Tree(1,Forest,4,Tree,4)
+    Tree(1,Forest,4,Tree,4)
 
 This means that there is just one attempt in each chunk. In that attempt, there is a 4% chance that the birch spawns (provided the terrain is suitable for that tree). If the birch tree doesn't spawn, there is a 4% chance that a normal oak tree will spawn.
 
