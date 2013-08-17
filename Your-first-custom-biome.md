@@ -1,6 +1,6 @@
-In this tutorial we are going to create our first custom biome. In the previous tutorial we modified the standard desert to be more hilly and to have sandstone instead of stone. We will now create a hilly area with a lot of flowers and some trees.
+In this tutorial we are going to create our first custom biome. In the [[previous tutorial|Beginners tutorial]] we modified the standard desert to be more hilly and to have sandstone instead of stone. We will now create a hilly area with a lot of flowers and some trees.
 
-You can continue working on the world of the [[previous tutorial|Beginners tutorial]]. Alternatively, you can create a new world with the seed `12`. Make sure that the `GenerationDepth` setting (found in the WorldConfig.ini) is set to `12` too. This will make the biomes bigger. If you have done that correctly, the coordinates found in the tutorial will work for you. If not, you will find yourself lost in some other biome and you'll have to search around a lot.
+You can continue working on the world of the previous tutorial. Alternatively, you can create a new world with the seed `12`. Make sure that the `GenerationDepth` setting (found in the WorldConfig.ini) is set to `12` too. This will make the biomes bigger. If you have done that correctly, the coordinates found in the tutorial will work for you. If not, you will find yourself lost in some other biome and you'll have to search around a lot.
 
 We'll start by adding the custom biome to the biome lists. The first list we are going to modify is the `CustomBiomes` list. Open up the WorldConfig.ini file and search for that setting. Edit the line with `CustomBiomes` to look like this:
 
