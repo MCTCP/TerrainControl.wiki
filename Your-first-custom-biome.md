@@ -27,3 +27,32 @@ Make sure the server is closed/world is unloaded, remove the region folder insid
 IMAGE
 
 Now we are going to make the biome a bit more hilly. Open up the `FlowerfieldBiomeConfig.ini` again and set `BiomeVolatility` to `0.5`. If you would take a look now, you'll see that the land drops below sea level now on some places. We don't want this, so to fix this we raise the biome a bit, without making it more hilly. Set `BiomeHeight` to `0.5` to make the biome a bit higher.
+
+Close the server/world, remove the region folder and open the server/world again. You should now see some hills:
+
+IMAGE
+
+Now we are going to add some resources to the biome. Terrain Control has a powerful resource system. It consists of a long list of resources. Each resource can be an ore, a plant, a tree, a small lake, etc. Almost all resources have a frequency setting which tells how many times that resource must be processed for the chunk. Almost all resources also have a rarity setting, which determines the chance of success for each attempt. Usually the terrain is another limiting factor: if there is not enough space for a tree there, it simply won't spawn, regardless of a rarity of 100.
+
+Resources use the function syntax, which is also used on some other places in the configs. It works like this:
+
+`NameOfFunction(parameter,parameter,parameter,...)`
+
+If you already have experience with a spreadsheet program like Microsoft Excel, this syntax should be familiar. Each parameter does affects something in the resource.
+
+All resources placed together form a list, called the resources queue. It is out of the scope of this tutorial to explain every possible resource (see [[this page|Resources queue]] for that), but some interesting resources for our plant biome will be described.
+
+Flowers are single block resources in Minecraft. In the resources queue there are two resources designed for single-block things. `Grass` is easier to work with than Plant, but it can only spawn on top of the terrain. `Plant` chooses a random height between it' min and max height and then looks whether the location is suitable. `Grass` simply places itself on the highest block, which it can look up from the heightmap.
+
+For some reason Mojang placed flowers using the `Plant` resource in Minecraft. There is no reason for us to do the same, we are going to use the `Grass` resource. The syntax of the `Grass` resource is as follows:
+
+`Grass(Block,BlockData,Frequency,Rarity,BlockSource[,BlockSource2,BlockSource3.....])`
+
+`Block` is the id or name of the block to spawn. `BlockData` is the block data from 0 to 15. `Frequency` and `Rarity` were just explained a few paragraphs back. `BlockSource` is the block to spawn on.
+
+First of all, we remove the standard lines with flowers, as we are not going to use the `Plant` resource for them. Remove these two lines from the resources queue:
+
+   Plant(RED_ROSE,2,100.0,0,128,GRASS,DIRT,SOIL)
+   Plant(YELLOW_FLOWER,2,100.0,0,128,GRASS,DIRT,SOIL)
+
+And add the following `Grass` resources:
