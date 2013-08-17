@@ -50,9 +50,60 @@ For some reason Mojang placed flowers using the `Plant` resource in Minecraft. T
 
 `Block` is the id or name of the block to spawn. `BlockData` is the block data from 0 to 15. `Frequency` and `Rarity` were just explained a few paragraphs back. `BlockSource` is the block to spawn on.
 
-First of all, we remove the standard lines with flowers, as we are not going to use the `Plant` resource for them. Remove these two lines from the resources queue:
+First of all, we remove the standard lines with flowers, as we are not going to use the `Plant` resource for them. *Remove* these two lines from the resources queue:
 
-   Plant(RED_ROSE,2,100.0,0,128,GRASS,DIRT,SOIL)
-   Plant(YELLOW_FLOWER,2,100.0,0,128,GRASS,DIRT,SOIL)
+    Plant(RED_ROSE,2,100.0,0,128,GRASS,DIRT,SOIL)
+    Plant(YELLOW_FLOWER,2,100.0,0,128,GRASS,DIRT,SOIL)
 
-And add the following `Grass` resources:
+And add the following `Grass` resources at the end of the resources queue:
+
+    Grass(RED_ROSE,0,40,100,GRASS)
+    Grass(YELLOW_FLOWER,0,80,100,GRASS)
+
+This should add 40 red roses and 80 yellow flowers to each chunk. Of course, the terrain is not always suitable, so we'll see less flowers. Another thing is that on each attempt a random location in the chunk is choses, which means that it can choose a location that already has a flower!
+
+Nevertheless, if you close the server/world, remove the region folder and open the server/world again, you should see this:
+
+IMAGE
+
+That are a lot of flowers! Let's add some tall grass as well to the biome. There is already a tall grass resource in the resources queue, so let's just increase the frequency of that resource. Change this line:
+
+    Grass(LONG_GRASS,1,10,100.0,GRASS,DIRT)
+
+To this line: *(note that the 10 is replaced with the 80)*
+
+   Grass(LONG_GRASS,1,80,100.0,GRASS,DIRT)
+
+Close the server/world, remove the region folder and open the server/world again. Looks a lot better, doesn't it:
+
+IMAGE
+
+We're almost done with this tutorial, but we still want to add some trees. Without trees, it is very difficult to survive in a biome. The syntax of the tree resource is as follows:
+
+`Tree(Frequency,TreeType,TreeType_Chance[,Additional_TreeType,Additional_TreeType_Chance.....])`
+
+It has a nifty syntax to specify what trees you want. For each attempt (there are `Frequency` attempts), it first chooses the first `TreeType`. If this `Treetype` fails to spawn, either because of the `TreeType_Chance` (this is a success percentage) or because of unsuitable terrain, it continues to the next one, the `Additional_TreeType`. If that tree also fails to spawn, it continues to the next one. This continues until all tree types in the list have been processed.
+
+Some tree types have bad names. For example, `Forest` is actually a birch tree. `Tree` is simply an oak tree.
+
+Add this line to the end of the resources queue:
+
+   Tree(1,Forest,4,Tree,4)
+
+This means that there is just one attempt in each chunk. In that attempt, there is a 4% chance that the birch spawns (provided the terrain is suitable for that tree). If the birch tree doesn't spawn, there is a 4% chance that a normal oak tree will spawn.
+
+Close the server/world, remove the region folder and open the server/world again. Our biome is now technically finished:
+
+IMAGE
+
+However, if you are on Bukkit and use the command `/tc map`, the biome will show up as a block biome. You can change this by choosing another color for the `BiomeColor` setting. We will use `0xb8e65c`. Close the server/world, remove the region folder and open the server/world again. Execute the command `/tc map`. You should get a map like this one:
+
+IMAGE
+
+Congratulations, you have just created your own custom biome! You can now create as many custom biomes as you want. Some additional tips:
+
+* `BiomeTemperature:0` will cause the biome to be covered by snow. However, people without the TC mod on the client will see snow on the ground, but rain in the air. To fix this you can use `ReplaceToBiomeName:Taiga`.
+* Water is generated when the terrain falls under the sea level. Using the `BiomeVolatility` and `BiomeHeight` settings you can best control how the land is shaped.
+* Take a look in the configs of the default biomes to see how a certain effect is achieved. The downloads thread in the TC forums is also a valuable resource.
+
+Good luck!
