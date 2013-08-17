@@ -100,6 +100,8 @@ However, if you are on Bukkit and use the command `/tc map`, the biome will show
 
 [![](http://i.imgur.com/5hp3qKQ.png)](http://imgur.com/5hp3qKQ)
 
+If you had any problems recreating this world, you can download the completed version [here](https://dl.dropboxusercontent.com/u/23288978/terraincontrol/yourfirstcustombiome.zip).
+
 Congratulations, you have just created your own custom biome! You can now create as many custom biomes as you want. You know how to create hills, forests, grass, flowers, etc. Some additional tips:
 
 * `BiomeTemperature:0` will cause the biome to be covered by snow. However, people without the TC mod on the client will see snow on the ground, but rain in the air. To fix this you can use `ReplaceToBiomeName:Taiga`.
