@@ -169,16 +169,66 @@ There are several keywords available which can be used as an object name in all 
 > Require a certain light level on a certain position. Light values are inclusive, so `LightCheck(0,0,0,5,7)` requires a light level of 5, 6 or 7 at the BO3 origin.
 
 ###<a name="branches"></a>Branches
-When using the CustomStructure resource these objects (called branches) will be attached to the current object. Those branches are also able to have branches. While individual objects cannot be larger than a chunk (16x256x16) structures can be much larger, up to 11x11 chunks.
-
-The syntax is:
-
-`Branch(x,y,z,ObjectName,ObjectRotation,ObjectChance[,AnotherObjectName,ObjectRotation,ObjectChance[,...]])`
-
-ObjectName is the name of another object. It doesn't have to be a BO3 object, it can also be a BO2 object.
-
-ObjectRotation is the rotation in which the object will spawn - NORTH, SOUTH, EAST or WEST. This is relative to the object it is attached to. The `RotateRandomly` setting of the branch is ignored.
+When using the CustomStructure resource these objects ,called branches, will be attached to the current object. Those branches are also able to have branches. While individual objects cannot be larger than a chunk (16x256x16) structures can be much larger, up to 11x11 chunks.
 
 The y-coordinate won't do anything if the `SpawnHeight` of the object that started the structure is set to `highestBlock` or `highestSolidBlock`. Instead, all branches will spawn on the highest (solid) block.
 
 Any object that can have branches will execute it's spawn checks (`BlockCheck`, `LightCheck`, etc.). However, if the object fails to spawn, it won't cancel the whole structure: just one part will be missing. This had to be done because of technical restrictions ([see here](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/51193-strange-behavior-with-bo3-branching/?post=10)).
+
+As of 2.5.0 there are two types of Branching, `Branch(...)` and `WeightedBranch(...)`
+
+#####Branch(...)
+Syntax (Pre-2.5.0):
+
+`Branch(x,y,z,ObjectName,ObjectRotation,ObjectChance[,AnotherObjectName,ObjectRotation,ObjectChance[,...]])`
+
+Syntax (As of 2.5.0):
+
+`Branch(x,y,z,ObjectName,ObjectRotation,ObjectChance[,AnotherObjectName,ObjectRotation,ObjectChance[,...]][,IndividualChance])`
+
+***
+
+<u>ObjectName</u>: &emsp; The name of another object to be spawned as a branch. It doesn't have to be a BO3 object, it can also be a BO2 object.
+
+***
+
+<u>ObjectRotation</u>: &emsp; The rotation in which the object will spawn - NORTH, SOUTH, EAST or WEST. This is relative to the object it is attached to. The `RotateRandomly` setting of the branch is ignored.
+
+***
+
+<u>ObjectChance</u>: &emsp; The number out of 100 that you wish an object to spawn out of (As of 2.5.0, you may use decimal numbers, i.e. `33.33`). This is an **object _independent_ chance**; that is, ObjectName is given a chance to spawn and if it fails, a new random is generated for each subsequent object and is given a chance to spawn. This will continue until a successful spawn or all objects have been given a chance to spawn.
+
+Example: `Branch(x,y,z,Branch1,NORTH,50,Branch2,NORTH,75)`
+
+This will give Branch1 a 50/100 chance to spawn, if this fails Branch2 will be given a 75/100 chance to spawn, and if that fails nothing will spawn.
+
+***
+
+<u>IndividualChance</u>: &emsp; Looking at ObjectChance, notice that it is out of 100. With IndividualChance, you can change this 100 to be whatever you want. This value can be either an integer or decimal.
+
+Example: `Branch(x,y,z,Branch1,NORTH,1.5,Branch2,NORTH,3.25,5)`
+
+This will give Branch1 a 1.5 in 5 chance to spawn, if this fails Branch2 will be given a 3.25 in 5 chance to spawn, and if that fails nothing will spawn.
+
+***
+
+#####WeightedBranch(...)
+Syntax (As of 2.5.0):
+
+`Branch(x,y,z,ObjectName,ObjectRotation,ObjectChance[,AnotherObjectName,ObjectRotation,ObjectChance[,...]][,TotalChance])`
+
+***
+
+<u>ObjectChance</u>: &emsp; The number out of the sum of all ObjectChance''s that you wish an object to spawn out of. This is an **object _dependent_ chance**; that is, ObjectName is given a chance to spawn and if it fails, each subsequent object is given a chance to spawn from the same random number out of the sum of chances. This will continue until a successful spawn or all objects have been given a chance to spawn.
+
+Example: `WeightedBranch(x,y,z,Branch1,NORTH,50,Branch2,NORTH,75)`
+
+This results in Branch1 having a 50/125 chance to spawn (125 is from 50+75) and Branch2 will have a 75/125 chance to spawn. A spawn is guaranteed to happen.
+
+***
+
+<u>TotalChance</u>: &emsp; Looking at ObjectChance, notice that it is out of the sum of ObjectChances. This prevents you from having a chance for nothing to spawn. With TotalChance, you can change this to be whatever you want. This value can be either an integer or decimal.
+
+Example: `Branch(x,y,z,Branch1,NORTH,1.5,Branch2,NORTH,3.25,5)`
+
+This result in Branch1 having a 1.5 in 5 chance to spawn, Branch2 will have a 3.25 in 5 chance to spawn, and there is a 0.25 in 5 chance that nothing will spawn.
