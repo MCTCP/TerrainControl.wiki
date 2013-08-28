@@ -33,5 +33,4 @@
   * Forge singleplayer
   * Forge multiplayer (note: no multiworld support)
   * Spigot
-  * Libigot
-  * MCPC+ (use dev build on homepage)
+  * MCPC+
