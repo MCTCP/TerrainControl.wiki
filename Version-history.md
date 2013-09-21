@@ -7,12 +7,27 @@
 * [Biome Mod](#bm)
 
 ## Most stable build for each Minecraft version 
-[2.4.14 for MC 1.6.2](#tc-2-4-14) - [2.4.12 for MC 1.5.2](#tc-2-4-12) - [2.4.10 for MC 1.5.1](#tc-2-4-10) - [2.4.8 for MC 1.5.0](#tc-2-4-8) - [2.3.7 for MC 1.4.7](#tc-2-3-7) - [2.3.6 for MC 1.4.6](#tc-2-3-6) - [2.3.4 for MC 1.4.5](#tc-2-3-4) - [2.2.4 for MC 1.3.1](#tc-2-2-4) - [2.1.8 for MC 1.2.5](#tc-2-1-8)
+[2.5.0 for MC 1.6.4](#tc-2-5-0-dev) - [2.4.14 for MC 1.6.2](#tc-2-4-14) - [2.4.12 for MC 1.5.2](#tc-2-4-12) - [2.4.10 for MC 1.5.1](#tc-2-4-10) - [2.4.8 for MC 1.5.0](#tc-2-4-8) - [2.3.7 for MC 1.4.7](#tc-2-3-7) - [2.3.6 for MC 1.4.6](#tc-2-3-6) - [2.3.4 for MC 1.4.5](#tc-2-3-4) - [2.2.4 for MC 1.3.1](#tc-2-2-4) - [2.1.8 for MC 1.2.5](#tc-2-1-8)
 
 ##<a name="wiki-tc"></a>Terrain Control
 *[Back to top](#top)*
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. For version 2.2 and 2.3, Khoorn was using [this thread on the forums](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/45632-terrain-control-2-4/) was being used instead. For version 2.5 [this thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/55872-terrain-control-2-5/) is used. You can get a list of all development builds since March 2012 [here](https://dl.dropbox.com/u/23288978/tcdownloads/downloads.html).
+
+###<span id="tc-2-5-0-dev">2.5.0 (development version) for Minecraft 1.6.4</span>
+* Added `RandomRivers` to control whether rivers follow biome borders.
+* Added `SmoothRadius` to control height transitions between biomes.
+* Added `ImprovedRivers`. When this is enabled...
+* &nbsp;&nbsp;&nbsp;...the technical river biomes are no longer used in the world.
+* &nbsp;&nbsp;&nbsp;...new height, volatility and water settings are enabled in the biome config where the river is currently flowing through
+* Added a `TerrainControl.ini` file next to the GlobalObjects directory. It just has some logging settings for now.
+* Fixed caves now always following the height limits (thanks Brokkonaut!).
+* Fixed Liquid resource (thanks Brokkonaut!).
+* Fixed BO3s part of a structure ignoring their own height limits.
+* Fixed crash in UnderGroundLake when `minSize > maxSize`.
+* Updated to Minecraft 1.6.4.
+
+[Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/28-terrain-control-v2-5/)
 
 ###<span id="tc-2-4-14">2.4.14 for Minecraft 1.6.2</span>
 * Removed the small water lakes from the desert in the default configs. This is to reflect a change made by Mojang to the vanilla generator.
