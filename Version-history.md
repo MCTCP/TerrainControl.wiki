@@ -18,10 +18,10 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * Added `RandomRivers` to control whether rivers follow biome borders.
 * Added `SmoothRadius` to control height transitions between biomes.
 * Added `ImprovedRivers`. When this is enabled...
-* &nbsp;&nbsp;&nbsp;...the technical river biomes are no longer used in the world.
-* &nbsp;&nbsp;&nbsp;...new height, volatility and water settings are enabled in the biome config where the river is currently flowing through
+  * ...the technical river biomes are no longer used in the world.
+  * ...new height, volatility and water settings are enabled in the biome config where the river is currently flowing through
 * Added a `TerrainControl.ini` file next to the GlobalObjects directory. It just has some logging settings for now.
-* Fixed caves now always following the height limits (thanks Brokkonaut!).
+* Fixed caves not always following the height limits (thanks Brokkonaut!).
 * Fixed Liquid resource (thanks Brokkonaut!).
 * Fixed BO3s part of a structure ignoring their own height limits.
 * Fixed crash in UnderGroundLake when `minSize > maxSize`.
