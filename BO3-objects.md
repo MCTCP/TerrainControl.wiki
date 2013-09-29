@@ -1,20 +1,13 @@
-BO3 objects (also called custom biome objects (BOBs) version 3) are the successor of the [[BO2 objects]]. It are objects consisting of blocks that can spawn in your biomes. They can represent trees, ores, dungeons and many more things. Unlike BO2s, they support NBT data (for items in chests and mobs in spawners) and random blocks. Using the branch system, other objects, including BO2s, can be attached to them, forming large structures.
+BO3 objects (also called custom biome objects (BOBs) version 3) are the successor of the [[BO2 objects]]. It are objects consisting of blocks that can spawn in your biomes. They can represent trees, ores, dungeons and many more things. Using the branch system, other BO3s can be attached to them, forming large structures. BO3s can also have NBT data attached to them to fill chests, furnaces, dispensers and other [Tile Entities](http://minecraft.gamepedia.com/Tile_entity). However, the main .bo3 files are plaintext. Notepad is able to open them.
 
 ##<a name="getting-bo3s"></a>Getting BO3s
-Although BO3s are quite new, there are already multiple tools to create BO3s.
+There are a few tools available to create BO3s:
 
-* [BO3-Tweaks](http://dev.bukkit.org/server-mods/terrain-control/forum/49145-bo3-tweaks/) by Elzaar and [LanToaster](/LanToaster). Command-line application to tweak BO3s.
-* [BO3Tools](http://dev.bukkit.org/server-mods/bo3tools/) by [Rutger Kok](/rutgerkok). Bukkit plugin to create BO3s.
+* [BO3-Tweaks](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/49145-bo3-tweaks/) by Elzaar and [LanToaster](/LanToaster). Command-line application to tweak BO3s.
+* [BO3Tools](http://dev.bukkit.org/bukkit-plugins/bo3tools/) by [Rutger Kok](/rutgerkok). Bukkit plugin to create BO3s.
 * (Terrain Control itself will clean up the BO3 file if the `SettingsMode` isn't `WriteDisable`. It will add missing settings, reset the comments and remove everything it doesn't understand.)
 
 Two simple example BO3s can be found [here](https://dl.dropbox.com/u/23288978/terraincontrol/BO3Test.zip).
-
-###<a name="nbt-editors"></a>NBT editors
-For the additional data in the BO3s you need to make NBT files. Here are some editors:
-
-* [NBTExplorer](http://www.minecraftforum.net/topic/840677-nbtexplorer/) - stand-alone NBT editor.
-* [PowerNBT](http://dev.bukkit.org/server-mods/powernbt/) - CraftBukkit plugin that provides a command based in-game NBT editor. Can export the Tile Entity you are looking at as a NBT file that is compatible with Terrain Control.
-* [In-Game NBTEdit](http://www.minecraftforum.net/topic/1558668-in-game-nbtedit/) - Forge mod that provides an in-game user interface for editing NBT files.
 
 ##<a name="placing-bo3s"></a>Placing the BO3s in your world
 Placing the BO3 in your world consists of two steps. First you place the object file in one of the BOB folders and then you add it to one of the [[BiomeConfigs]].
@@ -134,19 +127,13 @@ There are several keywords available which can be used as an object name in all 
 
 ### Blocks
 
-> All the blocks used in the BO3 are listed here. Blocks can have NBT files attached to them to provide extra data, like the contents of the chest or the instructions for a mob spawner.
+> All the blocks used in the BO3 are listed here. Blocks can have NBT files attached to them to provide extra data, like the contents of the chest or the instructions for a mob spawner. See [here](#nbt) for information on how to create the NBT files.
 
 > There are two block functions:
 > * `Block(x,y,z,id[:data][,nbtfile.nbt])`
 > * `RandomBlock(x,y,z,id[:data][,nbtfile.nbt],chance[,id[:data][,nbtfile.nbt],chance[,...]])`
 
 > Example: `RandomBlock(0,0,0,CHEST,chest.nbt,50,CHEST,anotherchest.nbt,100)` will spawn a chest at the BO3 origin, and give it a 50% chance to have the contents of chest.nbt, or, if that fails, a 100% percent chance to have the contents of anotherchest.nbt.
-
-> The NBT attachement file needs to contain a compound tag, which should contain [a properly structured](http://www.minecraftwiki.net/wiki/Chunk_format#Tile_Entity_Format) Tile Entity. Location data is ignored, so don't worry if your NBT editor adds it.
-
-> ![chest.nbt > Compound tag Data > some other tags. with (String) id set to Chest](http://i.imgur.com/1T31X.png)
-
-> *Screenshot of a properly formatted chest*
 
 > You can use relative paths in your BO3. So `chests/chest.nbt` will search for chest.nbt inside the chests folder, which should be placed next to the BO3. Absolute paths like `C:/Users/Bob/Minecraft/file.nbt` are not accepted, but it is possible to use `../` to move up one or more folders. Windows is case-insensitive (`Chest.nbt` and `chest.nbt` are the same) and also allows you to use both slashes (`\` and `/`), other operating systems are case-sensitive and only allow only the forward slash (`/`).
 
@@ -232,3 +219,16 @@ This results in Branch1 having a 50/125 chance to spawn (125 is from 50+75) and 
 Example: `Branch(x,y,z,Branch1,NORTH,1.5,Branch2,NORTH,3.25,5)`
 
 This result in Branch1 having a 1.5 in 5 chance to spawn, Branch2 will have a 3.25 in 5 chance to spawn, and there is a 0.25 in 5 chance that nothing will spawn.
+
+###<span id="nbt">NBT</span>
+Although BO3 files are plaintext files, attached Tile Entities need to be placed in NBT attachment files. Here are some editors:
+
+* [NBTExplorer](http://www.minecraftforum.net/topic/840677-nbtexplorer/) - stand-alone NBT editor.
+* [PowerNBT](http://dev.bukkit.org/bukkit-plugins/powernbt/) - CraftBukkit plugin that provides a command based in-game NBT editor. Can export the Tile Entity you are looking at as a NBT file that is compatible with Terrain Control.
+* [In-Game NBTEdit](http://www.minecraftforum.net/topic/1558668-in-game-nbtedit/) - Forge mod that provides an in-game user interface for editing NBT files.
+
+> The NBT attachement file should contain [a properly structured](http://www.minecraftwiki.net/wiki/Chunk_format#Tile_Entity_Format) Tile Entity. Location data is ignored, so don't worry if your NBT editor adds it. The data can be placed directly in the root of the file, or wrapped in a compound tag.
+
+> ![chest.nbt > Compound tag Data > some other tags. with (String) id set to Chest](http://i.imgur.com/1T31X.png)
+
+> *Screenshot of a properly formatted chest. Here the data is wrapped in a compound tag called `Data`. It is also allowed to place the data directly in the root of the file.*
