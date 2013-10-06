@@ -160,6 +160,16 @@
 
 > Enable or disable rivers. If you just want rivers in some biomes, set this to true and disable the rivers in the [[BiomeConfigs]] instead.
 
+`RandomRivers:false`
+
+> Normally the rivers follow the biome borders most of the time. Set this setting to `true` to disable this behaviour.
+
+`ImprovedRivers:false`
+
+> Normally rivers use technical biomes to generate. In the default settings the biomes `River` and `FrozenRiver` are used.
+
+> If you set this setting to true, the technical biomes won't be used anymore in the world. This causes the rivers to look exactly like the biome they are flowing through: no more sudden changes of grass color. The height settings of the river can now be found in the biome the river is flowing through.
+
 ##<span id="biome-image-generator-variables">Settings for BiomeMode:FromImage</span>
 *[Back to top](#top)*
 
