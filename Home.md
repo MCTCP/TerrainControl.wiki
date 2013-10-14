@@ -31,7 +31,7 @@
         2.5.0 for Bukkit and Forge 1.6.4
       </a>
       <h4>Dev versions</h4>
-      <em>None at the moment.</em>
+      <a href="http://mctcp.com:8900/job/TerrainControl/com.khorn.terraincontrol$terraincontrol-release//">Build server at mctcp.com</a>
     </td>
   </tr>
   <tr valign="top">
