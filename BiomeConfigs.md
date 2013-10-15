@@ -59,6 +59,15 @@
 
 > The height of the biome. 0.0 is half of map height. Doesn't work when `ModeTerrain` in the [[WorldConfig]] is set to OldGenerator. [[Read More|World Height#wiki-biomeheight]]
 
+`ExtraBiomeHeight:0.0`
+
+> Creates additional terrain 8 x ExtraBiomeHeight blocks higher than BiomeHeight. Terrain generation is ususally a combination of cliffs ontop of the normal (ExtraBiomeHeight=0.0) biome landscape.
+
+
+`ExtraHeightConstrictWaist:0.0`
+
+> The basic contour of the terrain generated with ExtraBiomeHeight. Positive values constrict the 4 x ExtraBiomeHeight (high values ~>2.0 can create floating terrain). Typical values range from -0.3 to 1.0
+
 `BiomeVolatility:0.3`
 
 > How hilly the biome is. Doesn't work when `ModeTerrain` in the [[WorldConfig]] is set to OldGenerator.
