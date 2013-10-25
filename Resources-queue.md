@@ -55,7 +55,7 @@ Here is an example resource queue of the Jungle biome:
 ##<a name="arguments"></a>Arguments
 *[Back to top](#top)*
 
-Most options share the same arguments. `Block` is the block name or id that should generate. `BlockData` is the block data of that block. For block ids and block data, see [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values). `Frequency` is how many times Terrain Control tries to place that resource per chunk. `Rarity` is how many change each attempt has. If the `Rarity` doesn prevent Terrain Control from spawning the resource the terrain is still able to do so. `MinAltitude` and `MaxAltitude` are the minimum and maximum y-coordinate where the resource should generate. However, resource placement doesn't include the last layer. `BlockSource` is the block which the resource needs to generate on or in. For example, ores are generated inside stone, and tall gras is generated on top of grass or dirt.
+Most resources share the same arguments. `Block` is the block name or id to be generated. `BlockData` is the block data of `Block`. For block ids and block data, see [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values). `Frequency` is how many times Terrain Control tries to place that resource per chunk. `Rarity` is how much chance each attempt has. If the `Rarity` doesn't prevent Terrain Control from spawning the resource the terrain may still keep it from spawning. `MinAltitude` and `MaxAltitude` are the minimum and maximum y-coordinate where the resource should generate. However, resource placement doesn't include the top layer. `BlockSource` is the block which the resource needs to generate on or in. For example, ores are generated inside stone, and tall grass is generated on top of grass or dirt.
 
 ##<a name="smalllake"></a>SmallLake
 *[Back to top](#top)*
@@ -110,13 +110,13 @@ Note<sup>2</sup>: it won't spawn the branches of the object. Use the [CustomStru
 
 `CustomStructure([Object,Chance[,AnotherObject,Chance[,...]]])`
 
-This resource does two things. First of all, it starts a BO3 structure in the current chunk based on the arguments given. It doesn't accept BO3s which don't have branches attached to them. It also doesn't accept keywords like `UseWorld`.
+This resource does two things. First, it starts a BO3 structure in the current chunk based on the arguments given. It doesn't accept BO3s which don't have branches attached to them. It also doesn't accept keywords like `UseWorld`.
 
-It will also finish existing structures from other chunks. It will ignore it's own settings here, it will just look if there are any unfinished structures nearby. (Keep in mind that a chunk nearby may have another biome with another `CustomStructure(...)`.) An empty `CustomStructure()` will just finish structures from nearby chunks.
+Secondly it finishes existing structures branching from other chunks. It will ignore it's own settings here and only look if there are any unfinished structures nearby. (Keep in mind that a chunk nearby may have another biome with another `CustomStructure(...)`.) An empty `CustomStructure()` will just finish structures from nearby chunks.
 
-`CustomStructure` uses more resources that `CustomObject` or `Tree`, because the objects it spawns are usually much more complex and because it has to search nearby chunks for unfinished structures.
+`CustomStructure` usually uses more resources than `CustomObject` or `Tree` since the objects it spawns are usually much more complex and because it has to search nearby chunks for unfinished structures.
 
-It searches in a square with 5-chunk radius around the current chunk. This means that structures can be up to 11x11 (`(5+1+5) x (5+1+5)`) chunks large, which makes structures have a maximum size of 176x256x176 blocks.
+It searches in a square with a 5-chunk radius around the current chunk. This means that structures can be up to 11x11 (`(5+1+5) x (5+1+5)`) chunks large, which makes structures have a maximum size of 176x256x176 blocks.
 
 ##<a name="tree"></a>Tree
 *[Back to top](#top)*
