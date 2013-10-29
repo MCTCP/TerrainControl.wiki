@@ -3,7 +3,7 @@
 ## Jump to
 
 * [Biome placement](#biome-placement)
-* [Biome height and volatility](#terrain-generator-variables)
+* [Terrain height and volatility](#terrain-generator-variables)
 * [Blocks](#blocks)
 * [Water and ice](#water-and-ice)
 * [Visuals and weather](#biome-visual-settings)
@@ -28,10 +28,6 @@
 
 > This is the internal (hexadecimal) color for this biome to be used in FromImage mode and on the biome map. [[Read More|Biome Placement#wiki-biome-color]]
 
-`RiverBiome:River`
-
-> Biome used as river in this biome. Leave this empty to disable rivers flowing through this biome. [[Read More|Biome Placement#wiki-river-biome]]
-
 `ReplaceToBiomeName:`
 
 > Replace this biome to specified after the terrain has generated. [[Read More|Biome Placement#wiki-replace-to-biome-name]]
@@ -52,43 +48,34 @@
 
 > This setting determines next to which biome a **border biome** should not spawn. [[Read More|Biome Placement#wiki-not-border-near]]
 
-##<span id="terrain-generator-variables">Biome height and volatility</span>
+##<span id="terrain-generator-variables">Terrain height and volatility</span>
 *[Back to top](#top)*
 
 `BiomeHeight:0.1`
 
-> The height of the biome. 0.0 is half of map height. Doesn't work when `ModeTerrain` in the [[WorldConfig]] is set to OldGenerator. [[Read More|World Height#wiki-biomeheight]]
+> The height of the biome. 0.0 is half of map height. Doesn't work when `TerrainMode` in the [[WorldConfig]] is set to OldGenerator. [[Read More|World Height#wiki-biomeheight]]
 
 `BiomeVolatility:0.3`
 
-> How hilly the biome is. Doesn't work when `ModeTerrain` in the [[WorldConfig]] is set to OldGenerator.
+> How hilly the biome is. Doesn't work when `TerrainMode` in the [[WorldConfig]] is set to OldGenerator. Larger values make the terrain more hilly.
 
-`ExtraBiomeHeight:0.0`
+`SmoothRadius:2`
 
-> Creates additional terrain 8 x ExtraBiomeHeight blocks higher than BiomeHeight. Terrain generation is ususally a combination of cliffs ontop of the normal (ExtraBiomeHeight=0.0) biome landscape.
+> At the border of two biomes a transition area is created from the height of one biome to the height of the other biome. This setting controls how big that area is. Values must be between 0 and 32, inclusive.
 
-
-`ExtraHeightConstrictWaist:0.0`
-
-> The basic contour of the terrain generated with ExtraBiomeHeight. Positive values constrict the 4 x ExtraBiomeHeight (high values ~>2.0 can create floating terrain). Typical values range from -0.3 to 1.0
+> The resulting smooth radius seems to be `(thisSmoothRadius + 1 + smoothRadiusOfBiomeOnOtherSide) * 4`. So if two biomes next to each other have both a smooth radius of 2, the resulting smooth area will be `(2 + 1 + 2) * 4 = 20` blocks wide.
 
 `MaxAverageHeight:0.0`
 
-> If this value is greater than 0, then it will affect how much, on average, the terrain will rise before leveling off when it begins to increase in elevation.
-
-> If the value is less than 0, then it will cause the terrain to either increase to a lower height before leveling out or decrease in height if the value is a large enough negative.
+> Higher values make mountains higher without affecting the lower areas of the terrain. Lower values will make the mountains lower, again without affecting the lower areas of the terrain.
 
 `MaxAverageDepth:0.0`
-
-> If this value is greater than 0, then it will affect how much, on average, the terrain (usually at the bottom of the ocean) will fall before leveling off when it begins to decrease in elevation. 
-
-> If the value is less than 0, then it will cause the terrain to either fall to a lesser depth before leveling out or increase in height if the value is a large enough negative.
 
 `Volatility1:0.0`
 
 `Volatility2:0.0`
 
-> Another type of noise. This noise is independent from the place in the biome. [[Read More|World Height#wiki-volatility1]]
+> Another type of noise which also works with `TerrainMode:OldGenerator`. [[Read More|World Height#wiki-volatility1]]
 
 `VolatilityWeight1:0.5`
 
@@ -98,11 +85,41 @@
 
 `DisableBiomeHeight:false`
 
-> Disables all noises except Volatility1 and Volatility2. Disables default block chance from height: normally lower areas are filled with stone and higher areas are air. If you set this to true, you will get a Nether/Skylands-like world (depending on the values used in CustomHeightControl).
+> Normally lower areas are filled with stone and higher areas are air. When this setting is set to true, this will be disabled: you will get a Nether/Skylands-like world (depending on the values used in CustomHeightControl).
 
 `CustomHeightControl:0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0`
 
 > List of custom height factors represented by floating point numbers, each entry controls about 7 blocks height. Used to force or surpress blocks a certain altitudes. The left most 0.0 affects biome floor, the right most 0.0 affects biome ceiling. [[Read More|World Height#wiki-customheightcontrol]]
+
+##<span id="rivers">Rivers</span>
+*[Back to top](#top)*
+
+> There are two different river systems - the standard one and the improved one.
+> See the `ImprovedRivers` settting in the [[WorldConfig]]. Both modes have different river settings, so carefully read the headers to know which settings you can use.
+
+### ImprovedRivers:false
+
+`RiverBiome:River`
+
+> Only available when ImprovedRivers is set to false in the WorldConfig. Sets which biome is used as the river biome.
+
+### ImprovedRivers:true");
+
+`RiverHeight:-1.0`
+
+> Works the same as BiomeHeight (scroll up), but is used where a river is generated in this biome.
+
+`RiverVolatility:0.3`
+
+> Works the same as BiomeVolatility (scroll up), but is used where a river is generated in this biome.
+
+`RiverWaterLevel:63`
+
+> Works the same as WaterLevelMax (scroll down), but is used where a river is generated in this biome. Can be used to create elevated rivers.
+
+`RiverHeightControl:0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0`
+
+> Works the same as CustomHeightControl (scroll up), but is used where a river is generated in this biome.
 
 ##<span id="blocks">Blocks</span>
 *[Back to top](#top)*
