@@ -104,7 +104,7 @@
 
 > Only available when ImprovedRivers is set to false in the WorldConfig. Sets which biome is used as the river biome.
 
-### ImprovedRivers:true");
+### ImprovedRivers:true
 
 `RiverHeight:-1.0`
 
