@@ -4,6 +4,7 @@
 
 * [Biome placement](#biome-placement)
 * [Terrain height and volatility](#terrain-generator-variables)
+* [Rivers](#rivers)
 * [Blocks](#blocks)
 * [Water and ice](#water-and-ice)
 * [Visuals and weather](#biome-visual-settings)
@@ -107,15 +108,15 @@
 
 `RiverHeight:-1.0`
 
-> Works the same as BiomeHeight (scroll up), but is used where a river is generated in this biome.
+> Works the same as [[BiomeHeight|World Height#wiki-biomeheight]], but is used where a river is generated in this biome.
 
 `RiverVolatility:0.3`
 
-> Works the same as BiomeVolatility (scroll up), but is used where a river is generated in this biome.
+> Works the same as `BiomeVolatility` (scroll up), but is used where a river is generated in this biome.
 
 `RiverWaterLevel:63`
 
-> Works the same as WaterLevelMax (scroll down), but is used where a river is generated in this biome. Can be used to create elevated rivers.
+> Works the same as `WaterLevelMax` (scroll down), but is used where a river is generated in this biome. Can be used to create elevated rivers.
 
 `RiverHeightControl:0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0`
 
