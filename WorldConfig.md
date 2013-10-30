@@ -61,7 +61,7 @@
 
 > Due to the way Mojang's loading code works, all biome ids need to be unique on the server. If you don't do this, the client will display the biomes just fine, but the server can think it is another biome with the same id. This will cause saplings, snowfall and mobs to work as in the other biome.
 
-> The available ids range from 0 to 255 and the ids 0 to 22 are occupied by vanilla Minecraft biomes. To leave room for new vanilla biomes, it is recommend to not use ids below 30.
+> The available ids range from 0 to 255, with Minecraft 1.6.4 and most older versions using ID's 0-22. Minecraft 1.7 uses most ID's between the ranges of 0-39 and 129-167. It is recommended to avoid these ID ranges and to leave some buffer room in case new biomes are added in the future.
 
 ##<span id="biome-generator-variables">Settings for BiomeMode:Normal</span>
 *[Back to top](#top)*
