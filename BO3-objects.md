@@ -164,73 +164,50 @@ The y-coordinate won't do anything if the `SpawnHeight` of the object that start
 
 Any object that can have branches will execute it's spawn checks (`BlockCheck`, `LightCheck`, etc.). However, if the object fails to spawn, it won't cancel the whole structure: just one part will be missing. This had to be done because of technical restrictions ([see here](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/51193-strange-behavior-with-bo3-branching/?post=10)).
 
-As of 2.5.0 there are two types of Branching, `Branch(...)` and `WeightedBranch(...)`
-
-#####Branch(...)
-Syntax (Pre-2.5.0):
-
-`Branch(x,y,z,ObjectName,ObjectRotation,ObjectChance[,AnotherObjectName,ObjectRotation,ObjectChance[,...]])`
-
-Syntax (As of 2.5.0):
+There are two types of branching, `Branch(...)` and `WeightedBranch(...)`
 
 `Branch(x,y,z,ObjectName,ObjectRotation,ObjectChance[,AnotherObjectName,ObjectRotation,ObjectChance[,...]][,IndividualChance])`
 
-***
 
-<u>ObjectName</u>: &emsp; The name of another object to be spawned as a branch. It doesn't have to be a BO3 object, it can also be a BO2 object.
+> **ObjectName**: The name of another object to be spawned as a branch. It doesn't have to be a BO3 object, it can also be a BO2 object.
 
-***
+> **ObjectRotation**: The rotation in which the object will spawn - NORTH, SOUTH, EAST or WEST. This is relative to the object it is attached to. The `RotateRandomly` setting of the branch is ignored.
 
-<u>ObjectRotation</u>: &emsp; The rotation in which the object will spawn - NORTH, SOUTH, EAST or WEST. This is relative to the object it is attached to. The `RotateRandomly` setting of the branch is ignored.
+> **ObjectChance**: The number out of 100 that you wish an object to spawn out of (As of 2.5.0, you may use decimal numbers, i.e. `33.33`). This is an **object _independent_ chance**; that is, ObjectName is given a chance to spawn and if it fails, a new random is generated for each subsequent object and is given a chance to spawn. This will continue until a successful spawn or all objects have been given a chance to spawn.
 
-***
+> Example: `Branch(x,y,z,Branch1,NORTH,50,Branch2,NORTH,75)`
 
-<u>ObjectChance</u>: &emsp; The number out of 100 that you wish an object to spawn out of (As of 2.5.0, you may use decimal numbers, i.e. `33.33`). This is an **object _independent_ chance**; that is, ObjectName is given a chance to spawn and if it fails, a new random is generated for each subsequent object and is given a chance to spawn. This will continue until a successful spawn or all objects have been given a chance to spawn.
+> This will give Branch1 a 50/100 chance to spawn, if this fails Branch2 will be given a 75/100 chance to spawn, and if that fails nothing will spawn.
 
-Example: `Branch(x,y,z,Branch1,NORTH,50,Branch2,NORTH,75)`
+> **IndividualChance**: Looking at ObjectChance, notice that it is out of 100. With IndividualChance, you can change this 100 to be whatever you want. This value can be either an integer or decimal.
 
-This will give Branch1 a 50/100 chance to spawn, if this fails Branch2 will be given a 75/100 chance to spawn, and if that fails nothing will spawn.
+> Example: `Branch(x,y,z,Branch1,NORTH,1.5,Branch2,NORTH,3.25,5)`
 
-***
+> This will give Branch1 a 1.5 in 5 chance to spawn, if this fails Branch2 will be given a 3.25 in 5 chance to spawn, and if that fails nothing will spawn.
 
-<u>IndividualChance</u>: &emsp; Looking at ObjectChance, notice that it is out of 100. With IndividualChance, you can change this 100 to be whatever you want. This value can be either an integer or decimal.
+`WeightedBranch(x,y,z,ObjectName,ObjectRotation,ObjectChance[,AnotherObjectName,ObjectRotation,ObjectChance[,...]][,TotalChance])`
 
-Example: `Branch(x,y,z,Branch1,NORTH,1.5,Branch2,NORTH,3.25,5)`
+> **ObjectChance**: The number out of the sum of all ObjectChance's that you wish an object to spawn out of. This is an **object _dependent_ chance**; that is, ObjectName is given a chance to spawn and if it fails, each subsequent object is given a chance to spawn from the same random number out of the sum of chances. This will continue until a successful spawn or all objects have been given a chance to spawn.
 
-This will give Branch1 a 1.5 in 5 chance to spawn, if this fails Branch2 will be given a 3.25 in 5 chance to spawn, and if that fails nothing will spawn.
+> Example: `WeightedBranch(x,y,z,Branch1,NORTH,50,Branch2,NORTH,75)`
 
-***
+> This results in Branch1 having a 50/125 chance to spawn (125 is from 50+75) and Branch2 will have a 75/125 chance to spawn. A spawn is guaranteed to happen.
 
-#####WeightedBranch(...)
-Syntax (As of 2.5.0):
+> **TotalChance**: Looking at ObjectChance, notice that it is out of the sum of ObjectChances. This prevents you from having a chance for nothing to spawn. With TotalChance, you can change this to be whatever you want. This value can be either an integer or decimal.
 
-`Branch(x,y,z,ObjectName,ObjectRotation,ObjectChance[,AnotherObjectName,ObjectRotation,ObjectChance[,...]][,TotalChance])`
+> Example: `Branch(x,y,z,Branch1,NORTH,1.5,Branch2,NORTH,3.25,5)`
 
-***
+> This result in Branch1 having a 1.5 in 5 chance to spawn, Branch2 will have a 3.25 in 5 chance to spawn, and there is a 0.25 in 5 chance that nothing will spawn.
 
-<u>ObjectChance</u>: &emsp; The number out of the sum of all ObjectChance''s that you wish an object to spawn out of. This is an **object _dependent_ chance**; that is, ObjectName is given a chance to spawn and if it fails, each subsequent object is given a chance to spawn from the same random number out of the sum of chances. This will continue until a successful spawn or all objects have been given a chance to spawn.
-
-Example: `WeightedBranch(x,y,z,Branch1,NORTH,50,Branch2,NORTH,75)`
-
-This results in Branch1 having a 50/125 chance to spawn (125 is from 50+75) and Branch2 will have a 75/125 chance to spawn. A spawn is guaranteed to happen.
-
-***
-
-<u>TotalChance</u>: &emsp; Looking at ObjectChance, notice that it is out of the sum of ObjectChances. This prevents you from having a chance for nothing to spawn. With TotalChance, you can change this to be whatever you want. This value can be either an integer or decimal.
-
-Example: `Branch(x,y,z,Branch1,NORTH,1.5,Branch2,NORTH,3.25,5)`
-
-This result in Branch1 having a 1.5 in 5 chance to spawn, Branch2 will have a 3.25 in 5 chance to spawn, and there is a 0.25 in 5 chance that nothing will spawn.
-
-###<span id="nbt">NBT</span>
+##<span id="nbt">NBT</span>
 Although BO3 files are plaintext files, attached Tile Entities need to be placed in NBT attachment files. Here are some editors:
 
 * [NBTExplorer](http://www.minecraftforum.net/topic/840677-nbtexplorer/) - stand-alone NBT editor.
 * [PowerNBT](http://dev.bukkit.org/bukkit-plugins/powernbt/) - CraftBukkit plugin that provides a command based in-game NBT editor. Can export the Tile Entity you are looking at as a NBT file that is compatible with Terrain Control.
 * [In-Game NBTEdit](http://www.minecraftforum.net/topic/1558668-in-game-nbtedit/) - Forge mod that provides an in-game user interface for editing NBT files.
 
-> The NBT attachement file should contain [a properly structured](http://www.minecraftwiki.net/wiki/Chunk_format#Tile_Entity_Format) Tile Entity. Location data is ignored, so don't worry if your NBT editor adds it. The data can be placed directly in the root of the file, or wrapped in a compound tag.
+The NBT attachement file should contain [a properly structured](http://www.minecraftwiki.net/wiki/Chunk_format#Tile_Entity_Format) Tile Entity. Location data is ignored, so don't worry if your NBT editor adds it. The data can be placed directly in the root of the file, or wrapped in a compound tag.
 
-> ![chest.nbt > Compound tag Data > some other tags. with (String) id set to Chest](http://i.imgur.com/1T31X.png)
+![chest.nbt > Compound tag Data > some other tags. with (String) id set to Chest](http://i.imgur.com/1T31X.png)
 
-> *Screenshot of a properly formatted chest. Here the data is wrapped in a compound tag called `Data`. It is also allowed to place the data directly in the root of the file.*
+*Screenshot of a properly formatted chest. Here the data is wrapped in a compound tag called `Data`. It is also allowed to place the data directly in the root of the file.*
