@@ -1,13 +1,13 @@
 *Note: there aren't any dev builds yet for 1.7. This page is based on what will most likely happen, but no promises that the current version of this guide will still be accurate when a dev build for 1.7 is out.*
 
-Terrain Control used to try to make old configs still produce similar terrain on modern Terrain Control versions. Trees would generate on a different spot, but there wouldn't be an ugly border between old and new terrain.
+Terrain Control always tried to make sure old configs still produce similar terrain on modern versions of Terrain Control. Trees would generate on a different spot, but there wouldn't be an ugly border between old and new terrain.
 
-For Minecraft 1.7 we have tried to do the same. However, you'll most likely need to do a few changes to your world. Before you upgrade to Minecraft 1.7, please execute the following steps.
+For Minecraft 1.7 we have tried to do the same. However, you'll most likely need to do a few changes to your world. Before you upgrade to Minecraft 1.7, please do the following steps.
 
-It goes without saying, but make a backup of your whole server: world, plugins, configs, everything that you don't want to lose.
+It goes without saying, but make a backup of your whole server: world, plugins, configs, everything that you don't want to lose. If anything goes wrong, you'll be very happy that you made a backup.
 
 ## CustomBiomes
-Mojang has doubled the amount of vanilla biomes, so if you're using custom biomes, at most likely some of them will need a new id. If you used `ReplaceToBiomeName` in the custom biome, just change the id: the biome id of the custom biome hasn't been saved to the map files. If you did, you'll need to change the id of the map files too. There are two tools for this:
+Mojang has doubled the amount of vanilla biomes, so if you're using custom biomes, most likely at least some of them will need a new id. If you used `ReplaceToBiomeName` in the custom biome, just change the id: the biome id of the custom biome hasn't been saved to the map files. If you didn't use `ReplaceToBiomeName`, you'll need to change the id of the map files too. There are two tools for this:
 
 * [BiomeEdit](http://www.minecraftforum.net/topic/1072652-biomeedit/) - advanced mass-processing program
 * [ClimateChanger](https://github.com/rutgerkok/ClimateChanger#climatechanger) - change one id into another
