@@ -1,4 +1,4 @@
-*Note: there aren't any dev builds yet for 1.7. This page is based on what will most likely happen, but no promises that the current version of this guide will still be accurate when a dev build for 1.7 is out.*
+*Note: there are only dev builds yet for 1.7.*
 
 Terrain Control always tried to make sure old configs still produce similar terrain on modern versions of Terrain Control. Trees would generate on a different spot, but there wouldn't be an ugly border between old and new terrain.
 
@@ -20,6 +20,8 @@ If you're not generating the whole world from a biome map image, it's extremely 
 The old taiga biome no longer has snow, except on some mountain peaks. Set the `ReplaceToBiomeName` setting of both `Taiga` and `TaigaHills` to `Cold Taiga` if you still want snow for newly generated taigas. To fix all existing taiga biomes in your world, use one of the biome id replacement tools mentioned above to change all occurences of the ids 5 (Taiga) and 19 (TaigaHills) to 30 (Cold Taiga).
 
 ## BiomeTemperature
+*Note: no snow currently generates at the top of the mountains (missing feature in Terrain Control) but Minecraft will automatically correct this when snow falls during storms. You can force a storm using the command /toggledownfall.*
+
 Have a biome with a low temperature like 0.2? Previuusly, that was still high enough to prevent snow. However, in Minecraft 1.7 the biome will now have snow on the top. The height at which it starts snowing is calculated like this:
 
 `snowHeight = 600 * biomeTemperature - 30`
