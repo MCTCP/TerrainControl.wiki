@@ -1,4 +1,4 @@
-*Note: there are only dev builds yet for 1.7.*
+*Note: there are only dev builds at the moment for 1.7.*
 
 Terrain Control always tried to make sure old configs still produce similar terrain on modern versions of Terrain Control. Trees would generate on a different spot, but there wouldn't be an ugly border between old and new terrain.
 
