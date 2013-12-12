@@ -25,7 +25,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * Improved the warning when two biomes have the same id.
 * Added a warning for `BiomeMode:FromImage` when two biomes have the same `BiomeColor`.
 
-[Download for Bukkit](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/29-terrain-control-v2-5-1/)
+[Download for Bukkit](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/30-terrain-control-v2-5-1/)
 
 ###<span id="tc-2-5-0">2.5.0 for Minecraft 1.6.4</span>
 * Added `RandomRivers` to control whether rivers follow biome borders.
