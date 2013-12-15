@@ -202,9 +202,13 @@
 ##<a name="terrain-generator-variables"></a>Terrain Generator Variables
 *[Back to top](#top)*
 
-`WorldHeightBits:7`
+`WorldHeightScaleBits:7`
 
-> The height of the world. `WorldHeightBits:7` = 2^7 blocks high = 128 blocks high. `WorldHeightBits:8` = 2^8 blocks high = 256 blocks high. 
+> The height scale of the world. Increasing this by one doubles the terrain height of the world, substracting one halves the terrain height. Values must be between 5 and 8, inclusive.
+
+`WorldHeightCapBits:8`
+
+> The height cap of the world. A cap of 7 will make sure that there is no terrain above y=2^7=128. Near this cap less and less terrain generates with no terrain above this cap. Values must be between 5 and 8, inclusive. Values may not be lower that `WorldHeightScaleBits`.
 
 `WaterLevelMax:64`
 
