@@ -140,9 +140,9 @@
 
 > Some examples:
 
-> `(1,57)` Replace all stone to diamond blocks.
+> `(GRAVEL,GLASS)` Replaces all gravel with glass blocks.
 
-> `(1,57),(2,110,112,127)` Replace all stone (id=1) to diamonds blocks (id=57) and all grass (id=2) from layers 112 to 127 to mycelium (id=110).
+> `(GRASS,DIRT,100,127),(GRAVEL,GLASS)` Replaces all grass with dirt from layers 100 to 127 and all gravel with glass.
 
 ##<span id="water-and-ice">Water and ice</span>
 *[Back to top](#top)*
@@ -212,24 +212,25 @@
 
 > Here is a small cheatsheet:
 
-    SmallLake(Block[.BlockData],Frequency,Rarity,MinAltitude,MaxAltitude)
-    UnderGroundLake(MinSize,MaxSize,Frequency,Rarity,MinAltitude,MaxAltitude)
-    Dungeon(Frequency,Rarity,MinAltitude,MaxAltitude)
-    Ore(Block[.BlockData],Size,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])
-    UnderWaterOre(Block,Size,Frequency,Rarity,BlockSource[,BlockSource2,BlockSource3.....])
-    CustomObject(CustomObjectName[,AnotherCustomObjectType.....])
-    Tree(Frequency,TreeType,TreeType_Chance[,Additional_TreeType,Additional_TreeType_Chance.....])
-    Plant(Block[.BlockData],Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])
-    Grass(Block,BlockData,Frequency,Rarity,BlockSource[,BlockSource2,BlockSource3.....])
-    Reed(Block,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])
-    Cactus(Block,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])
-    Liquid(Block,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])
-    AboveWaterRes(Block,Frequency,Rarity)
-    Vines(Frequency,Rarity,MinAltitude,MaxAltitude)
-
-As of [[2.4.5-dev|Version history#wiki-tc-2-4-5-dev]], Vein has been added:
-
-    Vein(Block[.Data],MinRadius,MaxRadius,Rarity,OreSize,OreFrequency,OreRarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,..])
+```
+SmallLake(Block[:Data],Frequency,Rarity,MinAltitude,MaxAltitude)
+Dungeon(Frequency,Rarity,MinAltitude,MaxAltitude)
+UnderGroundLake(MinSize,MaxSize,Frequency,Rarity,MinAltitude,MaxAltitude)
+Ore(Block[:Data],Size,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])
+UnderWaterOre(Block[:Data],Size,Frequency,Rarity,BlockSource[,BlockSource2,BlockSource3.....])
+CustomObject(Object[,AnotherObject[,...]])
+CustomStructure([Object,Object_Chance[,AnotherObject,Object_Chance[,...]]])
+Tree(Frequency,TreeType,TreeType_Chance[,Additional_TreeType,Additional_TreeType_Chance.....])
+Plant(PlantType,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])
+Grass(PlantType,Unused,Frequency,Rarity,BlockSource[,BlockSource2,BlockSource3.....])
+Reed(Block[:Data],Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])
+Cactus(Block[:Data],Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])
+Liquid(Block[:Data],Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])
+AboveWaterRes(Block[:Data],Frequency,Rarity)
+Vines(Frequency,Rarity,MinAltitude,MaxAltitude)
+Vein(Block[:Data],MinRadius,MaxRadius,Rarity,OreSize,OreFrequency,OreRarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,..])
+Well(BaseBlock[:Data],HalfSlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,..])
+```
 
 ##<a name="sapling-settings"></a>Sapling settings
 *[Back to top](#top)*
