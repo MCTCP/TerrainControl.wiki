@@ -123,7 +123,12 @@ It searches in a square with a 5-chunk radius around the current chunk. This mea
 
 `Tree(Frequency,TreeType,TreeType_Chance[,Additional_TreeType,Additional_TreeType_Chance.....])`
 
-Generates a tree. Possible TreeTypes are Tree (the standard Minecraft tree), BigTree, Forest (actually a birch tree), HugeMushroom (not a tree, but also generated using the tree generator), SwampTree, Taiga1, Taiga2, JungleTree (big Jungle tree), CocoaTree (small Jungle tree, usually with some cocoa plants) and GroundBush (also not a tree, but generated using the tree generator) and any custom object name.
+Generates a tree. Possible tree types are `Tree` (the standard Minecraft tree), `BigTree`, `Birch`, `TallBirch` (taller birch tree), `HugeMushroom` (not a tree, but also generated using the tree generator), `SwampTree`, `Taiga1`, `Taiga2`, `HugeTaiga1`, `HugeTaiga2`, `JungleTree` (big Jungle tree), `CocoaTree` (small Jungle tree, usually with some cocoa plants), `Acacia`, `DarkOak` and `GroundBush` (also not a tree, but generated using the tree generator).
+
+![All tree types](http://i.imgur.com/LWKUc3z.png)  
+*All tree types you can use.*
+
+You can also use one of your [[custom objects|BO3 objects]] placed in the `WorldObjects` or `GlobalObjects` folder.
 
 `Tree(10,Forest,20,BigTree,10,Tree,100)` means that Terrain Control tries to generate ten trees in a chunk. It first tries to generate a birch tree with a 20% chance. If it fails to generate a birch tree it tries to generate a BigTree with a 10% chance. If that also fails, it tries to generate a normal tree with a 100% chance.  
 
