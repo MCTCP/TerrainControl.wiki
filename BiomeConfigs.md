@@ -133,6 +133,24 @@
 
 > Ground block of the biome. Most biomes use dirt (id=3) as ground block. Cannot be higher than 255. Cannot use block data.
 
+`SurfaceAndGroundControl: `
+
+> Allows for more refined control of the surface and ground blocks of the biome.
+
+> After the initial terrain generation, but before any resources are placed, this setting will replace the existing surface and ground blocks. This is done so that block data can be added, which is impossible in the initial terrain generation step. (CraftBukkit limitation.)
+
+> Each column in the world has a noise value from what appears to be -7 to 7. Values near 0 are more common than values near -7 and 7. This setting is used to change the surface block based on the noise value for the column.
+
+> Syntax: `SurfaceBlock[:Data],GroundBlock[:Data],MaxNoise,[AnotherSurfaceBlock[:Data],[AnotherGroundBlock[:Data],MaxNoise[,...]]`
+
+> Example: `SurfaceAndGroundControl: STONE,STONE,-0.8,GRAVEL,STONE,0.0,DIRT,DIRT,10.0`
+> * When the noise is below -0.8, stone is the surface and ground block, between -0.8 and 0
+>   gravel with stone just below and between 0.0 and 10.0 there's only dirt.
+>   Because 10.0 is higher than the noise can ever get, the normal SurfaceBlock
+>   and GroundBlock will never appear in this biome.
+
+> Alternatively, you can use `Mesa`, `MesaForest` or `MesaBryce` to get blocks like the blocks found in the Mesa biomes. The mesa biome has really complex surfaces, which cannot be recreated using any other setting.
+
 `ReplacedBlocks:None`
 
 > With this setting, you can replace some blocks. The syntax is `(blockFrom,blockTo),(anotherBlockFrom,anotherBlockTo),(etc.)`. You can also use the advanced syntax:
@@ -250,7 +268,7 @@ Well(BaseBlock[:Data],HalfSlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,Mi
 
 `BiomeObjects:`
 
-> ***New in [[2.3.4-dev|Version history#wiki-tc-2-3-4-dev]]*** A list of custom object names, seperated by a comma(`,`). If you use the keyword `UseBiome` as a custom object name (for example in the Tree, CustomObject or the Sapling resource), it will spawn one of these objects.
+> A list of custom object names, seperated by a comma(`,`). If you use the keyword `UseBiome` as a custom object name (for example in the Tree, CustomObject or the Sapling resource), it will spawn one of these objects.
 
 ##<a name="structures"></a>Structures
 *[Back to top](#top)*
@@ -284,9 +302,9 @@ Well(BaseBlock[:Data],HalfSlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,Mi
 
 > Terrain Control has some basic mob spawning support built in.
 
-> However, these settings only work for custom biomes. That's why as of [2.2.4](https://github.com/Wickth/TerrainControl/wiki/Version-history#wiki-tc-2-2-4) these settings don't appear for non-custom biomes.
+> However, these settings only work for custom biomes. That's why these settings don't appear for non-custom biomes.
 
-> There are three different mob types: monsters, passive creatures and water creatures. Mobs always spawn in groups. You can then add a mob group to the correct list.
+> There are four different mob types: monsters (creepers, zombies, skeletons, etc.), passive creatures (cows, chickens, etc.), water creatures (squids) and ambient creatures (bats). Mobs always spawn in groups. You can then add a mob group to the correct list.
 
 > The syntax of a group is like this:
 
@@ -308,13 +326,13 @@ Well(BaseBlock[:Data],HalfSlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,Mi
 
 > Spawn just sheep in groups from 3 to 12.
 
-`spawnMonstersAddDefaults:true`
+`SpawnMonstersAddDefaults: true`
 
 > Set this to true to spawn the normal monsters for this biome and the monsters listed at spawnMonsters.
 
 > Set this to false to spawn only the monsters listed at spawnMonsters.
 
-`spawnMonsters:[]`
+`SpawnMonsters: []`
 
 > List of (additional) monsters to spawn. Vanilla values:
 
@@ -322,26 +340,35 @@ Well(BaseBlock[:Data],HalfSlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,Mi
 >     {"mob": "Skeleton", "weight": 10, "min": 4, "max": 4}, {"mob": "Creeper", "weight": 10, "min": 4, "max": 4},
 >     {"mob": "Slime", "weight": 10, "min": 4, "max": 4}, {"mob": "Enderman", "weight": 1, "min": 1, "max": 4}]
 
-`spawnCreaturesAddDefaults:true`
+`SpawnCreaturesAddDefaults: true`
 
 > Set this to true to spawn the normal creatures (pigs, sheeps, cows, etc.) and the creatures listed at spawnCreatures.
 
 > Set this to false to spawn only the creatures listed at spawnCreatures.
 
-`spawnCreatures:[]`
+`SpawnCreatures: []`
 
 > List of (additional) normal creatures to spawn. Vanilla values:
 
 >     [{"mob": "Sheep", "weight": 12, "min": 4, "max": 4}, {"mob": "Pig", "weight": 10, "min": 4, "max": 4},
 >     {"mob": "Chicken", "weight": 10, "min": 4, "max": 4}, {"mob": "Cow", "weight": 8, "min": 4, "max": 4}]
 
-`spawnWaterCreaturesAddDefaults:true`
+`SpawnWaterCreaturesAddDefaults: true`
 
-> Set this to true to spawn the water creatures (by default just the squid) and the water creatures listed at spawnWaterCreatures.
-> Set this to false to spawn only the water creatures listed at spawnWaterCreatures.
+> Set this to true to spawn the default water creatures. In vanilla Minecraft, the only water creature is the squid, but you can install third-party mods that change this. The creatures listed at `SpawnWaterCreatures` will spawn in addition to these creatures.
+> Set this to false to spawn just the water creatures listed at SpawnWaterCreatures.
 
-`spawnWaterCreatures:[]`
+`SpawnWaterCreatures: []`
 
 > List of (additional) water creatures to spawn. Vanilla values: 
 
 > `[{"mob": "Squid", "weight": 10, "min": 4, "max": 4}]`
+
+`SpawnAmbientCreaturesAddDefaults: true`
+
+> Set this to true to spawn the default ambient creatures. In vanilla Minecraft, the only ambient creature is the bat, but you can install third-party mods that change this. The creatures listed at `SpawnAmbientCreatures` will spawn in addition to these creatures.
+> Set this to false to spawn just the water creatures listed at SpawnAmbientCreatures.
+
+`SpawnAmbientCreatures: []`
+
+> List of (additional) ambient creatures to spawn.
