@@ -28,7 +28,6 @@ It is possible to run the Forge version directly from Eclipse. It requires a sma
 
 Open the `Run Configurations` screen (`Run --> Run Configurations...`). Right-click on `Java Application` and select `New`. Give the configuration a name, for example `TerrainControl Client`. Use the following settings in the `Main` and `Arguments` tabs:
 
-<span id="run-client-settings">**Client settings**</span>
 ```
 Main class:       net.minecraft.launchwrapper.Launch
 VM options:       -Xmx1G -Xms512M -Dfml.ignoreInvalidMinecraftCertificates=true
@@ -37,7 +36,6 @@ Program args:     --version 1.6 --tweakClass cpw.mods.fml.common.launcher.FMLTwe
 
 Now repeat these steps for the server, with the following settings:
 
-<span id="run-server-settings">**Server settings**</span>
 ```
 Main class:       cpw.mods.fml.relauncher.ServerLaunchWrapper
 VM options:       -Xmx1G -Xms512M -Dfml.ignoreInvalidMinecraftCertificates=true
@@ -57,7 +55,22 @@ In Netbeans, click `File --> Import Project --> Eclipse Project...`. Choose `Imp
 ### Running
 Just like we did for Eclipse, we're going to run the Forge project directly from Netbeans. We're going to create two configurations, one for the client and one for the server.
 
-Right-click the `TerrainControl-Forge` project and select `Properties`. Click on `Run` in the (left) sidebar. Create a new configuration called something like `TC Client`. Use the same configuration for the client as [we used for Eclipse](#run-client-settings). Repeat these steps for the server, using [the server settings](#run-server-settings).
+Right-click the `TerrainControl-Forge` project and select `Properties`. Click on `Run` in the (left) sidebar. Create a new configuration called something like `TC Client`. Use the following settings: 
+
+*Replace the path in the VM options with the correct path. Unfortunately, the path needs to be absolute.*
+
+```
+Main class:       net.minecraft.launchwrapper.Launch
+VM options:       -Xmx1G -Xms512M -Dfml.ignoreInvalidMinecraftCertificates=true -Dorg.lwjgl.librarypath="path/to/TerrainControl/platforms/forge/build/natives"
+Program args:     --version 1.6 --tweakClass cpw.mods.fml.common.launcher.FMLTweaker --accessToken foo
+```
+
+Repeat these steps for the server, using these settings:
+
+```
+Main class:       cpw.mods.fml.relauncher.ServerLaunchWrapper
+VM options:       -Xmx1G -Xms512M -Dfml.ignoreInvalidMinecraftCertificates=true
+```
 
 ## IntelliJ IDEA
 TODO
