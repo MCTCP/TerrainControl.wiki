@@ -73,4 +73,34 @@ VM options:       -Xmx1G -Xms512M -Dfml.ignoreInvalidMinecraftCertificates=true
 ```
 
 ## IntelliJ IDEA
-TODO
+
+### Importing
+Run the following command to create the necessary config files:
+
+```
+gradle setupDecompWorkspace ideaModule
+```
+
+Now import the project in IDEA: click on the project directory, click OK, click Gradle, click Finish.
+
+### Running
+We're going to create to configurations, one to start the Forge client and one to start the Forge server.
+
+Let's start with the client. Click `Run --> Edit Configurations...`. In the screen that pops up, click `+` and select `Application`. Give the configuration a name, for example `TC Client`. Use the following settings:
+
+```
+Main class:          net.minecraft.launchwrapper.Launch
+VM options:          -Xmx1G -Xms512M -Dfml.ignoreInvalidMinecraftCertificates=true -Dorg.lwjgl.librarypath="path/to/TerrainControl/platforms/forge/build/natives"
+Program args:        --version 1.6 --tweakClass cpw.mods.fml.common.launcher.FMLTweaker --accessToken foo
+Classpath of module: platforms_forge
+```
+
+Note: if the main class is not found, you can use the `...` button next to the text field to select it. Copy-pasting doesn't work sometimes.
+
+Repeat these steps for the server, but use the following settings:
+
+```
+Main class:          cpw.mods.fml.relauncher.ServerLaunchWrapper
+VM options:          -Xmx1G -Xms512M -Dfml.ignoreInvalidMinecraftCertificates=true
+Classpath of module: platforms_forge
+```
