@@ -53,7 +53,7 @@ Open the `Run Configurations` screen (`Run --> Run Configurations...`). Right-cl
 
 ```
 Main class:       net.minecraft.launchwrapper.Launch
-VM options:       -Xmx1G -Xms512M -Dfml.ignoreInvalidMinecraftCertificates=true
+VM options:       -Xmx1G -Xms512M -Dfml.ignoreInvalidMinecraftCertificates=true -Dorg.lwjgl.librarypath="path/to/TerrainControl/platforms/forge/build/natives"
 Program args:     --version 1.6 --tweakClass cpw.mods.fml.common.launcher.FMLTweaker --accessToken foo
 ```
 
