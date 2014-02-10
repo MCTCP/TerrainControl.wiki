@@ -27,13 +27,10 @@
       <a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation instructions</a><br />
       <a href="/Wickth/TerrainControl/wiki/Version-history">Version history</a>
       <h4>Stable version</h4>
-      <a href="http://dev.bukkit.org/bukkit-plugins/terrain-control/files/28-terrain-control-v2-5/">
-        2.5.0 for Bukkit and Forge 1.6.4
+      <a href="http://dev.bukkit.org/bukkit-plugins/terrain-control/files/32-terrain-control-v2-5-3/">
+        2.5.3 for Bukkit and Forge 1.7.2
       </a>
       <h4>Dev versions</h4>
-      <a href="http://dev.bukkit.org/bukkit-plugins/terrain-control/files/31-terrain-control-v2-5-2/">
-        2.5.2 for Bukkit 1.7.2
-      </a><br />
       <a href="http://mctcp.com:8900/job/TerrainControl/com.khorn.terraincontrol$terraincontrol-release//">Build server at mctcp.com</a>
     </td>
   </tr>
