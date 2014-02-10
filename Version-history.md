@@ -7,12 +7,19 @@
 * [Biome Mod](#bm)
 
 ## Most stable build for each Minecraft version 
-[2.5.2 for MC 1.7.2](#tc-2-5-2-dev) - [2.5.0 for MC 1.6.4](#tc-2-5-0-dev) - [2.4.14 for MC 1.6.2](#tc-2-4-14) - [2.4.12 for MC 1.5.2](#tc-2-4-12) - [2.4.10 for MC 1.5.1](#tc-2-4-10) - [2.4.8 for MC 1.5.0](#tc-2-4-8) - [2.3.7 for MC 1.4.7](#tc-2-3-7) - [2.3.6 for MC 1.4.6](#tc-2-3-6) - [2.3.4 for MC 1.4.5](#tc-2-3-4) - [2.2.4 for MC 1.3.1](#tc-2-2-4) - [2.1.8 for MC 1.2.5](#tc-2-1-8)
+[2.5.3 for MC 1.7.2](#tc-2-5-2-dev) - [2.5.0 for MC 1.6.4](#tc-2-5-0-dev) - [2.4.14 for MC 1.6.2](#tc-2-4-14) - [2.4.12 for MC 1.5.2](#tc-2-4-12) - [2.4.10 for MC 1.5.1](#tc-2-4-10) - [2.4.8 for MC 1.5.0](#tc-2-4-8) - [2.3.7 for MC 1.4.7](#tc-2-3-7) - [2.3.6 for MC 1.4.6](#tc-2-3-6) - [2.3.4 for MC 1.4.5](#tc-2-3-4) - [2.2.4 for MC 1.3.1](#tc-2-2-4) - [2.1.8 for MC 1.2.5](#tc-2-1-8)
 
 ##<a name="wiki-tc"></a>Terrain Control
 *[Back to top](#top)*
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. For version 2.2 and 2.3, Khoorn was using [this thread on the forums](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/45632-terrain-control-2-4/) was being used instead. For version 2.5 [this thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/55872-terrain-control-2-5/) is used.
+
+###<span id="tc-2-5-3">2.5.3 for Minecraft 1.7.2</span>
+* Terrain Control now works again on Minecraft Forge!
+* Mesa beaches now change their height based on the water level of the biome (instead of always being around y=64, even when the water level of the biome was changed).
+* Fixed cave and ravine generation when using `WorldHeightScaleBits:7` and `WorldHeightCapBits:7`.
+
+[Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/32-terrain-control-v2-5-3/)
 
 ###<span id="tc-2-5-2-dev">2.5.2 (development version) for Minecraft 1.7.2</span>
 * Added default settings for all new biomes.
