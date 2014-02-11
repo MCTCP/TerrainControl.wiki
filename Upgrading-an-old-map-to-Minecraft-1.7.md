@@ -1,5 +1,3 @@
-*Note: there are only dev builds at the moment for 1.7.*
-
 Terrain Control always tried to make sure old configs still produce similar terrain on modern versions of Terrain Control. Trees would generate on a different spot, but there wouldn't be an ugly border between old and new terrain.
 
 For Minecraft 1.7 we have tried to do the same. However, you'll most likely need to do a few changes to your world. Before you upgrade to Minecraft 1.7, please do the following steps.
