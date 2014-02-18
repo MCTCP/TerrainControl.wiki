@@ -181,13 +181,19 @@
 
 >  `Repeat` - repeat the image.
 
+>  `Mirror` - mirrors the image.
+
 >  `ContinueNormal` - continue normal generation.
 
 >  `FillEmpty` - fill it with one biome.
 
 `ImageFile:map.png`
 
-> PNG file to read the biomes from. Place it next to this file.
+> PNG file to read the biomes from. Place it next to the WorldConfig.ini file.
+
+`ImageOrientation: East`
+
+> How the image is oriented: `North`, `South`, `East` or `West`. When this is set to `North`, the image is placed in the world in the normal way. When it is set to `East`, the image is rotated 90 degrees counter-clockwise in memory so, that what is on the east in the image becomes north in the world.
 
 `ImageFillBiome:Ocean`
 
