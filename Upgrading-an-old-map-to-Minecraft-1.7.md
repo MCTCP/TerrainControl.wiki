@@ -1,6 +1,6 @@
 Terrain Control always tried to make sure old configs still produce similar terrain on modern versions of Terrain Control. Trees would generate on a different spot, but there wouldn't be an ugly border between old and new terrain.
 
-For Minecraft 1.7 we have tried to do the same. However, you'll most likely need to do a few changes to your world. Before you upgrade to Minecraft 1.7, please do the following steps.
+For Minecraft 1.7 we have tried to do the same, and we've been quite successful: terrain shape and biome layout are still the same. However, you'll most likely need to do a few changes to your world. Before you upgrade to Minecraft 1.7, please do the following steps.
 
 It goes without saying, but make a backup of your whole server: world, plugins, configs, everything that you don't want to lose. If anything goes wrong, you'll be very happy that you made a backup.
 
