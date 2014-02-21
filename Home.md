@@ -96,7 +96,7 @@
         <li><a href="https://github.com/Wickth/TerrainControl">Source code</a> on GitHub</li>
         <li><a href="https://github.com/Wickth/TerrainControl/issues">Issue tracker</a> on GitHub</li>
         <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/">Known issues+workarounds</a> on BukkitDev</li>
-        <li>A <a href="http://us7.chatzy.com/87388628496904">chatroom</a>, made by <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/39493-terrain-control-live-chatroom/#p1">cukli</a></li>
+        <li>A <a href="http://us7.chatzy.com/87388628496904">chatroom</a>, made by <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/39493-terrain-control-live-chatroom/#p1">cukli</a> - <em>Broken Link</em></li>
         <li><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/43735-downloads-user-created-worlds-biomes-and-objects/">User created worlds</a></li>
         <li><a href="http://kartwork.de/tutorial/html/index.html">Testworld with many biomes</a> <em>by mysource</em></li>
       </ul>
