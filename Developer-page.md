@@ -33,7 +33,7 @@ The following command will build Terrain Control: (Execute it in the project roo
 gradle
 ```
 
-There will now be a file for CraftBukkit in `platforms/bukkit/build/distributions` and one for Forge in `platforms/forge/build/distributions/`.
+There will now be a file for CraftBukkit in `platforms/bukkit/build/distributions`. If you run the command again, there will be a file for Forge too in `platforms/forge/build/distributions/`. (A file for Forge is never created the first time you compile, because of some incompatibility between two Gradle plugins, ForgeGradle and Shadow. [See here](https://github.com/Wickth/TerrainControl/blob/8806e6023cb472a0cf8261c431e3896db2fcdafa/platforms/forge/build.gradle#L35).)
 
 ## Eclipse
 
