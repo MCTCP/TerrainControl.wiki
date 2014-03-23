@@ -38,12 +38,6 @@ This is the internal (hexadecimal) color for this biome. It doesn't appear anywh
 
 * If you are generating the biomes by image, this color must **exactly** match this value. Note: most image editors display hexadecimal colors as #****** instead of 0x******.
 
-![The biome colors of the default biomes](http://i.imgur.com/IQhZy.png)
-
-_The BiomeColors of the default biomes_
-
-Download color swatches for PhotoShop of the default biome set: http://www.mediafire.com/?blfo8gwolgbaz6r
-
 ## <a name="biome-rivers"></a>BiomeRivers
 *[Back to top](#top)*
 
@@ -51,8 +45,6 @@ Set this to false to disable rivers flowing through this biome. *As of [[2.4.5|V
 
 ## <a name="river-biome"></a>RiverBiome
 *[Back to top](#top)*
-
-***New in [[2.4.5-dev|Version-history#wiki-tc-2-4-5-dev]]***
 
 Biome used as river in this biome. Leave blank to disable rivers flowing through this biome.
 
@@ -76,8 +68,10 @@ Please note that this is not a way to avoid two NormalBiomes (such as desert and
 ## <a name="replace-to-biome-name"></a>ReplaceToBiomeName
 *[Back to top](#top)*
 
-***New in [[2.2.2-dev|Version-history#wiki-tc-2-2-2-dev]]***
+Replace this biome to specified after the terrain has been generated. The save files of the world will be modified to have the id of the specified biome.
 
-Replace this biome to specified after the terrain has generated. Warning: this will cause saplings, colors, rainfall and mob spawning to work as in specified biome. For example, if you have set ReplaceToBiomeName to Jungle inside SwamplandBiomeConfig, the swamp biome will have the colors, rainfall and mobs of a jungle.
+For biomes with an id above 255, you must use this setting. Minecraft cannot save ids above 255. This means that you must for example use `ReplaceToBiomeName: Plains` to save your custom biome with the id of the plains biome.
+
+Warning: this will cause saplings, colors, rainfall and mob spawning to work as in specified biome. For example, if you have set `ReplaceToBiomeName` to Jungle inside a swamp biome, the swamp biome will have the colors, rainfall and mobs of a jungle.
 
 This doesn't affect the initial generation. If you set ReplaceToBiomeName to Ice Plains for a Jungle, the Jungle won't be covered with snow initially. However, during storms snow will fall in this biome, so during the first storm, snow will cover this biome.
