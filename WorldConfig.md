@@ -14,7 +14,7 @@
 * [World visual settings](#world-visual-settings)
 * [Cave variables](#cave-variables)
 * [Canyon variables](#canyon-variables)
-* [Settings for ModeBiome:OldGenerator](#old-biome-generator-variables)
+* [Settings for BiomeMode:OldGenerator](#old-biome-generator-variables)
 
 ##<span id="generator-modes">Generator modes</span>
 *[Back to top](#top)*
@@ -61,7 +61,9 @@
 
 > Due to the way Mojang's loading code works, all biome ids need to be unique on the server. If you don't do this, the client will display the biomes just fine, but the server can think it is another biome with the same id. This will cause saplings, snowfall and mobs to work as in the other biome.
 
-> The available ids range from 0 to 255, with Minecraft 1.6.4 and most older versions using ID's 0-22. Minecraft 1.7 uses most ID's between the ranges of 0-39 and 129-167. It is recommended to avoid these ID ranges and to leave some buffer room in case new biomes are added in the future.
+> The available ids range from 0 to 1023, inclusive. Minecraft 1.7 uses most IDs between the ranges of 0-39 and 129-167. Using those IDs is not possible. It is recommend to leave some room around the vanilla IDs in case new biomes are added in the future.
+
+> IDs above 255 can not be saved by Minecraft. You will need to add a [[ReplaceToBiomeName|Biome Placement#replace-to-biome-name]] setting to those biomes to make sure that they are saved to the world files using an id below 256.
 
 ##<span id="biome-generator-variables">Settings for BiomeMode:Normal</span>
 *[Back to top](#top)*
