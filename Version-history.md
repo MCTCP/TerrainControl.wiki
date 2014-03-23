@@ -14,6 +14,34 @@
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. For version 2.2 and 2.3, Khoorn was using [this thread on the forums](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/45632-terrain-control-2-4/) was being used instead. For version 2.5 [this thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/55872-terrain-control-2-5/) is used.
 
+###<span id="tc-2-6-0">2.6.0 for Minecraft 1.7.5</span>
+* Biome inheritance
+    * If a biome has a value for `BiomeExtends`, it will copy all missing settings from the biome listed in `BiomeExtends`.
+    * If you have a lot of similar biomes, you now only need to specify the settings that are actually different. If you change one setting in the parent biome, all child biomes too will have the setting aplied to them .
+* Biome ids
+    * Extended biome id limit to 1023.
+    * Biomes with ids 256 - 1023 cannot be saved by Minecraft, so they need to have a ReplaceToBiomeName setting that replaces the biome to a biome in the 0 - 255 id range.
+* Block ids
+    * Added support to reference modded blocks by name.
+    * Deprecated block ids, they will be autoconverted to block names.
+* Folder structure
+   * Renamed `BiomeConfigs` folder to `WorldBiomes`
+   * Changed biome config extension to `.bc` (can be changed back in the `TerrainControl.ini`)
+   * Added a `GlobalBiomes` folder which allows you to share biomes across multiple worlds on the same server.
+   * Biome configs can now be placed in subfolders of `WorldBiomes` and `GlobalBiomes`.
+* Mesa improvements
+    * Improved mesa beaches: they will now change their height depending on the WaterLevelMax of the biome.
+    * Fixed mesa bryces when using ImprovedRivers: true.
+* Various other fixes and improvements
+    * `/tc reload` code rewritten, reloading should be more reliable.
+    * All block spawn conditions now accept block data.
+* Changes which may affect your current world
+    * Changed island generation a little bit, which may cause a few worlds to change their biome layout on some places.
+    * Vanilla biomes can no longer have a ReplaceToBiomeName setting.
+    * Fixed the logging settings in `TerrainControl.ini` being broken since 1.7/Log4j.
+
+[Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/33-terrain-control-v2-6-0/)
+
 ###<span id="tc-2-5-3">2.5.3 for Minecraft 1.7.2</span>
 * Terrain Control now works again on Minecraft Forge!
 * Mesa beaches now change their height based on the water level of the biome (instead of always being around y=64, even when the water level of the biome was changed).
