@@ -1,7 +1,8 @@
-<a name="wiki-top"></a>Here the biome config file is explained. Each biome has it's own config file. You can find the biome config files in /plugins/TerrainControl/worlds/_worldname_/BiomeConfigs.
+<a name="wiki-top"></a>Here the biome config file is explained. Each biome has it's own config file. You can find the biome config files of a world in `/plugins/TerrainControl/worlds/_worldname_/WorldBiomes`. There's also a `GlobalBiomes` folder in `/plugins/TerrainControl/GlobalBiomes/` that allows you to share biomes across multiple worlds on the same server.
 
 ## Jump to
 
+* [Biome inhertiance](#biome-inheritance)
 * [Biome placement](#biome-placement)
 * [Terrain height and volatility](#terrain-generator-variables)
 * [Rivers](#rivers)
@@ -13,6 +14,17 @@
 * [Custom objects](#custom-objects)
 * [Structures](#structures)
 * [Mob spawning](#mob-spawning)
+
+##<span id="biome-inheritance">Biome inheritance</span>
+*[Back to top](#top)*
+
+`BiomeExtends:`
+
+> If you provide a biome name here, Terrain Control will use the settings in that biome for all missing settings in this biome.
+
+> When working with Terrain Control, you'll find yourself often creating multiple biomes that are very similar. Just a few settings are different. When you want to make a change to all those biomes, you need to go through each biome config and change the setting.
+
+> Biome inheritance solves this problem. An example: you create one biome config with all settings of the biome. For this example, we call that biome `MyForest`. You then create another biome config called `MyForestMountains` that is completely empty. At the top of that file, you add `BiomeExtends: MyForest`. The biome `MyForestMountains` will now copy all settings from the `MyForest` biome. You can then add `BiomeVolatility: 0.5` to `MyForestMountains` to make it more hilly. All settings from `MyForest` are still in the `MyForestMountains` biome, except the `BiomeVolatility` setting, which was overridden by the `MyForestMountains` biome. If you make a change to one of the other settings in `MyForest`, `MyForestMountains` will have those changes included too.
 
 ##<span id="biome-placement">Biome placement</span>
 *[Back to top](#top)*
@@ -31,7 +43,7 @@
 
 `ReplaceToBiomeName:`
 
-> Replace this biome to specified after the terrain has generated. [[Read More|Biome Placement#wiki-replace-to-biome-name]]
+> Only available in custom biomes. Replaces this biome to specified after the terrain has generated. [[Read More|Biome Placement#wiki-replace-to-biome-name]]
 
 ### Isle biomes only
 
