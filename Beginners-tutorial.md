@@ -37,7 +37,7 @@ After you have deleted the region folder, start the game/the server and test you
 
 It's now time to explore the [[WorldBiomes|BiomeConfigs]] folder. Again, don't forget to close the game/the server. You see a lot of `.bc` files, whichs stands for `BiomeConfig`. Some biomes look very obscure (what is Sky.bc?), others are not a biome at all (Since when is a beach a biome? What about river?), and others use strange names (Mesa Plateau F M?). These names were chosen by Mojang.
 
-![All biomes as of Minecraft 1.7](http://i.imgur.com/72oEBOJ.png)
+![All biomes as of Minecraft 1.7](http://i.imgur.com/lwUNX91.png)
 
 For now you could ignore those strange biomes. Just open up the `Desert.bc` file. If you scroll down, you will see the `BiomeHeight` and `BiomeVolatility` (just below **Terrain Generator Variables**). Let's add some hills to the desert! Set `BiomeHeight` to 0.2 (makes the terrain higher, but not more hilly) and `BiomeVolatility` to 0.4 (makes the terrain more hilly). Now save the result, delete the region folder, and find a desert biome. If you indeed used the seed 12, you can easily teleport to one using the command `/tp -19 80 -306`.
 
