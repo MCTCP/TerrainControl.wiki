@@ -8,42 +8,43 @@ After you have succesfully [[installed Terrain Control|Installation instructions
 
 * If you are on Bukkit and have another multiworld-management plugin, look up the documentation of that plugin on how to create a new world. Use 12 as the seed and TerrainControl as the generator name.
 
-* If you are on Bukkit and you don't have a multiworld-management plugin, go to your bukkit.yml file and add the following: (use spaces, not tabs!)
+* If you are on Bukkit and you don't have a multiworld-management plugin, go to your bukkit.yml file and add the following: 
 
         worlds:
           your_world_name:
             generator: TerrainControl
 
-  Go to the server.properties file and set the level-seed to 12. Delete the whole world folder to get a fresh level.dat with the correct seed.
+  Replace `your_world_name` with the name of your world, which is usually just `world`. Also, *don't use tabs in this file, use spaces!*
+  Go to the server.properties file and set the `level-seed` setting to 12. Delete the whole world folder to get a fresh level.dat with the correct seed.
 
-* If you are on a Forge server, go to the server.properties and set the level-type to TerrainControl and the level-seed to 12. Delete the whole world folder to get a fresh level.dat with the correct generator and seed.
+* If you are on a Forge server, go to the server.properties and set the `level-type` setting to `TerrainControl` and the `level-seed` setting to 12. Delete the whole world folder to get a fresh level.dat with the correct generator and seed.
 
-Now log in once on your world to let Terrain Control generate it's configuration files. You will notice that the world looks just like a default Minecraft world: you haven't yet changed the settings! Close down the game/the server again. 
+Now log in once on your world to let Terrain Control generate it's configuration files. Run the command `/seed` to verify that the seed is indeed `12`. You will notice that the world looks just like a default Minecraft world: you haven't yet changed the settings! Close down the game/the server again. 
 
 Locate your Terrain Control settings folder. See the [[installation instructions]] to find out how. You should see something like this:
 
-![Two folders, BiomeConfigs and WorldObjects and the file WorldConfig.ini](http://i.imgur.com/GCsm0LY.png)
+![Two folders, WorldBiomes and WorldObjects and the file WorldConfig.ini](http://i.imgur.com/SpOPYri.png)
 
-Let's open the [[WorldConfig.ini|WorldConfig]]. Using Notepad is fine. However, don't use a text editor which supports styles.
+Let's open the [[WorldConfig.ini|WorldConfig]]. Using Notepad is fine. However, don't use an editor which uses text styles, so don't use Word.
 
 All lines starting with a # are comments. They give a brief description of each variable. On the [[WorldConfig]] page on the wiki, you can usually find a more detailed description.
 
 To verify that everything works, we are going to change a variable. `GenerationDepth` is a nice one to change. If you set it to 9, all biomes get halved in size, in both the x and z directions. If you set it to 11, all biomes get doubled in size, again in both the x and z directions. If you set it to 12 the biomes are as large as in the Large Biomes world type. Let's try that. Change the number to 12 and save the file.
 
-If you would (re)start the game/the server now, you still won't see any changes. You have to explore new areas to see the new terrain, just like any other generator update in Minecraft. Because this is quite annoying, it is a better idea to delete the region folder inside the world folder. This deletes the terrain, but keeps the player positions and the map seed. Never do this while the game/the server is running!
+If you would (re)start the game/the server now, you still won't see any changes. You have to explore new areas to see the new terrain, just like for any other generator update in Minecraft. Because this is quite annoying, it is a better idea to delete the region folder inside the world folder. This deletes the terrain, but keeps the player positions and the map seed. Never do this while the game/the server is running!
 
-After you have deleted the region folder, it is a good idea to start the game/the server and test your changes. You should now see a world with large biomes.
+After you have deleted the region folder, start the game/the server and test your changes. You should now see a world with large biomes.
 
-It's now time to explore the [[BiomeConfigs]] folder. Again, don't forget to close the game/the server. You see a lot of XBiomeConfig.ini files. Some look very obscure (what is SkyBiomeConfig.ini?), others are not a biome at all. (Since when is a beach a biome? Why is a river a biome? Why so many biomes have a Hills equivalent?)
+It's now time to explore the [[WorldBiomes|BiomeConfigs]] folder. Again, don't forget to close the game/the server. You see a lot of `.bc` files, whichs stands for `BiomeConfig`. Some biomes look very obscure (what is SkyBiomeConfig.ini?), others are not a biome at all (Since when is a beach a biome? What about river?), and others use strange names (Mesa Plateau F M?). These names were chosen by Mojang.
 
-![All BiomeConfigs as of Minecraft 1.5](http://i.imgur.com/985vq.png)
+![All biomes as of Minecraft 1.7](http://i.imgur.com/72oEBOJ.png)
 
-For now you could ignore those strange biomes. Just open up the DesertBiomeConfig.ini. If you scroll down, you will see the `BiomeHeight` and `BiomeVolatility` (just below **Terrain Generator Variables**). Let's add some hills to the desert! Set `BiomeHeight` to 0.5 (makes the terrain higher, but not more hilly) and `BiomeVolatility` to 0.9 (makes the terrain more hilly). Now save the result, delete the region folder, and find a desert biome. If you indeed used the seed 12, you can easily teleport to one using the command `/tp -977 89 57`.
+For now you could ignore those strange biomes. Just open up the `Desert.bc` file. If you scroll down, you will see the `BiomeHeight` and `BiomeVolatility` (just below **Terrain Generator Variables**). Let's add some hills to the desert! Set `BiomeHeight` to 0.2 (makes the terrain higher, but not more hilly) and `BiomeVolatility` to 0.4 (makes the terrain more hilly). Now save the result, delete the region folder, and find a desert biome. If you indeed used the seed 12, you can easily teleport to one using the command `/tp -19 80 -306`.
 
-![Hilly desert](http://i.imgur.com/oxBu5.png)
+![Hilly desert](http://i.imgur.com/r7dPC8O.png)
 
-Maybe the stone in the cliff annoys you, wouldn't sandstone look better? Close the game/the server, open the DesertBiomeConfig.ini and set `ReplacedBlocks` (just above the Biome visual settings) to `(STONE,SANDSTONE)`. This replaces all stone with sandstone. Stop the game/server, delete the region folder and start the game/server again.
+Maybe the stone in the cliff annoys you, wouldn't sandstone look better? Close the game/the server, open the `Desert.bc` and set `StoneBlock` (in the Blocks section) to `SANDSTONE`. This replaces all stone with sandstone. Stop the game/server, delete the region folder and start the game/server again.
 
-![Hilly desert without stone](http://i.imgur.com/LLu5o.png)
+![Hilly desert without stone](http://i.imgur.com/0fzOnMP.png)
 
-Now you have seen a tiny bit of the power of Terrain Control. It's time for the next step! If you just want to know what each setting does, you can take a look at the other settings in [[WorldConfig]] and the [[BiomeConfigs]]. If you want to start creating custom biomes, you should read [[this tutorial|Your first custom biome]], which start at the point where this tutorial ends. On the [[home page|Home]] you could also find a lot of other (external) tutorials. The [[examples]] page might also be useful.
+Now you have seen a tiny bit of the power of Terrain Control. It's time for the next step! If you just want to know what each setting does, you can take a look at the other settings in [[WorldConfig]] and the [[BiomeConfigs]]. If you want to start creating custom biomes, you should read [[this tutorial|Your first custom biome]], which starts at the point where this tutorial ends. On the [[home page|Home]] you could also find a lot of other (external) tutorials. The [[examples]] page might also be useful.
