@@ -35,7 +35,7 @@ If you would (re)start the game/the server now, you still won't see any changes.
 
 After you have deleted the region folder, start the game/the server and test your changes. You should now see a world with large biomes.
 
-It's now time to explore the [[WorldBiomes|BiomeConfigs]] folder. Again, don't forget to close the game/the server. You see a lot of `.bc` files, whichs stands for `BiomeConfig`. Some biomes look very obscure (what is SkyBiomeConfig.ini?), others are not a biome at all (Since when is a beach a biome? What about river?), and others use strange names (Mesa Plateau F M?). These names were chosen by Mojang.
+It's now time to explore the [[WorldBiomes|BiomeConfigs]] folder. Again, don't forget to close the game/the server. You see a lot of `.bc` files, whichs stands for `BiomeConfig`. Some biomes look very obscure (what is Sky.bc?), others are not a biome at all (Since when is a beach a biome? What about river?), and others use strange names (Mesa Plateau F M?). These names were chosen by Mojang.
 
 ![All biomes as of Minecraft 1.7](http://i.imgur.com/72oEBOJ.png)
 
