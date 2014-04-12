@@ -64,6 +64,13 @@ Main class:       cpw.mods.fml.relauncher.ServerLaunchWrapper
 VM options:       -Xmx1G -Xms512M -Dfml.ignoreInvalidMinecraftCertificates=true
 ```
 
+### Updating
+When the dependencies of Terrain Control have changed (new Bukkit/Forge version), you need to close Eclipse and run the following command:
+
+```
+gradlew cleanEclipseClasspath setupDecompWorkspace eclipse
+```
+
 ## Netbeans
 
 ### Importing
