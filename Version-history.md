@@ -14,6 +14,15 @@
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. For version 2.2 and 2.3, Khoorn was using [this thread on the forums](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/45632-terrain-control-2-4/) was being used instead. For version 2.5 [this thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/55872-terrain-control-2-5/) is used.
 
+###<span id="tc-2-6-1">2.6.1 for Minecraft 1.7.9</span>
+* Updated to be compatible with CraftBukkit 1.7.8 and 1.7.9.
+* Restricted population to a 2x2 chunk area. This makes sure that the terrain generates in the same way, no matter in which direction you are exploring. Set `PopulationBoundsCheck` (WorldConfig) to false to disable this.
+* Fixed `ReplacedBlocks` not working in virtual biomes.
+* Added support for the new sapling types in `Sapling` resource. Removed support for numerical sapling ids, which were in use in Terrain Control 2.3.
+* Fixed `UnderGroundLake` resource being able to replace bedrock when its minimum height was set too low.
+
+[Download](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/34-terrain-control-v2-6-1/)
+
 ###<span id="tc-2-6-0">2.6.0 for Minecraft 1.7.5</span>
 * Biome inheritance
     * If a biome has a value for `BiomeExtends`, it will copy all missing settings from the biome listed in `BiomeExtends`.
