@@ -27,8 +27,8 @@
       <a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation instructions</a><br />
       <a href="/Wickth/TerrainControl/wiki/Version-history">Version history</a>
       <h4>Stable version</h4>
-      <a href="http://dev.bukkit.org/bukkit-plugins/terrain-control/files/33-terrain-control-v2-6-0/">
-        2.6.0 for Bukkit 1.7.5 and Forge Client 1.7.2
+      <a href="http://dev.bukkit.org/bukkit-plugins/terrain-control/files/34-terrain-control-v2-6-1/">
+        2.6.1 for Bukkit 1.7.9 and Forge Client 1.7.2
       </a>
       <h4>Dev versions</h4>
       <a href="http://mctcp.com:8900/job/TerrainControl%20-%20Master%20-%20Gradle/default/">Build server at mctcp.com</a>
