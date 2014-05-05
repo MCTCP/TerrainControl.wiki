@@ -1,4 +1,6 @@
-Terrain Control is an advanced world generator. Through various configuration files it gives the user control over almost every aspect of Minecraft terrain generation, with no knowledge of Java required. It can be used on Bukkit or Forge servers and on singleplayer with Forge. Terrain Control is the successor to the old <a href="http://www.minecraftforum.net/topic/313991-phoenixterrainmod/">PhoenixTerrainMod</a>, which was based on the popular <a href="http://www.minecraftforum.net/topic/71565-biomemod/">BiomeTerrainMod</a>. Terrain Control is maintained by <a href="http://dev.bukkit.org/profiles/Khoorn/">Khoorn</a> (known as <a href="/Wickth">Wickth</a> on GitHub).
+## Terrain Control Wiki
+
+Terrain Control is an advanced world generator. Through various configuration files it gives the user control over almost every aspect of Minecraft terrain generation, with no knowledge of Java required. It can be used on Bukkit or Forge servers and on singleplayer with Forge. Terrain Control is the successor to the old [PhoenixTerrainMod](http://www.minecraftforum.net/topic/313991-phoenixterrainmod/), which was based on the popular [BiomeTerrainMod](http://www.minecraftforum.net/topic/71565-biomemod/). Terrain Control is maintained by [Khoorn](http://dev.bukkit.org/profiles/Khoorn/) (known as [Wickth](/Wickth) on GitHub).
 
 * Control horizontal and vertical noise of terrain generation
 * Control terrain height and volatility per biome
@@ -12,10 +14,9 @@ Terrain Control is an advanced world generator. Through various configuration fi
 * Block replacement
 * Visual settings like custom foliage colors (TerrainControl client required)
 
-To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>all of Terrain
-Control's features</strong></a>!
+To learn more, check out [[<b>all of Terrain Control's features</b>|Features]]!
 
-### Tutorials
+## Tutorials
 
 #### Beginner
 * [[Installation guide|Installation instructions]]
@@ -31,7 +32,7 @@ Control's features</strong></a>!
 #### Advanced
 * [[A TerrainControl Analysis]]
 
-### The settings explained
+## The settings explained
 * [[Variable names]]
 * [[WorldConfig]]
 * [[BiomeConfigs]]
@@ -41,17 +42,17 @@ Control's features</strong></a>!
 * [[BO2 Objects]]
 * [[BO3 Objects]]
 
-### Other pages
+## Other pages
 * [[Examples page|Examples]]
 * [[Commands and Permissions]]
-* [[Compability with other mods|Mod compability]]
+* [[Compatibility with other mods|Mod compatibility]]
 
-### External tutorials
-* <a href="http://kartwork.de/annocraft2165/html/tutorial.html">General tutorial</a> <em>by mysource</em>
-* <a href="http://kartwork.de/tutorial/">Effect of the seed on a map and working with higher (y&gt;128) worlds</a> <em>by mysource</em>
-* <a href="http://kartwork.de/tutorial/html/world_styles.html">Achieve certain world styles</a> <em>by mysource</em>
-* <a href="http://kartwork.de/tutorial/html/map_by_image.html">Create a map by image</a> <em>by mysource</em>
-* <a href="http://kartwork.de/tutorial/html/world_merging.html">World merging</a> <em>by mysource</em>
-* <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation/">How Terrain Control's layer system works</a> <em>by Khoorn</em>
-* <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38018-cave-variables-explained/">Cave variables explained</a> <em>by thedeadlytao</em>
-* <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/">GenerationDepth and LandSize/Rarity Explained</a> <em>by thedeadlytao</em>
+## External tutorials
+* [General tutorial](http://kartwork.de/annocraft2165/html/tutorial.html) *by mysource*
+* [Effect of the seed on a map and working with higher (y&gt;128) worlds](http://kartwork.de/tutorial/) *by mysource*
+* [Achieve certain world styles](http://kartwork.de/tutorial/html/world_styles.html) *by mysource*
+* [Create a map by image](http://kartwork.de/tutorial/html/map_by_image.html) *by mysource*
+* [World merging](http://kartwork.de/tutorial/html/world_merging.html) *by mysource*
+* [How Terrain Control's biome generator works](http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation) *by Khoorn*
+* [Cave variables explained](http://dev.bukkit.org/server-mods/terrain-control/forum/38018-cave-variables-explained/) *by thedeadlytao*
+* [GenerationDepth and LandSize/Rarity Explained](http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/) *by thedeadlytao*
