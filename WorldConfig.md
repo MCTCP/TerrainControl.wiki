@@ -6,11 +6,9 @@
 * [Custom biomes](#custom-biomes)
 * [Settings for BiomeMode:Normal](#biome-generator-variables)
 * [Settings for BiomeMode:FromImage](#biome-image-generator-variables)
-* [Terrain generator variables](#terrain-generator-variables)
-* [Strongholds](#strongholds)
-* [Villages](#villages)
-* [Rare buildings](#rare-buildings)
-* [Other structures](#other-structures)
+* [Terrain height and volatility](#terrain-generator-variables)
+* [Blocks](#blocks)
+* [Structures](#structures)
 * [World visual settings](#world-visual-settings)
 * [Cave variables](#cave-variables)
 * [Canyon variables](#canyon-variables)
@@ -207,7 +205,7 @@
 
 > Translates the map origin. For some reason, this number needs to be multiplied with -1 when using `FillEmpty`.
 
-##<a name="terrain-generator-variables"></a>Terrain Generator Variables
+##<span id="terrain-generator-variables">Terrain height and volatility</span>
 *[Back to top](#top)*
 
 `WorldHeightScaleBits:7`
@@ -217,22 +215,6 @@
 `WorldHeightCapBits:8`
 
 > The height cap of the world. A cap of 7 will make sure that there is no terrain above y=2^7=128. Near this cap less and less terrain generates with no terrain above this cap. Values must be between 5 and 8, inclusive. Values may not be lower that `WorldHeightScaleBits`.
-
-`WaterLevelMax:64`
-
-`WaterLevelMin:0`
-
-> Select water level. Every empty block between this levels will be flooded with the `WaterBlock` (see below). Caves are exempt.
-
-> In the [[biome configs|BiomeConfigs]] you can override all water values using `UseWorldWaterLevel:false` in there.
-
-`WaterBlock:9`
-
-> Block id used as water in `WaterLevel`. 9 is water, 11 is lava. Other block ids can be found [on the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values).
-
-`IceBlock:79`
-
-> Block id used as ice. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for other possible values.
 
 `FractureHorizontal:0.0`
 
@@ -247,6 +229,9 @@
 > A comparisation of different FractureHorizontal and FractureVertical values:
 
 > ![Comparing](http://i.imgur.com/2pd8k.jpg)
+
+## Blocks
+*[Back to top](#top)*
 
 `RemoveSurfaceStone:false`
 
@@ -268,7 +253,17 @@
 
 `BedrockobBlock:7`
 
-> Block id used as bedrock. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for possible values. 
+> Block id used as bedrock. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for possible values.
+
+`PopulationBoundsCheck: true`
+
+> Terrain generation is split in two steps, chunk generation and population. During terrain popolation, Minecraft guarantees that a 2x2 square of chunks is already generated, so that population of a chunk can extend into neighbor chunks.
+
+> Depending on the direction you explored in, other chunks may also be loaded. However, you usually don't want population to affect those chunks too, as that would cause terrain object generation to be dependant on the direction you explored in.
+
+> The 2x2 chunk restriction makes it impossible to spawn BO2s and BO3s larger than 32x32 blocks. For BO3s, there is a [[structure system|BO3 objects#branches]]. Sometimes, there is no way to avoid spawning objects that large. If you accept that your world may look slightly different depending on the direction you explored in, set this setting to false.
+
+> [See also this image for a more visual explanation](http://i.imgur.com/0epxPwB.png)
 
 `ResourcesSeed:`
 
@@ -286,8 +281,28 @@
 
 > Nowadays, you can make a list of objects to spawn in each [[BiomeConfig]]. The keyword [[UseWorld|BO3 objects#wiki-keywords]] has been added to mimic the old behaviour. It is recommend however to use `UseWorldAll` which processes each object in the `WorldObjects` folder individually. As long as `objectSpawnRatio` is kept at 1, `UseWorld` essentially functions as "pick one object from the `WorldObjects` folder and try to spawn it".
 
-##<span id="strongholds">Strongholds</span>
+### Water and ice
+
+`WaterLevelMax:64`
+
+`WaterLevelMin:0`
+
+> The water level. Every empty block between this levels will be flooded with the `WaterBlock` (see below). Caves are exempt.
+
+> In the [[biome configs|BiomeConfigs]] you can override all water values using `UseWorldWaterLevel:false` in there.
+
+`WaterBlock:9`
+
+> Block id used as water in `WaterLevel`. 9 is water, 11 is lava. Other block ids can be found [on the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values).
+
+`IceBlock:79`
+
+> Block id used as ice. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for other possible values.
+
+## Structures
 *[Back to top](#top)*
+
+###<span id="strongholds">Strongholds</span>
 
 > Generate-structures in the server.properties file is ignored by Terrain Control. Use these settings instead.
 
@@ -307,8 +322,7 @@
 
 > According to [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Superflat#Preset_code_format), this determines how concentrated strongholds are around the spawn (minimum is 1, default is 3). Lower number, lower concentration.
 
-##<span id="villages">Villages</span>
-*[Back to top](#top)*
+###<span id="villages">Villages</span>
 
 `VillagesEnabled:true`
 
@@ -322,8 +336,7 @@
 
 > The minimum distance between the village centers in chunks. Minimum value is 9.
 
-##<span id="rare-buildings">Rare buildings</span>
-*[Back to top](#top)*
+###<span id="rare-buildings">Rare buildings</span>
 
 > Rare buildings are either desert pyramids, jungle temples or swamp huts. Which type of rare building will spawn can be changed in the [[BiomeConfigs]].
 
@@ -339,8 +352,7 @@
 
 > The maximum distance between rare buildings in chunks.
 
-##<span id="other-structures">Other structures</span>
-*[Back to top](#top)*
+###<span id="other-structures">Other structures</span>
 
 `MineshaftsEnabled:true`
 
