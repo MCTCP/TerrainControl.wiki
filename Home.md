@@ -61,15 +61,4 @@ Control's features</strong></a>!
 * <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38018-cave-variables-explained/">Cave variables explained</a> <em>by thedeadlytao</em>
 * <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/">GenerationDepth and LandSize/Rarity Explained</a> <em>by thedeadlytao</em>
 
-### Useful links
-* <strong><a href="http://dev.bukkit.org/server-mods/terrain-control/">Terrain Control's home</a></strong> on BukkitDev
-* <strong><a href="http://dev.bukkit.org/server-mods/terrain-control/forum/40091-terrain-control-user-interface/">Terrain Control User Interface Thread</a></strong>
-* <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/">Forum</a> on BukkitDev
-* <a href="https://github.com/Wickth/TerrainControl">Source code</a> on GitHub
-* <a href="https://github.com/Wickth/TerrainControl/issues">Issue tracker</a> on GitHub
-* <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/38141-known-issues/">Known issues+workarounds</a> on BukkitDev
-* A <a href="http://us7.chatzy.com/87388628496904">chatroom</a>, made by <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/39493-terrain-control-live-chatroom/#p1">cukli</a> - <em>Broken Link</em>
-* <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/43735-downloads-user-created-worlds-biomes-and-objects/">User created worlds</a>
-* <a href="http://kartwork.de/tutorial/html/index.html">Testworld with many biomes</a> <em>by mysource</em>
-
 <div align="right"><small><em>Want to help? See the <a href="http://dev.bukkit.org/server-mods/terrain-control/forum/40856-terrain-control-wiki-remake/">wiki thread</a> on the forums!</em></small></div>
