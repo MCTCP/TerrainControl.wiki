@@ -1,4 +1,4 @@
-## Download
+### Download
 [[Installation instructions]]  
 [[Version history]]
 
@@ -7,7 +7,7 @@
 
 ----
 
-## Configuration files
+### Configuration files
 [[WorldConfig]]  
 [[Biome files|BiomeConfigs]]  
 [[BO2 objects]]  
@@ -15,7 +15,7 @@
 
 ----
 
-## External links
+### External links
 [BukkitDev](http://dev.bukkit.org/bukkit-plugins/terrain-control/)  
 [Forum](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/)  
 [Source code](https://github.com/Wickth/TerrainControl)  
