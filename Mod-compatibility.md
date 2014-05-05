@@ -3,7 +3,7 @@ Terrain Control replaces the vanilla terrain generator, causing some features fr
 ##<span id="small-features">Trees, ores, flowers plants</span>
 If another mod adds some small feature to the world, like ores, plants, trees, chances are that the mod is compatible out of the box: the features will generate correctly. However, you can't control them using the Terrain Control configs.
 
-If the feature doesn't appear in the world, you can try patch it using an Ore resource for ores, a Grass or Plant resource for one-block things or a BO2/BO3 for more complex things. You can use the id of the custom block on evry place where you would normally provide the name or id of a vanilla block. Using the name of the custom block is currently not possible.
+If the feature doesn't appear in the world, you can try patch it using an Ore resource for ores, a Grass or Plant resource for one-block things or a BO2/BO3 for more complex things. Terrain Control 2.6 accepts using the name of a modded block (`modName:blockName`) on every place where you would normally enter the name of a vanilla block.
 
 ##<span id="treasure-chests">Treasure chests</span>
 Terrain Control will generate modded items in dungeons, strongholds, mineshafts, villages and Nether fortresses. However, it won't add modded items to BO3 chests: those only generate the items in the NBT file. It is possible to add modded items to the NBT file.
