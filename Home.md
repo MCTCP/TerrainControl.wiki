@@ -1,5 +1,3 @@
-# Terrain Control Wiki
-
 Terrain Control is an advanced world generator. Through various configuration files it gives the user control over almost every aspect of Minecraft terrain generation, with no knowledge of Java required. It can be used on Bukkit or Forge servers and on singleplayer with Forge. Terrain Control is the successor to the old <a href="http://www.minecraftforum.net/topic/313991-phoenixterrainmod/">PhoenixTerrainMod</a>, which was based on the popular <a href="http://www.minecraftforum.net/topic/71565-biomemod/">BiomeTerrainMod</a>. Terrain Control is maintained by <a href="http://dev.bukkit.org/profiles/Khoorn/">Khoorn</a> (known as <a href="/Wickth">Wickth</a> on GitHub).
 
 * Control horizontal and vertical noise of terrain generation
@@ -13,45 +11,42 @@ Terrain Control is an advanced world generator. Through various configuration fi
 * Custom trees and other objects (BO2 and BO3)
 * Block replacement
 * Visual settings like custom foliage colors (TerrainControl client required)
-</ul>
+
 To learn more, check out <a href="/Wickth/TerrainControl/wiki/Features"><strong>all of Terrain
 Control's features</strong></a>!
 
-### Tutorials
+## Tutorials
 
-<!-- Beginner -->
-* <a href="/Wickth/TerrainControl/wiki/Installation-instructions">Installation guide</a> - <em>Beginners</em>
-* <a href="/Wickth/TerrainControl/wiki/Beginners-tutorial">Beginners tutorial</a> - <em>Beginners</em>
-* <a href="/Wickth/TerrainControl/wiki/Your-first-custom-biome">Your first custom biome</a> - <em>Beginners</em>
-* <a href="/Wickth/TerrainControl/wiki/Common-problems">Common problems</a> - <em>Beginners</em>
+### Beginner
+* [[Installation guide|Installation instructions]]
+* [[Beginners tutorial]]
+* [[Your first custom biome]]
+* [[Common problems]]
 
-<!-- Intermediate -->
-* <a href="/Wickth/TerrainControl/wiki/Creating-a-world-from-an-image">How to create a world from an image</a> - <em>Intermediate</em>
-* <a href="/Wickth/TerrainControl/wiki/Basic-world-customization">Basic world customization</a> - <em>Intermediate</em>
-* <a href="/Wickth/TerrainControl/wiki/Basic-biomes-customization">Basic biomes customization</a> - <em>Intermediate</em>
+### Intermediate
+* [[How to create a world from an image|Creating a world from an image]]
+* [[Basic world customization]]
+* [[Basic biomes customization]]
 
-<!-- Advanced -->
-* <a href="/Wickth/TerrainControl/wiki/A-TerrainControl-Analysis">A TerrainControl Analysis</a> - <em>Advanced</em>
+### Advanced
+* [[A TerrainControl Analysis]]
 
-<!-- Other -->
-* <a href="/Wickth/TerrainControl/wiki/Examples">Examples page</a>
-* <a href="/Wickth/TerrainControl/wiki/Commands-and-Permissions">Commands and Permissions</a>
-* <a href="/Wickth/TerrainControl/wiki/Terrain-Control-User-Interface">Terrain Control User Interface</a>
+## The settings explained
+* [[Variable names]]
+* [[WorldConfig]]
+* [[BiomeConfigs]]
+  * [[Biome Placement]]
+  * [[Resources-queue]]
+  * [[World Height]]
+* [[BO2 Objects]]
+* [[BO3 Objects]]
 
-### Configuration files information
+## Other pages
+* [[Examples page|Examples]]
+* [[Commands and Permissions]]
+* [[Compability with other mods|Mod compability]]
 
-* <a href="/Wickth/TerrainControl/wiki/Variable-names">Variable names</a> - <em>Quick Note</em>
-* <a href="/Wickth/TerrainControl/wiki/WorldConfig">WorldConfig</a> - <em>Summary</em>
-* <a href="/Wickth/TerrainControl/wiki/BiomeConfigs">BiomeConfigs</a> - <em>Summary</em>
-* <a href="/Wickth/TerrainControl/wiki/Biome-Placement">Biome Placement</a> - <em>Detailed</em>
-* <a href="/Wickth/TerrainControl/wiki/Resources-queue">Resources queue</a> - <em>Detailed</em>
-* <a href="/Wickth/TerrainControl/wiki/BO2-objects">BO2 Objects</a> - <em>Summary</em>
-* <a href="/Wickth/TerrainControl/wiki/BO3-objects">BO3 Objects</a> - <em>Summary</em> 
-* <a href="/Wickth/TerrainControl/wiki/World-Height">World Height</a> - <em>Detailed</em>
-* <a href="/Wickth/TerrainControl/wiki/Mod-compability">Compability with other mods</a> - <em>Other</em>
-
-
-### More Tutorials (external links)
+## External tutorials
 * <a href="http://kartwork.de/annocraft2165/html/tutorial.html">General tutorial</a> <em>by mysource</em>
 * <a href="http://kartwork.de/tutorial/">Effect of the seed on a map and working with higher (y&gt;128) worlds</a> <em>by mysource</em>
 * <a href="http://kartwork.de/tutorial/html/world_styles.html">Achieve certain world styles</a> <em>by mysource</em>
