@@ -39,6 +39,7 @@ To learn more, check out [[<b>all of Terrain Control's features</b>|Features]]!
   * [[Biome Placement]]
   * [[Resources-queue]]
   * [[World Height]]
+* [[PluginConfig]]
 * [[BO2 Objects]]
 * [[BO3 Objects]]
 
