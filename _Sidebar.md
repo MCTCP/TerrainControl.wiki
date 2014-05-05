@@ -9,7 +9,7 @@
 
 ### Configuration files
 [[WorldConfig]]  
-[[Biome files|BiomeConfigs]]  
+[[BiomeConfigs]]  
 [[BO2 objects]]  
 [[BO3 objects]]
 
