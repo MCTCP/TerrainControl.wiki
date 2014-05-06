@@ -6,6 +6,6 @@ When it comes to most of the variable named `somethingSIZE`, the higher the numb
 
 For most of the variables named `somethingHEIGHT` they work like exponent so they are not linear. If you raise the number from 4 to 5 you will get a MUCH bigger result than if you raise it from 1 to 2. So be careful with them.
 
-Also note that some variable have effect on each other. Particularity those of the Biome Generator section. To really see there effect you could use the [[Terrain Control User Interface]] and try changing them. You'll see that the user interface will automatically adjust the other linked variable according to your setting so you don't end up with a big ocean of nothing.
+Also note that some variable have effect on each other. Particularity those of the Biome Generator section. To really see there effect you could use the [[/tc map command|Commands and permissions]] and try changing them.
 
 Remember that this is just a quick note. For more detailed information about variable see the other configuration files information pages.
