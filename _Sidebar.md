@@ -1,3 +1,7 @@
+[[Wiki home|Home]]
+
+----
+
 ### Download
 [[Installation instructions]]  
 [[Version history]]
