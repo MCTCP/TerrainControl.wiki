@@ -265,15 +265,15 @@ Well(BaseBlock[:Data],HalfSlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,Mi
 ##<a name="sapling-settings"></a>Sapling settings
 *[Back to top](#top)*
 
-> This is the place of the Sapling resource. Because it isn't a resource that affects the initial generation, it has been placed apart from other resources in the Resources queue (see above). However, the syntax of the Sapling resource is almost identical to the syntax of the [[Tree resource|Resources queue#wiki-tree]]. Only the first argument is different: instead of being the frequency it is the SaplingType. The SaplingType can be `All`, `Oak`, `Redwood`, `Birch`, `SmallJungle`, `BigJungle` (grows when 2x2 jungle saplings are placed), `RedMushroom` and `BrownMushroom`.
+> This is the place of the Sapling resource. Because it isn't a resource that affects the initial generation, it has been placed apart from other resources in the Resources queue (see above). However, the syntax of the Sapling resource is almost identical to the syntax of the [[Tree resource|Resources queue#wiki-tree]]. Only the first argument is different: instead of being the frequency it is the SaplingType. The SaplingType can be `All`, `Oak`, `Redwood`, `HugeRedwood` (grows when 2x2 redwood saplings are placed), `Birch`, `SmallJungle`, `BigJungle` (grows when 2x2 jungle saplings are placed), `Acacia`, `DarkOak` (requires 2x2 saplings), `RedMushroom` and `BrownMushroom`.
 
 `Sapling(SaplingType,Tree,TreeChance[,AnotherTree,AnotherTreeChance[,...]])`
 
 > Example: 
 
->`Sapling(2,Forest,50,MyCustomBirch,100)`
+>`Sapling(Birch,Birch,50,MyCustomBirch,100)`
 
-> Only affects birch saplings. 50% chance to spawn a normal birch tree, 50% chance to spawn the BO2 MyCustomBirch.
+> Only affects birch saplings (the first `Birch`). 50% chance to spawn a normal birch tree (second `Birch`), 50% chance to spawn the BO2 `MyCustomBirch`.
 
 ##<a name="custom-objects"></a>Custom objects
 *[Back to top](#top)*
