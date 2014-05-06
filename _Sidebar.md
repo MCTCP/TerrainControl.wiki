@@ -1,4 +1,4 @@
-[[Wiki home|Home]]
+[[Terrain Control Wiki|Home]]
 
 ----
 
