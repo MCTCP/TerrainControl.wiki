@@ -2,7 +2,7 @@
 
 ## Jump to
 
-* [Biome inhertiance](#biome-inheritance)
+* [Biome inheritance](#biome-inheritance)
 * [Biome placement](#biome-placement)
 * [Terrain height and volatility](#terrain-generator-variables)
 * [Rivers](#rivers)
