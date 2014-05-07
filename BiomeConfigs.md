@@ -1,4 +1,4 @@
-<a name="wiki-top"></a>Here the biome config file is explained. Each biome has it's own config file. You can find the biome config files of a world in `/plugins/TerrainControl/worlds/_worldname_/WorldBiomes`. There's also a `GlobalBiomes` folder in `/plugins/TerrainControl/GlobalBiomes/` that allows you to share biomes across multiple worlds on the same server.
+<a name="top"></a>Here the biome config file is explained. Each biome has it's own config file. You can find the biome config files of a world in `/plugins/TerrainControl/worlds/_worldname_/WorldBiomes`. There's also a `GlobalBiomes` folder in `/plugins/TerrainControl/GlobalBiomes/` that allows you to share biomes across multiple worlds on the same server.
 
 ## Jump to
 
@@ -31,42 +31,42 @@
 
 `BiomeSize:4`
 
-> Size of the biome. [[Read More|Biome Placement#wiki-biome-size]]
+> Size of the biome. [[Read More|Biome Placement#biome-size]]
 
 `BiomeRarity:100`
 
-> Probability of the biome. [[Read More|Biome Placement#wiki-biome-rarity]]
+> Probability of the biome. [[Read More|Biome Placement#biome-rarity]]
 
 `BiomeColor:0x999900`
 
-> This is the internal (hexadecimal) color for this biome to be used in FromImage mode and on the biome map. [[Read More|Biome Placement#wiki-biome-color]]
+> This is the internal (hexadecimal) color for this biome to be used in FromImage mode and on the biome map. [[Read More|Biome Placement#biome-color]]
 
 `ReplaceToBiomeName:`
 
-> Only available in custom biomes. Replaces this biome to specified after the terrain has generated. [[Read More|Biome Placement#wiki-replace-to-biome-name]]
+> Only available in custom biomes. Replaces this biome to specified after the terrain has generated. [[Read More|Biome Placement#replace-to-biome-name]]
 
 ### Isle biomes only
 
 `IsleInBiome:`
 
-> Determines in which biome this biome will spawn as island. [[Read More|Biome Placement#wiki-isle-in-biome]]
+> Determines in which biome this biome will spawn as island. [[Read More|Biome Placement#isle-in-biome]]
 
 ### Border biomes only
 
 `BiomeIsBorder:`
 
-> Determines to which biome this biome will be border. [[Read More|Biome Placement#wiki-biome-is-border]]
+> Determines to which biome this biome will be border. [[Read More|Biome Placement#biome-is-border]]
 
 `NotBorderNear:`
 
-> This setting determines next to which biome a **border biome** should not spawn. [[Read More|Biome Placement#wiki-not-border-near]]
+> This setting determines next to which biome a **border biome** should not spawn. [[Read More|Biome Placement#not-border-near]]
 
 ##<span id="terrain-generator-variables">Terrain height and volatility</span>
 *[Back to top](#top)*
 
 `BiomeHeight:0.1`
 
-> The height of the biome. 0.0 is half of map height. Doesn't work when `TerrainMode` in the [[WorldConfig]] is set to OldGenerator. [[Read More|World Height#wiki-biomeheight]]
+> The height of the biome. 0.0 is half of map height. Doesn't work when `TerrainMode` in the [[WorldConfig]] is set to OldGenerator. [[Read More|World Height#biomeheight]]
 
 `BiomeVolatility:0.3`
 
@@ -88,7 +88,7 @@
 
 `Volatility2:0.0`
 
-> Another type of noise which also works with `TerrainMode:OldGenerator`. [[Read More|World Height#wiki-volatility1]]
+> Another type of noise which also works with `TerrainMode:OldGenerator`. [[Read More|World Height#volatility1]]
 
 `VolatilityWeight1:0.5`
 
@@ -102,7 +102,7 @@
 
 `CustomHeightControl:0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0`
 
-> List of custom height factors represented by floating point numbers, each entry controls about 7 blocks height. Used to force or surpress blocks a certain altitudes. The left most 0.0 affects biome floor, the right most 0.0 affects biome ceiling. [[Read More|World Height#wiki-customheightcontrol]]
+> List of custom height factors represented by floating point numbers, each entry controls about 7 blocks height. Used to force or surpress blocks a certain altitudes. The left most 0.0 affects biome floor, the right most 0.0 affects biome ceiling. [[Read More|World Height#customheightcontrol]]
 
 ##<span id="rivers">Rivers</span>
 *[Back to top](#top)*
@@ -120,7 +120,7 @@
 
 `RiverHeight:-1.0`
 
-> Works the same as [[BiomeHeight|World Height#wiki-biomeheight]], but is used where a river is generated in this biome.
+> Works the same as [[BiomeHeight|World Height#biomeheight]], but is used where a river is generated in this biome.
 
 `RiverVolatility:0.3`
 
@@ -195,7 +195,7 @@
 
 > BlockId used as ice. Only works if UseWorldWaterLevel is set to false.
 
-##<a name="wiki-biome-visual-settings"></a>Visuals and weather
+##<span id="biome-visual-settings">Visuals and weather</span>
 *[Back to top](#top)*
 
 > Warning: most of these settings will only work for clients with the single player version of Terrain Control installed!
@@ -265,7 +265,7 @@ Well(BaseBlock[:Data],HalfSlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,Mi
 ##<a name="sapling-settings"></a>Sapling settings
 *[Back to top](#top)*
 
-> This is the place of the Sapling resource. Because it isn't a resource that affects the initial generation, it has been placed apart from other resources in the Resources queue (see above). However, the syntax of the Sapling resource is almost identical to the syntax of the [[Tree resource|Resources queue#wiki-tree]]. Only the first argument is different: instead of being the frequency it is the SaplingType. The SaplingType can be `All`, `Oak`, `Redwood`, `HugeRedwood` (grows when 2x2 redwood saplings are placed), `Birch`, `SmallJungle`, `BigJungle` (grows when 2x2 jungle saplings are placed), `Acacia`, `DarkOak` (requires 2x2 saplings), `RedMushroom` and `BrownMushroom`.
+> This is the place of the Sapling resource. Because it isn't a resource that affects the initial generation, it has been placed apart from other resources in the Resources queue (see above). However, the syntax of the Sapling resource is almost identical to the syntax of the [[Tree resource|Resources queue#tree]]. Only the first argument is different: instead of being the frequency it is the SaplingType. The SaplingType can be `All`, `Oak`, `Redwood`, `HugeRedwood` (grows when 2x2 redwood saplings are placed), `Birch`, `SmallJungle`, `BigJungle` (grows when 2x2 jungle saplings are placed), `Acacia`, `DarkOak` (requires 2x2 saplings), `RedMushroom` and `BrownMushroom`.
 
 `Sapling(SaplingType,Tree,TreeChance[,AnotherTree,AnotherTreeChance[,...]])`
 
@@ -284,8 +284,6 @@ Well(BaseBlock[:Data],HalfSlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,Mi
 
 ##<a name="structures"></a>Structures
 *[Back to top](#top)*
-
-***All structure settings are new in [[2.4.4-dev|Version history#wiki-tc-2-4-4-dev]]***
 
 > Here you can find some settings for the structures. Keep in mind that if you disable the structure in the [[WorldConfig]], the structure won't spawn, regardless of these settings.
 
