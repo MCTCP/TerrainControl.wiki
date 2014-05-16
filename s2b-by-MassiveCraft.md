@@ -22,7 +22,7 @@ If you are on Windows and checked "Associate .rb and .rbw files with this Ruby i
 ## Special behavior
 This script has some special behaviours:
 
- * Air blocks are not exported - in general you want the bo2 to to be transparent. Use the BBOB application to add in air blocks afterwards.
+ * Air blocks are not exported - in general you want the bo2 to be transparent. Use the BBOB application to add in air blocks afterwards.
  * Magenta wool is not exported - use magenta wool for cuboid min and max points. Since these will be in the WorldEdit selection it is handy if they are not exported.
- * Dark blue wool is not exported - we use this to stop vines from growing to long.
+ * Dark blue wool is not exported - we use this to stop vines from growing too long.
  * If the name of the .schematic file ends with R5 (as in Root-depth 5) a z-offset of 5 will be used. The number can of course be any number and is not limited to 5.
