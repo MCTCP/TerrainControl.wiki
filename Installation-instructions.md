@@ -1,7 +1,7 @@
-Terrain Control currently supports CraftBukkit, Spigot, MCPC+ and Forge (even singleplayer). One universal jar file is used that works on all platforms.
+Terrain Control currently supports CraftBukkit, Spigot, Cauldron and Forge (even singleplayer). One universal jar file is used that works on all platforms.
 
 * [Instructions for Forge singleplayer](#singleplayer)
-* [Instructions for CraftBukkit, Spigot and MCPC+ servers](#multiplayer)
+* [Instructions for CraftBukkit, Spigot and Cauldron servers](#multiplayer)
 * [Instructions for Forge servers](#forge-multiplayer)
 
 ##<a name="singleplayer"></a>Forge (singleplayer)
@@ -9,7 +9,7 @@ First, download and install [Forge](http://www.minecraftforge.net/forum/index.ph
 
 You can now create a new world with the world type Terrain Control. The mod only affects worlds created with this world type. If you don't edit the settings found in `.minecraft/mods/TerrainControl/worlds/YOUR_WORLD_NAME/`, the world will look like a default Minecraft world. Each time you change the settings, you must delete the `.minecraft/saves/YOUR_WORLD_NAME/region` folder to generate the world again. Changed settings won't magically affect already generated chunks! [[This tutorial|Beginners tutorial]] will teach you the first steps of customizing your world.
 
-##<a name="multiplayer"></a>CraftBukkit, Spigot and MCPC+ servers
+##<a name="multiplayer"></a>CraftBukkit, Spigot and Cauldron servers
 Simply put the jar file in the plugins folder to install, just like every other Bukkit plugin. The plugin doesn't require your players to have the singleplayer version installed, but they will get some more features if they have installed it.
 
 After you have installed it, you must still activate it for your world. If you don't have a multiworld management plugin like Multiverse, add the following to your bukkit.yml to enable Terrain Control for that world (use spaces, not tabs!):
