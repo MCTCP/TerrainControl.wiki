@@ -1,21 +1,23 @@
-<a name="top"></a>Here the biome config file is explained. Each biome has it's own config file. You can find the biome config files of a world in `/plugins/TerrainControl/worlds/_worldname_/WorldBiomes`. There's also a `GlobalBiomes` folder in `/plugins/TerrainControl/GlobalBiomes/` that allows you to share biomes across multiple worlds on the same server.
+Here the biome config file is explained. Each biome has it's own config file. You can find the biome config files of a world in `/plugins/TerrainControl/worlds/_worldname_/WorldBiomes`. There's also a `GlobalBiomes` folder in `/plugins/TerrainControl/GlobalBiomes/` that allows you to share biomes across multiple worlds on the same server.
 
 ## Jump to
 
 * [Biome inheritance](#biome-inheritance)
 * [Biome placement](#biome-placement)
-* [Terrain height and volatility](#terrain-generator-variables)
+* [Terrain height and volatility](#terrain-height-and-volatility)
 * [Rivers](#rivers)
 * [Blocks](#blocks)
 * [Water and ice](#water-and-ice)
-* [Visuals and weather](#biome-visual-settings)
+* [Visuals and weather](#visuals-and-weather)
 * [Resources queue](#resources-queue)
 * [Sapling settings](#sapling-settings)
 * [Custom objects](#custom-objects)
 * [Structures](#structures)
 * [Mob spawning](#mob-spawning)
 
-##<span id="biome-inheritance">Biome inheritance</span>
+[topp](#topp)
+
+## Biome inheritance
 *[Back to top](#top)*
 
 `BiomeExtends:`
@@ -26,7 +28,7 @@
 
 > Biome inheritance solves this problem. An example: you create one biome config with all settings of the biome. For this example, we call that biome `MyForest`. You then create another biome config called `MyForestMountains` that is completely empty. At the top of that file, you add `BiomeExtends: MyForest`. The biome `MyForestMountains` will now copy all settings from the `MyForest` biome. You can then add `BiomeVolatility: 0.5` to `MyForestMountains` to make it more hilly. All settings from `MyForest` are still in the `MyForestMountains` biome, except the `BiomeVolatility` setting, which was overridden by the `MyForestMountains` biome. If you make a change to one of the other settings in `MyForest`, `MyForestMountains` will have those changes included too.
 
-##<span id="biome-placement">Biome placement</span>
+## Biome placement
 *[Back to top](#top)*
 
 `BiomeSize:4`
@@ -61,7 +63,7 @@
 
 > This setting determines next to which biome a **border biome** should not spawn. [[Read More|Biome Placement#not-border-near]]
 
-##<span id="terrain-generator-variables">Terrain height and volatility</span>
+## Terrain height and volatility
 *[Back to top](#top)*
 
 `BiomeHeight:0.1`
@@ -104,7 +106,7 @@
 
 > List of custom height factors represented by floating point numbers, each entry controls about 7 blocks height. Used to force or surpress blocks a certain altitudes. The left most 0.0 affects biome floor, the right most 0.0 affects biome ceiling. [[Read More|World Height#customheightcontrol]]
 
-##<span id="rivers">Rivers</span>
+## Rivers
 *[Back to top](#top)*
 
 > There are two different river systems - the standard one and the improved one.
@@ -134,7 +136,7 @@
 
 > Works the same as CustomHeightControl (scroll up), but is used where a river is generated in this biome.
 
-##<span id="blocks">Blocks</span>
+## Blocks
 *[Back to top](#top)*
 
 `SurfaceBlock:2`
@@ -174,7 +176,7 @@
 
 > `(GRASS,DIRT,100,127),(GRAVEL,GLASS)` Replaces all grass with dirt from layers 100 to 127 and all gravel with glass.
 
-##<span id="water-and-ice">Water and ice</span>
+## Water and ice
 *[Back to top](#top)*
 
 `UseWorldWaterLevel:true`
@@ -195,7 +197,7 @@
 
 > BlockId used as ice. Only works if UseWorldWaterLevel is set to false.
 
-##<span id="biome-visual-settings">Visuals and weather</span>
+## Visuals and weather
 *[Back to top](#top)*
 
 > Warning: most of these settings will only work for clients with the single player version of Terrain Control installed!
@@ -235,7 +237,7 @@
 
 > Color for the oak leaves. Works just like `GrassColor` and `GrassColorIsMultiplier`. Doesn't affect birch, jungle and pine leaves.
 
-##<a name="resources-queue"></a>Resources queue
+## Resources queue
 *[Back to top](#top)*
 
 > In the resources queue you can add, modify and remove the things that populate your world (trees, ores, etc.). On [[this page|Resources queue]] each resource is explained.
@@ -262,7 +264,7 @@ Vein(Block[:Data],MinRadius,MaxRadius,Rarity,OreSize,OreFrequency,OreRarity,MinA
 Well(BaseBlock[:Data],HalfSlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,..])
 ```
 
-##<a name="sapling-settings"></a>Sapling settings
+## Sapling settings
 *[Back to top](#top)*
 
 > This is the place of the Sapling resource. Because it isn't a resource that affects the initial generation, it has been placed apart from other resources in the Resources queue (see above). However, the syntax of the Sapling resource is almost identical to the syntax of the [[Tree resource|Resources queue#tree]]. Only the first argument is different: instead of being the frequency it is the SaplingType. The SaplingType can be `All`, `Oak`, `Redwood`, `HugeRedwood` (grows when 2x2 redwood saplings are placed), `Birch`, `SmallJungle`, `BigJungle` (grows when 2x2 jungle saplings are placed), `Acacia`, `DarkOak` (requires 2x2 saplings), `RedMushroom` and `BrownMushroom`.
@@ -275,14 +277,14 @@ Well(BaseBlock[:Data],HalfSlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,Mi
 
 > Only affects birch saplings (the first `Birch`). 50% chance to spawn a normal birch tree (second `Birch`), 50% chance to spawn the BO2 `MyCustomBirch`.
 
-##<a name="custom-objects"></a>Custom objects
+## Custom objects
 *[Back to top](#top)*
 
 `BiomeObjects:`
 
 > A list of custom object names, seperated by a comma(`,`). If you use the keyword `UseBiome` as a custom object name (for example in the Tree, CustomObject or the Sapling resource), it will spawn one of these objects.
 
-##<a name="structures"></a>Structures
+## Structures
 *[Back to top](#top)*
 
 > Here you can find some settings for the structures. Keep in mind that if you disable the structure in the [[WorldConfig]], the structure won't spawn, regardless of these settings.
@@ -307,7 +309,7 @@ Well(BaseBlock[:Data],HalfSlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,Mi
 
 > The type of the rare building in this biome. Can be `desertPyramid`, `jungleTemple`, `swampHut` or `disabled`. Values are case-sensitive.
 
-##<a name="mob-spawning"></a>Mob spawning
+## Mob spawning
 *[Back to top](#top)*
 
 > Terrain Control has some basic mob spawning support built in.
