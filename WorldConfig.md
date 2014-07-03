@@ -1,20 +1,20 @@
-<span id="top"></span>The *WorldConfig.ini* is the main settings file used by the TerrainControl plugin. It controls most of the biome placement, cave and canyon distribution, structure spawning and some other settings. Settings that are biome specific can be found in the [[BiomeConfigs]]. On the following page the settings of this file will each be explained in detail.
+The *WorldConfig.ini* is the main settings file used by the TerrainControl plugin. It controls most of the biome placement, cave and canyon distribution, structure spawning and some other settings. Settings that are biome specific can be found in the [[BiomeConfigs]]. On the following page the settings of this file will each be explained in detail.
 
 ##Jump to
 
 * [Generator modes](#generator-modes)
 * [Custom biomes](#custom-biomes)
-* [Settings for BiomeMode:Normal](#biome-generator-variables)
-* [Settings for BiomeMode:FromImage](#biome-image-generator-variables)
-* [Terrain height and volatility](#terrain-generator-variables)
+* [Settings for BiomeMode:Normal](#settings-for-biomemodenormal)
+* [Settings for BiomeMode:FromImage](#settings-for-biomemodefromimage)
+* [Terrain height and volatility](#terrain-height-and-volatility)
 * [Blocks](#blocks)
 * [Structures](#structures)
 * [World visual settings](#world-visual-settings)
 * [Cave variables](#cave-variables)
 * [Canyon variables](#canyon-variables)
-* [Settings for BiomeMode:OldGenerator](#old-biome-generator-variables)
+* [Settings for BiomeMode:OldGenerator](#settings-for-biomemodeoldgenerator)
 
-##<span id="generator-modes">Generator modes</span>
+## Generator modes
 *[Back to top](#top)*
 
 `SettingsMode:WriteAll`
@@ -44,7 +44,7 @@
 > * OldGenerator - Generates biomes like in Minecraft Beta 1.7.3.
 > * Default - Means the default biome generator of vanilla Minecraft will be used.
 
-##<span id="custom-biomes">Custom biomes</span>
+## Custom biomes
 *[Back to top](#top)*
 
 `CustomBiomes:`
@@ -63,7 +63,7 @@
 
 > IDs above 255 can not be saved by Minecraft. You will need to add a [[ReplaceToBiomeName|Biome Placement#replace-to-biome-name]] setting to those biomes to make sure that they are saved to the world files using an id below 256.
 
-##<span id="biome-generator-variables">Settings for BiomeMode:Normal</span>
+## Settings for BiomeMode:Normal
 *[Back to top](#top)*
 
 > The values in this section only work when `BiomeMode` is set to Normal or `BiomeMode` is FromImage and `ImageMode` is ContinueNormal
@@ -170,7 +170,7 @@
 
 > If you set this setting to true, the technical biomes won't be used anymore in the world. This causes the rivers to look exactly like the biome they are flowing through: no more sudden changes of grass color. The height settings of the river can now be found in the biome the river is flowing through.
 
-##<span id="biome-image-generator-variables">Settings for BiomeMode:FromImage</span>
+## Settings for BiomeMode:FromImage
 *[Back to top](#top)*
 
 > The values in this section only work when `BiomeMode` is set to FromImage.
@@ -205,7 +205,7 @@
 
 > Translates the map origin. For some reason, this number needs to be multiplied with -1 when using `FillEmpty`.
 
-##<span id="terrain-generator-variables">Terrain height and volatility</span>
+## Terrain height and volatility
 *[Back to top](#top)*
 
 `WorldHeightScaleBits:7`
@@ -302,7 +302,7 @@
 ## Structures
 *[Back to top](#top)*
 
-###<span id="strongholds">Strongholds</span>
+### Strongholds
 
 > Generate-structures in the server.properties file is ignored by Terrain Control. Use these settings instead.
 
@@ -322,7 +322,7 @@
 
 > According to [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Superflat#Preset_code_format), this determines how concentrated strongholds are around the spawn (minimum is 1, default is 3). Lower number, lower concentration.
 
-###<span id="villages">Villages</span>
+### Villages
 
 `VillagesEnabled:true`
 
@@ -336,7 +336,7 @@
 
 > The minimum distance between the village centers in chunks. Minimum value is 9.
 
-###<span id="rare-buildings">Rare buildings</span>
+### Rare buildings
 
 > Rare buildings are either desert pyramids, jungle temples or swamp huts. Which type of rare building will spawn can be changed in the [[BiomeConfigs]].
 
@@ -352,7 +352,7 @@
 
 > The maximum distance between rare buildings in chunks.
 
-###<span id="other-structures">Other structures</span>
+### Other structures
 
 `MineshaftsEnabled:true`
 
@@ -362,7 +362,7 @@
 
 > Whether the Nether fortresses are enabled. Can spawn even in the overworld if this is set to true. `generate-structures` in the server.properties file is ignored.
 
-##<a name="world-visual-settings"></a>World visual settings
+## World visual settings
 *[Back to top](#top)*
 
 > Warning: values in this section will work only for clients with singleplayer version of TerrainControl
@@ -377,7 +377,7 @@
 
 > World night fog color
 
-##<a name="cave-variables"></a>Cave Variables
+## Cave Variables
 *[Back to top](#top)*
 
 > This information has been copied from Bucyruss' [[BiomeTerrainMod|Version history#wiki-btm]].
@@ -418,7 +418,7 @@
 
 > Setting this to true will turn off the randomizer for cave frequency (above). Do note that if you turn this on you will probably want to adjust the cave frequency down to avoid long load times at world creation.
 
-##<a name="canyon-variables"></a>Canyon Variables
+## Canyon Variables
 *[Back to top](#top)*
 
 > What the plugin calls "canyons" are actually ravines. You can find the settings for them here. They haven't really been investigated yet. Feel free to add more information.
@@ -435,7 +435,7 @@
 
 `canyonDepth:3.0`
 
-##<a name="old-biome-generator-variables"></a>Settings for BiomeMode:Oldgenerator
+## Settings for BiomeMode:Oldgenerator
 *[Back to top](#top)*
 
 > These settings only work when `BiomeMode` is set to OldGenerator.
