@@ -35,7 +35,7 @@ gradle
 
 There will now be a file for CraftBukkit in `platforms/bukkit/build/distributions`. If you run the command again, there will be a file for Forge too in `platforms/forge/build/distributions/`. (A file for Forge is never created the first time you compile, because of some incompatibility between two Gradle plugins, ForgeGradle and Shadow. [See here](https://github.com/Wickth/TerrainControl/blob/8806e6023cb472a0cf8261c431e3896db2fcdafa/platforms/forge/build.gradle#L35).)
 
-## Eclipse
+## Eclipse (without Gradle plugin)
 
 ### Importing
 Run the following command to create the necessary config files:
@@ -46,7 +46,7 @@ gradle setupDecompWorkspace eclipse
 
 Now you can import the projects in Eclipse using `File --> Import --> General --> Exising Projects into Workspace`. Press `Next`. In the next screen, make sure that the checkbox `Search for nested projects` is checked. Now select the project directory as the root directory and import the three projects.
 
-### Running
+### <span id="eclipse-running">Running</span>
 It is possible to run the Forge version directly from Eclipse. It requires a small amount of work to get this working. We are going the create two configurations, one for the client and one for the Forge server.
 
 Open the `Run Configurations` screen (`Run --> Run Configurations...`). Right-click on `Java Application` and select `New`. Give the configuration a name, for example `TerrainControl Client`. Use the following settings in the `Main` and `Arguments` tabs:
@@ -68,8 +68,25 @@ VM options:       -Xmx1G -Xms512M -Dfml.ignoreInvalidMinecraftCertificates=true
 When the dependencies of Terrain Control have changed (new Bukkit/Forge version), you need to close Eclipse and run the following command:
 
 ```
-gradlew cleanEclipseClasspath setupDecompWorkspace eclipse
+gradlew clean cleanEclipseClasspath setupDecompWorkspace eclipse
 ```
+
+## Eclipse (with Gradle plugin)
+
+### Importing
+The [Gradle plugin by Nodeclipse](http://www.nodeclipse.org/projects/gradle/) cannot import the dynamic dependencies added by ForgeGradle. There's a workaround: run 
+
+```gradle cleanEclipse setupDecompWorkspace```
+
+manually before importing the project, and then import the project as a Gradle project. Make sure that the `bukkit`, `forge` and `common` projects are selected. `platforms`, `TerrainControl` and `releases` can be left out.
+
+### Running
+See the [instructions for Eclipse without the Gradle plugin](#eclipse-running).
+
+### Updating
+For the Bukkit and Common parts: right-click one of the projects, click `Gradle` -> `Refresh Dependencies`.
+
+For Forge: run the `gradle clean setupDecompWorkspace` command (manually, outside Eclipse) and then refresh the dependencies as you did for the Bukkit and Common parts.
 
 ## Netbeans
 
