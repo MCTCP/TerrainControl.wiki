@@ -54,7 +54,7 @@ Open the `Run Configurations` screen (`Run --> Run Configurations...`). Right-cl
 ```
 Main class:       net.minecraft.launchwrapper.Launch
 VM options:       -Xmx1G -Xms512M -Dfml.ignoreInvalidMinecraftCertificates=true -Dorg.lwjgl.librarypath="path/to/TerrainControl/platforms/forge/build/natives"
-Program args:     --version 1.6 --tweakClass cpw.mods.fml.common.launcher.FMLTweaker --accessToken foo
+Program args:     --version 1.6 --tweakClass cpw.mods.fml.common.launcher.FMLTweaker --accessToken foo --userProperties []
 ```
 
 Now repeat these steps for the server, with the following settings:
@@ -109,7 +109,7 @@ Right-click the `TerrainControl-Forge` project and select `Properties`. Click on
 ```
 Main class:       net.minecraft.launchwrapper.Launch
 VM options:       -Xmx1G -Xms512M -Dfml.ignoreInvalidMinecraftCertificates=true -Dorg.lwjgl.librarypath="path/to/TerrainControl/platforms/forge/build/natives"
-Program args:     --version 1.6 --tweakClass cpw.mods.fml.common.launcher.FMLTweaker --accessToken foo
+Program args:     --version 1.6 --tweakClass cpw.mods.fml.common.launcher.FMLTweaker --accessToken foo --userProperties []
 ```
 
 Repeat these steps for the server, using these settings:
@@ -138,7 +138,7 @@ Let's start with the client. Click `Run --> Edit Configurations...`. In the scre
 ```
 Main class:          net.minecraft.launchwrapper.Launch
 VM options:          -Xmx1G -Xms512M -Dfml.ignoreInvalidMinecraftCertificates=true -Dorg.lwjgl.librarypath="path/to/TerrainControl/platforms/forge/build/natives"
-Program args:        --version 1.6 --tweakClass cpw.mods.fml.common.launcher.FMLTweaker --accessToken foo
+Program args:        --version 1.6 --tweakClass cpw.mods.fml.common.launcher.FMLTweaker --accessToken foo --userProperties []
 Classpath of module: platforms_forge
 ```
 
