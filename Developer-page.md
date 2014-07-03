@@ -46,7 +46,7 @@ gradle setupDecompWorkspace eclipse
 
 Now you can import the projects in Eclipse using `File --> Import --> General --> Exising Projects into Workspace`. Press `Next`. In the next screen, make sure that the checkbox `Search for nested projects` is checked. Now select the project directory as the root directory and import the three projects.
 
-### <span id="eclipse-running">Running</span>
+### Running
 It is possible to run the Forge version directly from Eclipse. It requires a small amount of work to get this working. We are going the create two configurations, one for the client and one for the Forge server.
 
 Open the `Run Configurations` screen (`Run --> Run Configurations...`). Right-click on `Java Application` and select `New`. Give the configuration a name, for example `TerrainControl Client`. Use the following settings in the `Main` and `Arguments` tabs:
@@ -81,7 +81,7 @@ The [Gradle plugin by Nodeclipse](http://www.nodeclipse.org/projects/gradle/) ca
 manually before importing the project, and then import the project as a Gradle project. Make sure that the `bukkit`, `forge` and `common` projects are selected. `platforms`, `TerrainControl` and `releases` can be left out.
 
 ### Running
-See the [instructions for Eclipse without the Gradle plugin](#eclipse-running).
+See the instructions for Eclipse without the Gradle plugin.
 
 ### Updating
 For the Bukkit and Common parts: right-click one of the projects, click `Gradle` -> `Refresh Dependencies`.
