@@ -47,6 +47,7 @@ To learn more, check out [[<b>all of Terrain Control's features</b>|Features]]!
 * [[Examples page|Examples]]
 * [[Commands and Permissions]]
 * [[Compatibility with other mods|Mod compatibility]]
+* [[Compatibility with WorldPainter|WorldPainter]]
 
 ## External tutorials
 * [General tutorial](http://kartwork.de/annocraft2165/html/tutorial.html) *by mysource*
