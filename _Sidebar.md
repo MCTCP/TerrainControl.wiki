@@ -6,7 +6,7 @@
 [[Installation instructions]]  
 [[Version history]]
 
-[Stable version (2.6.1, MC 1.7.9)](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/34-terrain-control-v2-6-1/)  
+[Stable version (2.6.3, MC 1.7.10)](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/36-terrain-control-v2-6-3/)  
 [Build server](http://build.mctcp.com/job/TerrainControl%20-%20Master%20-%20Gradle/default/)
 
 ----
