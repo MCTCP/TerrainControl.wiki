@@ -6,7 +6,7 @@ WorldPainter has a nifty feature to mark chunks as needing population. Terrain C
 
 There's one problem: Terrain Control ignores the biome data saved to the map files, it uses its own biome generator instead. This is clearly not what we want, we want Terrain Control to use our painted biomes.
 
-As of Terrain Control version **2.6.3**, a new setting has been added. The setting is invisible by default as it targets a very specific group of people; for all other people it would just be clutter. You have to add this line yourself somewhere to the `WorldConfig.ini`:
+As of Terrain Control version **2.6.3** a new setting has been added. The setting is invisible by default as it targets a very specific group of people; for all other people it would just be clutter. You have to add this line yourself somewhere to the `WorldConfig.ini`:
 
 `PopulateUsingSavedBiomes: true`
 
