@@ -7,6 +7,7 @@
 * [Biome Mod](#bm)
 
 ## Most stable build for each Minecraft version 
+- [2.6.3 for MC 1.7.10](#tc-2-6-3) 
 - [2.5.3 for MC 1.7.2](#tc-2-5-2-dev) 
 - [2.5.1-SNAPSHOT for MCPC+ 1.6.4](http://mctcp.com:8900/job/TerrainControl/52/com.khorn.terraincontrol$terraincontrol-release/)
 - [2.5.0 for MC 1.6.4](#tc-2-5-0-dev) 
@@ -25,7 +26,37 @@
 
 Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. For version 2.2 and 2.3, Khoorn was using [this thread on the forums](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/45632-terrain-control-2-4/) was being used instead. For version 2.5 [this thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/55872-terrain-control-2-5/) is used.
 
-###<span id="tc-2-6-1">2.6.1 for Minecraft 1.7.9</span>
+###<a name="tc-2-6-3"></a>2.6.3 for Minecraft 1.7.10
+
+* Forge version: fixed calling events like DecorateBiomeEvent with the wrong coordinates.
+* Forge version: fixed help text not appearing next to generator type selection button in the singleplayer world creation screen.
+* The setting `PopulationBoundsCheck` will now also ignore third party mods that are placing blocks outside the chunks being populated.
+* Forge version: fixed ArrayIndexOutOfBoundsException in biome colorizer when using a high temperature and wetness.
+* Fixed settings MinMoisture and MaxMoisture, designed for `BiomeMode: OldGenerator`, having a subtle effect other biome modes.
+* Add hidden `PopulateUsingSavedBiomes` setting to the WorldConfig for [WorldPainer interoperability](https://github.com/mctcp/terrainControl/wiki/WorldPainter).
+* Forge version: fixed duplicate call to `GameRegistry.generateWorld`.
+* Forge version: fixed OreGenEvent.Post being called on the wrong event bus.
+* Fixed crash when adding vanilla biomes to the `CustomBiomes` setting.
+* Updated ore generation to Minecraft 1.8's optimized algorithm. No changes to the terrain.
+* Updated cave generation to Minecraft 1.8's: sandstone ceilings will now appear.
+* Ravines now cut through the `StoneBlock` as specified in the BiomeConfig, instead of only cutting through stone.
+
+[Download](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/36-terrain-control-v2-6-3/)
+
+###<a name="tc-2-6-2"></a>2.6.2 for Minecraft 1.7.10
+* Rewrote a lot of code that reads and writes the config files.
+* Colors are now written to the config files in the notation  #FFFFFF  instead of  0xFFFFFF .
+* Lists in the config files now have spaces around their elements:  This: Foo, Bar  
+* Fixed BO3s being limited in height.
+* Fixed TC silently converting invalid materials in the configs to AIR instead of printing an error.
+* Biome inheritance can now inherit resources using the new `ResourceInheritance` setting.
+* Changed mob spawning settings so that the `AddDefaults` settings are no longer needed.
+* Updates the default gravel ore settings to match vanilla 1.7.
+* Fixed TC client being required on Forge servers with TC installed.
+
+[Download for Bukkit](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/35-terrain-control-v2-6-2/) *Not for Forge*
+
+###<a name="tc-2-6-1"></a>2.6.1 for Minecraft 1.7.9
 * Updated to be compatible with CraftBukkit 1.7.8 and 1.7.9.
 * Restricted population to a 2x2 chunk area. This makes sure that the terrain generates in the same way, no matter in which direction you are exploring. Set `PopulationBoundsCheck` (WorldConfig) to false to disable this.
 * Fixed `ReplacedBlocks` not working in virtual biomes.
@@ -34,7 +65,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Download](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/34-terrain-control-v2-6-1/)
 
-###<span id="tc-2-6-0">2.6.0 for Minecraft 1.7.5</span>
+###<a name="tc-2-6-0"></a>2.6.0 for Minecraft 1.7.5
 * Biome inheritance
     * If a biome has a value for `BiomeExtends`, it will copy all missing settings from the biome listed in `BiomeExtends`.
     * If you have a lot of similar biomes, you now only need to specify the settings that are actually different. If you change one setting in the parent biome, all child biomes too will have the setting aplied to them .
@@ -62,14 +93,14 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/33-terrain-control-v2-6-0/)
 
-###<span id="tc-2-5-3">2.5.3 for Minecraft 1.7.2</span>
+###<a name="tc-2-5-3"></a>2.5.3 for Minecraft 1.7.2
 * Terrain Control now works again on Minecraft Forge!
 * Mesa beaches now change their height based on the water level of the biome (instead of always being around y=64, even when the water level of the biome was changed).
 * Fixed cave and ravine generation when using `WorldHeightScaleBits:7` and `WorldHeightCapBits:7`.
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/32-terrain-control-v2-5-3/)
 
-###<span id="tc-2-5-2-dev">2.5.2 (development version) for Minecraft 1.7.2</span>
+###<a name="tc-2-5-2-dev"></a>2.5.2 (development version) for Minecraft 1.7.2
 * Added default settings for all new biomes.
 * Updated default settings for all existing biomes.
 * Updated the default settings of the cave generator to match vanilla 1.7.2.
@@ -82,7 +113,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Download for Bukkit](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/31-terrain-control-v2-5-2/)
 
-###<span id="tc-2-5-1-dev">2.5.1 (development version) for Minecraft 1.7.2</span>
+###<a name="tc-2-5-1-dev"></a>2.5.1 (development version) for Minecraft 1.7.2
 * Updated to Minecraft 1.7.2.
 * Added simple config files for all new biomes. Most of them are still unfinished. However:
   * Birch Forest and Savanna (variants of both biomes included) are finished.
@@ -95,7 +126,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Download for Bukkit](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/30-terrain-control-v2-5-1/)
 
-###<span id="tc-2-5-0">2.5.0 for Minecraft 1.6.4</span>
+###<a name="tc-2-5-0"></a>2.5.0 for Minecraft 1.6.4
 * Added `RandomRivers` to control whether rivers follow biome borders.
 * Added `SmoothRadius` to control height transitions between biomes.
 * Added `ImprovedRivers`. When this is enabled...
@@ -110,7 +141,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/28-terrain-control-v2-5/)
 
-###<span id="tc-2-4-14">2.4.14 for Minecraft 1.6.2</span>
+###<a name="tc-2-4-14"></a>2.4.14 for Minecraft 1.6.2
 * Removed the small water lakes from the desert in the default configs. This is to reflect a change made by Mojang to the vanilla generator.
 * Hay blocks and birch/spruce/jungle wooden stairs now rotate correctly in rotated BO2s and BO3s.
 * Fixed skylight calculation for BO2s and BO3s (was broken in 2.4.13).
@@ -118,13 +149,13 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/27-terrain-control-v2-4-14/)
 
-###<span id="tc-2-4-13-dev">2.4.13 (development version) for Minecraft 1.6.1</span>
+###<a name="tc-2-4-13-dev"></a>2.4.13 (development version) for Minecraft 1.6.1
 * Included Metrics, which sends some stats to mcstats.org. Find more information about it [here (thread in TC forums)](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/54743-tc-to-be-added-to-mcstats/) and [here (wiki page)](https://github.com/Wickth/TerrainControl/wiki/Metrics).
 * Updated to Minecraft 1.6.1.
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/24-terrain-control-v2-4-13/)
 
-###<span id="tc-2-4-12">2.4.12 for Minecraft 1.5.2</span>
+###<a name="tc-2-4-12"></a>2.4.12 for Minecraft 1.5.2
 * Fixed torches/redstone dust/etc. popping off in BO3s.
 * Fixed /tc spawn spawning things in blocks instead of on blocks.
 * Fixed problems in snow/ice/tall grass generation of Forge.
@@ -133,17 +164,17 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/server-mods/terrain-control/files/23-terrain-control-v2-4-12/)
 
-###<span id="tc-2-4-11">2.4.11 for Minecraft 1.5.2</span>
+###<a name="tc-2-4-11"></a>2.4.11 for Minecraft 1.5.2
 * Updated to be compatible with CraftBukkit 1.5.2.
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/server-mods/terrain-control/files/22-terrain-control-v2-4-11/)
 
-###<span id="tc-2-4-10-1-dev">2.4.10.1 (development version) for Minecraft 1.5.1</span>
+###<a name="tc-2-4-10-1-dev"></a>2.4.10.1 (development version) for Minecraft 1.5.1
 * Fixed compability with MCPC+.
 
 [Download for Bukkit](https://dl.dropboxusercontent.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.10.1dev.jar)
 
-###<span id="tc-2-4-10">2.4.10 for Minecraft 1.5.1</span>
+###<a name="tc-2-4-10"></a>2.4.10 for Minecraft 1.5.1
 * `GroundBlock` and `SurfaceBlock` now also accept block ids 128-255.
 * Added some stuff which Rutger will need for BO3Tools to save tile entities.
 * Fixed BO2 and BO3 light checks, they will now always spawn like it's day, ignoring the night.
@@ -155,14 +186,14 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/server-mods/terrain-control/files/21-terrain-control-v2-4-10/)
 
-###<span id="tc-2-4-9">2.4.9 for Minecraft 1.5.1</span>
+###<a name="tc-2-4-9"></a>2.4.9 for Minecraft 1.5.1
 * Updated to Minecraft 1.5.1.
 * Fixed BO3s not placing tile entities.
 * Fixed crash bug with NBT files that had tags in the root of the file.
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/server-mods/terrain-control/files/20-terrain-control-v2-4-9/)
 
-###<span id="tc-2-4-8">2.4.8 for Minecraft 1.5.0</span>
+###<a name="tc-2-4-8"></a>2.4.8 for Minecraft 1.5.0
 * Updated to Minecraft 1.5.
 * Fixed `Sapling(0,...` not converting to `Sapling(Oak,`.
 * Fixed crash with unnamed NBT tags in the root of the NBT file.
