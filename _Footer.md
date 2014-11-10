@@ -6,5 +6,5 @@
  Build server
 </a> |
 <strong>Wiki</strong> |
-<a href="https://github.com/MCTCP/TerrainControl/issues/">Bug tracker</a> |
-<a href="https://github.com/MCTCP/TerrainControl/">Source code</a>
+<a href="https://github.com/MCTCP/TerrainControl/issues/">Bugs</a> |
+<a href="https://github.com/MCTCP/TerrainControl/">Code</a>
