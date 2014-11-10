@@ -1,4 +1,4 @@
-<img src="http://forum.mctcp.com/uploads/default/9/2df8441865dc89f0.png" width="190" height="26">
+<img src="http://forum.mctcp.com/uploads/default/9/2df8441865dc89f0.png" width="170" height="23">
 <a href="http://dev.bukkit.org/bukkit-plugins/terrain-control/">Home</a> |
 <a href="http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/">Forum</a> |
 <a href="http://dev.bukkit.org/bukkit-plugins/terrain-control/files/">Downloads</a> |
