@@ -21,7 +21,7 @@
 
 ### External links
 [BukkitDev](http://dev.bukkit.org/bukkit-plugins/terrain-control/)  
-[Forum](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/)  
-[Source code](https://github.com/Wickth/TerrainControl)  
-[Issue tracker](https://github.com/Wickth/TerrainControl/issues)  
-[World downloads](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/43735-downloads-user-created-worlds-biomes-and-objects/)
+[Forum](http://forum.mctcp.com/)  
+[Source code](https://github.com/MCTCP/TerrainControl)  
+[Issue tracker](https://github.com/MCTCP/TerrainControl/issues)  
+[World downloads](http://forum.mctcp.com/t/resources-index/18)
