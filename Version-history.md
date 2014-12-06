@@ -1,4 +1,4 @@
-<a name="top"></a>On this page you could read how the plugin expanded over time. Starting as a single player mod for Minecraft Alpha that could only modify the biome size it grew to what is it now. The plugin has been abandoned multiple times, but always some other author took over the project (and renamed it).
+<a name="top"></a>On this page you could read how the plugin expanded over time. Starting as a single player mod for Minecraft Alpha that could only modify the biome size it grew to what is it now. The plugin has been abandoned two times, but always some other author took over the project (and renamed it). Today, Terrain Control is maintained by multiple people, who are keeping it up to date with the latest Minecraft versions.
 
 ## Jump to
 * [Terrain Control](#tc)
@@ -6,7 +6,8 @@
 * [BiomeTerrain Mod](#btm)
 * [Biome Mod](#bm)
 
-## Most stable build for each Minecraft version 
+## Most stable build for each Minecraft version
+- [2.6.4 for MC 1.8](#tc-2-6-4) 
 - [2.6.3 for MC 1.7.10](#tc-2-6-3) 
 - [2.5.3 for MC 1.7.2](#tc-2-5-2-dev) 
 - [2.5.1-SNAPSHOT for MCPC+ 1.6.4](http://mctcp.com:8900/job/TerrainControl/52/com.khorn.terraincontrol$terraincontrol-release/)
@@ -21,10 +22,21 @@
 - [2.2.4 for MC 1.3.1](#tc-2-2-4) 
 - [2.1.8 for MC 1.2.5](#tc-2-1-8)
 
-##<a name="wiki-tc"></a>Terrain Control
+##<a name="tc"></a>Terrain Control
 *[Back to top](#top)*
 
-Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added. For version 2.2 and 2.3, Khoorn was using [this thread on the forums](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/39789-new-versions/) to post development builds. For version 2.4 [this thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/45632-terrain-control-2-4/) was being used instead. For version 2.5 [this thread](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/55872-terrain-control-2-5/) is used.
+Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added.
+
+###<a name="tc-2-6-4"></a>2.6.4 for Minecraft 1.8
+
+* Updated to Spigot 1.8.
+* Added support and settings for ocean monuments.
+* Updated default settings for ores to match vanilla 1.8.
+* Mesa caves now replace red sand with red sandstone.
+* Fixed BO3s part of a structure with their 0,0,0 origin not in the center of the object not always spawning correctly.
+* The command `/tc map` is now executed on the server thread - fixes thread safety issues in the biome generator.
+
+[Download for Spigot](http://www.spigotmc.org/resources/terraincontrol.2214/download?version=7405)
 
 ###<a name="tc-2-6-3"></a>2.6.3 for Minecraft 1.7.10
 
@@ -41,7 +53,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 * Updated cave generation to Minecraft 1.8's: sandstone ceilings will now appear.
 * Ravines now cut through the `StoneBlock` as specified in the BiomeConfig, instead of only cutting through stone.
 
-[Download](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/36-terrain-control-v2-6-3/)
+[Download for Bukkit](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/36-terrain-control-v2-6-3/) | [Download for Forge](http://build.mctcp.com/job/TerrainControl%20-%20Master%20-%20Gradle/default/52/)
 
 ###<a name="tc-2-6-2"></a>2.6.2 for Minecraft 1.7.10
 * Rewrote a lot of code that reads and writes the config files.
@@ -522,7 +534,7 @@ Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain 
 
 [Download for multiplayer](http://dev.bukkit.org/server-mods/terrain-control/files/12-terrain-control-v2-1-8/)
 
-###<a name="wiki-tc-2-1-7"></a>2.1.7 for Minecraft 1.2.3
+###<a name="tc-2-1-7"></a>2.1.7 for Minecraft 1.2.3
 
 * Fix ModeTerrain OldGenerator
 * Fix NPE with wrong commands.
