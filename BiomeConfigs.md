@@ -287,25 +287,29 @@ Well(BaseBlock[:Data],HalfSlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,Mi
 ## Structures
 *[Back to top](#top)*
 
-> Here you can find some settings for the structures. Keep in mind that if you disable the structure in the [[WorldConfig]], the structure won't spawn, regardless of these settings.
+> Here you can find some settings for the vanilla structures. Keep in mind that if you disable the structure in the [[WorldConfig]], the structure won't spawn, regardless of these settings.
 
-`StronholdsEnabled:true`
+`StronholdsEnabled: true`
 
 > If you set this to false, Minecraft will try to find a good stronghold position in a nearby biome where strongholds can spawn. If that fails, it will place the stronghold anyway in this biome.
 
-`NetherFortessesEnabled:true`
+`OceanMonumentsEnabled: false`
+
+> If you set this to false, no ocean monuments will spawn in this biome. Even if only part of the monument touches this biome, the monument won't be spawned.
+
+`NetherFortessesEnabled: true`
 
 > Whether Nether fortresses can start in this biome. Because the structure is so large, large parts of it can spawn in a neighbor biome.
 
-`VillageType:disabled`
+`VillageType: disabled`
 
 > The type of the village. Set it to `disabled` to disable villages, set it to `wood` to spawn a wooden village and set it to `sandstone` to spawn a sandstone village. Values are case-sensitive.
 
-`MineshaftRarity:1`
+`MineshaftRarity: 1`
 
 > The Mineshaft rarity. 0 is no mineshafts, 1 is vanilla, 2 is like Minecraft Beta 1.8pre1 and 100 makes your biome a wooden chaos.
 
-`RareBuildingType:disabled`
+`RareBuildingType: disabled`
 
 > The type of the rare building in this biome. Can be `desertPyramid`, `jungleTemple`, `swampHut` or `disabled`. Values are case-sensitive.
 
