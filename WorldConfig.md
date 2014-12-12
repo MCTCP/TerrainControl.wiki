@@ -340,17 +340,33 @@ The *WorldConfig.ini* is the main settings file used by the TerrainControl plugi
 
 > Rare buildings are either desert pyramids, jungle temples or swamp huts. Which type of rare building will spawn can be changed in the [[BiomeConfigs]].
 
-`RareBuildingsEnabled:true`
+`RareBuildingsEnabled: true`
 
 > Whether the rare buildings are enabled. `generate-structures` in the server.properties file is ignored.
 
-`MinimumDistanceBetweenRareBuildings:`
+`MinimumDistanceBetweenRareBuildings: 9`
 
 > The minimum distance between rare buildings in chunks.
 
-`MaximumDistanceBetweenRareBuildings:`
+`MaximumDistanceBetweenRareBuildings: 32`
 
 > The maximum distance between rare buildings in chunks.
+
+### Ocean monuments
+
+`OceanMonumentsEnabled: true`
+
+> Whether ocean monuments are enabled.
+
+> A setting with the same name can also be found in the [[BiomeConfigs|BiomeConfigs#structures]]. When at least one of the two it set to false, the ocean monument won't spawn. In other words: setting this to `false` in the WorldConfig will disable ocean monuments in all biomes, regardless of the value of the setting in the biomes.
+
+`OceanMonumentGridSize: 32`
+
+> Ocean monuments are placed on the corners of a grid, with a random offset added to each corner. This setting represents the size of the grid in chunks. Setting this to 8 will give a grid with cells of 8x8 chunks.
+
+`OceanMonumentRandomOffset: 26`
+
+> Random offset from each corner of the grid defined by `OceanMonumentGridSize` in chunks, on both the x and z axis. May not be smaller than 0, and may not be larger than OceanMonumentGridSize.
 
 ### Other structures
 
