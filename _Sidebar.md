@@ -6,7 +6,7 @@
 [[Installation instructions]]  
 [[Version history]]
 
-[Stable version (2.6.3, MC 1.7.10)](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/36-terrain-control-v2-6-3/)  
+[[Stable version (2.6.4, MC 1.8)|Version history#tc-2-6-4]]  
 [Build server](http://build.mctcp.com/job/TerrainControl%20-%20Master%20-%20Gradle/default/)
 
 ----
@@ -21,6 +21,7 @@
 
 ### External links
 [BukkitDev](http://dev.bukkit.org/bukkit-plugins/terrain-control/)  
+[Spigot resource](http://www.spigotmc.org/resources/terraincontrol.2214/)  
 [Forum](http://forum.mctcp.com/)  
 [Source code](https://github.com/MCTCP/TerrainControl)  
 [Issue tracker](https://github.com/MCTCP/TerrainControl/issues)  
