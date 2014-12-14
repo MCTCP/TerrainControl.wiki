@@ -18,7 +18,6 @@
 * [BiomeHeight](#biomeheight)
 * [FractureHorizontal and FractureVertical](#fracturehorizontal-and-fracturevertical)
 * [BiomeVolatility](#biomevolatility)
-* [ExtraBiomeHeight and ExtraHeightConstrictWaist](#extrabiomeheight-and-extraconstrictwaist)
 * [MaxAverageHeight and MaxAverageDepth](#maxaverageheight-and-maxaveragedepth)
 * [Volatility1 and Volatility2](#volatility1-and-volatility2)
 * [CustomHeightControl](#customheightcontrol)
@@ -244,7 +243,7 @@ Changes with `BiomeHeight`:
 <tr><td>-3.5</td><td>10</td></tr>
 <tr><td>-3.0</td><td>24</td></tr>
 <tr><td>-2.001</td><td>60</td></tr>
-<tr><td>-2.0</td><td>-8 ?</td></tr>
+<tr><td>-2.0</td><td>-∞ ?</td></tr>
 <tr><td>-1.999</td><td>62</td></tr>
 <tr><td>-1.99</td><td>62</td></tr>
 <tr><td>-1.9</td><td>62</td></tr>
@@ -293,30 +292,6 @@ Changes with `BiomeVolatility`:
 </table>
 
 Note: `BiomeVolatility` seems to have no effect near the (0,0) coordinates for values near zero.
-
-
-##<span id="extrabiomeheight-and-extraconstrictwaist">ExtraBiomeHeight and ExtaHeightConstrictWaist</span>
-*[Back to top](#top)*
-
-
-Creates a region above the normal biome generation that has a chance for land to form. Typically creates some cliffs and arches. With proper settings can create a land shelf and floating terrain.
-
-The region 8 x `ExtraBiomeHeight` generates the same as disabling biome height `DisableBiomeHeight=true`. Think of it as generating like the nether (when `ExtraHeightConstrictWaist=0.0`):
-![](http://i.imgur.com/iWwEHV8.gif)
-
-Increasing `ExtraBiomeHeight` creates a higher region that generates terrain:
-![](http://i.imgur.com/36Ejrzg.gif)
-
-Changing `ExtraHeightConstrictWaist` changes the chances of the middle of the extra region to generate. Higher, positive values causes the middle region to generate less and creates an hour glass like appearance to walls. Make the value higher to completely remove the middle region (1.0 creates noticeable hour glass shape, 2.0 can elevate a lot of terrain):
-![](http://i.imgur.com/nsYb6nu.gif)
-
-Lower, negative values increases the chance for the middle region to generate. This can create a shelf like appearance (values less than -0.5):
-![](http://i.imgur.com/fT0C5Sm.gif)
-
-Here some changes in `ExtraHeightConstrictWaist`:
-![](http://i.imgur.com/PIVoAy3.gif)
-
-[Link to more `ExtraBiomeHeight` and `ExtraHeightConstrictWaist` images](http://imgur.com/a/6SGRP)
 
 ##<span id="maxaverageheight-and-maxaveragedepth">MaxAverageHeight and MaxAverageDepth</span>
 *[Back to top](#top)*
