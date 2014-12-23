@@ -14,9 +14,9 @@ You can give a player permission for all commands with the node `tc.cmd.*` or `t
     <td>Shows what biome you are currently in.</td>
   </tr>
   <tr>
-    <td>/tc check [foldername]</td>
+    <td>/tc check [worldname]</td>
     <td>tc.cmd.check</td>
-    <td>Creates/reads the settings files with the given name.</td>
+    <td>Checks if Terrain Control is enabled for the given world.</td>
   </tr>
   <tr>
     <td>/tc help</td>
