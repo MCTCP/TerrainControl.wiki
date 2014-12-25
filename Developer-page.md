@@ -159,7 +159,7 @@ Try to follow these guidelines. Only important if you want to send your code bac
 * Use 4 spaces, not tabs.
 * LF (\n) line endings.
 * Variable names should be in `camelCase` (so it should start with a lowercase letter, however some places still use `CamelCase`), class names in `CamelCase` and constants (things that are static final) `LIKE_THIS`. Enum elements should also be formatted like constants, expect when they are used as a setting and thus cannot be changed (like `TerrainMode` in `WorldConfig.java`).
-* No line lenght limit. Just keep your code readable.
+* No line length limit. Just keep your code readable.
 * Each enum element on a new line.
 * Imports: group all `java` imports together and all other imports together. Place the other imports above the `java` imports. Feel free to use the `*` if the import list is becoming too long.
 
