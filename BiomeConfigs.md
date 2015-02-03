@@ -289,7 +289,7 @@ Well(BaseBlock[:Data],HalfSlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,Mi
 
 > Here you can find some settings for the vanilla structures. Keep in mind that if you disable the structure in the [[WorldConfig]], the structure won't spawn, regardless of these settings.
 
-`StronholdsEnabled: true`
+`StrongholdsEnabled: true`
 
 > If you set this to false, Minecraft will try to find a good stronghold position in a nearby biome where strongholds can spawn. If that fails, it will place the stronghold anyway in this biome.
 
