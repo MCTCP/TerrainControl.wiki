@@ -89,7 +89,7 @@ The *WorldConfig.ini* is the main settings file used by the TerrainControl plugi
 
 > Max biome rarity from 1 to infinity. By default this is 100, but you can raise it for fine-grained control, or to create biomes with a chance of occurring smaller than 1/100.
 
-###<a name="biomegroups"></a> Biome groups
+### Biome groups
 > Minecraft groups similar biomes together, so that they spawn next to each other. Most biomes in the world (but not all) spawn as part of a biome group.
 
 > Syntax: `BiomeGroup(Name, Size, Rarity, BiomeName[, AnotherName[, ...]])`
