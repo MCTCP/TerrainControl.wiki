@@ -6,7 +6,7 @@
 * [BiomeTerrain Mod](#btm)
 * [Biome Mod](#bm)
 
-## Most stable build for each Minecraft version
+##<a name="recommended-builds"></a>Recommended build for each Minecraft version
 - [2.7.0 for MC 1.8.3](#tc-2-7-0) 
 - [2.6.4 for MC 1.8](#tc-2-6-4) 
 - [2.6.3 for MC 1.7.10](#tc-2-6-3) 
