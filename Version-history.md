@@ -7,6 +7,7 @@
 * [Biome Mod](#bm)
 
 ## Most stable build for each Minecraft version
+- [2.7.0 for MC 1.8.3](#tc-2-7-0) 
 - [2.6.4 for MC 1.8](#tc-2-6-4) 
 - [2.6.3 for MC 1.7.10](#tc-2-6-3) 
 - [2.5.3 for MC 1.7.2](#tc-2-5-2-dev) 
@@ -25,7 +26,23 @@
 ##<a name="tc"></a>Terrain Control
 *[Back to top](#top)*
 
-Around October 2011 Khoorn renamed the project to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added.
+Around October 2011 Khoorn renamed the old PhoenixTerrainMod to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added.
+
+###<a name="tc-2-7-0"></a>2.7.0 for Spigot 1.8.3 and Forge 1.8.0
+
+* Updated to Spigot 1.8.3. Spigot 1.8.0 is no longer supported.
+* Changed to biome generator to support grouping of biomes.
+* Old worlds are now automatically switched to the biome mode `BeforeGroups`, which simulates the old biome generator (Minecraft 1.0 - 1.6.4).
+* Biomes can now have different sizes and rarities depending on whether they are spawned as a normal biome, isle biome or border biome.
+* Updated the default settings to match Minecraft 1.8. (There are still a few small differences.)
+* Added a new resource called `SurfacePatch`, to place patches of something at the surface. The swamp biome uses this resource in the default settings.
+* The `NonSolid` keyword can now be used to check for any nonsolid block.
+* Added `ExtrudeMode` and `ExtrudeThroughBlocks` to BO3s, used to repeat the first or last layer of a BO3 until it hits the ground/ceiling.
+* Worlds called `test` will work again.
+* Custom trees (BO2 or BO3) with a 2x2 trunk are now rotated correctly, so that the trunk aligns with the four saplings.
+
+[Download for Spigot](http://www.spigotmc.org/resources/terraincontrol.2214/download?version=16997)
+[Download for Forge](https://github.com/MCTCP/TerrainControl/releases/download/v2.7.0/TerrainControl-Forge.jar)
 
 ###<a name="tc-2-6-4"></a>2.6.4 for Minecraft 1.8
 
