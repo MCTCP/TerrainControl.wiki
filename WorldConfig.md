@@ -17,7 +17,7 @@ The *WorldConfig.ini* is the main settings file used by the TerrainControl plugi
 ## Generator modes
 *[Back to top](#top)*
 
-`SettingsMode:WriteAll`
+`SettingsMode: WriteAll`
 
 > Normally, each time Terrain Control reads the config files, it also writes to them. With this setting you can change how Terrain Control writes to the config files. Possible modes:
 
@@ -25,7 +25,7 @@ The *WorldConfig.ini* is the main settings file used by the TerrainControl plugi
 > * WriteWithoutComments - Same as WriteAll, but removes all comments, both the ones of Terrain Control and your own.
 > * WriteDisable - Don't write to the comment files. Errors are not corrected, old settings are read, but they are also not corrected. Custom comments won't be removed with this mode.
 
-`TerrainMode:Normal`
+`TerrainMode: Normal`
 
 > These are different generators that can be used to generate your terrain.
 
@@ -35,12 +35,13 @@ The *WorldConfig.ini* is the main settings file used by the TerrainControl plugi
 > * NotGenerate - This setting will create empty chunks of terrain.
 > * Default - This generator creates default terrain. Except the biomes, all the mod settings are ignored.
 
-`BiomeMode:Normal`
+`BiomeMode: Normal`
 
 > Here you can define how Biomes are to be generated. The following settings are available:
 
 > * Normal - Uses all features of Terrain Control. Even with the default settings your biomes will be placed diffently than vanilla Minecraft.
 > * FromImage - Reads the biomes from an image file. See 'Biome Image Generator Variables' below for more information.
+> * BeforeGroups - Minecraft 1.0 - 1.6.4 biome generator, only supports the biome groups NormalBiomes and IceBiomes
 > * OldGenerator - Generates biomes like in Minecraft Beta 1.7.3.
 > * Default - Means the default biome generator of vanilla Minecraft will be used.
 
@@ -88,27 +89,47 @@ The *WorldConfig.ini* is the main settings file used by the TerrainControl plugi
 
 > Max biome rarity from 1 to infinity. By default this is 100, but you can raise it for fine-grained control, or to create biomes with a chance of occurring smaller than 1/100.
 
+### Biome groups
+> Minecraft groups similar biomes together, so that they spawn next to each other. Most biomes in the world (but not all) spawn as part of a biome group.
+
+> Syntax: `BiomeGroup(Name, Size, Rarity, BiomeName[, AnotherName[, ...]])`
+> `Name` - just for clarity, choose something descriptive
+> `Size` - layer to generate on, from 0 to GenerationDepth. All biomes in the group must have a BiomeSize
+>        larger than or equal to this value.
+> `Rarity` - relative spawn chances.
+> `BiomeName...` - names of the biome that spawn in the group. Case sensitive.
+
+> Note: if (and only if) you're using `BiomeMode: BeforeGroups`, only the biomes listed in the groups named `NormalBiomes`
+> and `IceBiomes` and the size and rarity of the group named `IceBiomes` will be used. Other groups are
+> ignored. The size and rarity of the `NormalBiomes` group is ignored as well, use `LandSize` and
+> `LandRarity` instead.
+
+> Default biome groups:
+
+```
+BiomeGroup(NormalBiomes, 0, 97, Forest, Roofed Forest, Extreme Hills, Plains, Birch Forest, Swampland, Flower Forest, Roofed Forest M, Extreme Hills+, Sunflower Plains, Birch Forest M, Swampland M)
+BiomeGroup(IceBiomes, 3, 90, Ice Plains, Cold Taiga, Ice Plains Spikes, Cold Taiga M)
+BiomeGroup(HotBiomes, 0, 97, Desert, Savanna, Plains, Desert M, Savanna M, Sunflower Plains)
+BiomeGroup(ColdBiomes, 0, 97, Forest, Extreme Hills, Taiga, Plains, Flower Forest, Extreme Hills+, Taiga M, Sunflower Plains)
+BiomeGroup(MesaBiomes, 1, 40, Mesa)
+BiomeGroup(JungleBiomes, 1, 40, Jungle, Jungle M)
+BiomeGroup(Mega TaigaBiomes, 1, 40, Mega Taiga, Mega Spruce Taiga)
+```
+
 ### Biome lists
+> Not all biomes spawn as part of a group. Some biomes spawn as "isles" in other biomes, or as borders on other biomes.
 
-`NormalBiomes:Desert,Forest,Extreme Hills,Swampland,Plains,Taiga,Jungle`
-
-> The biomes used in the normal biome algorithm. Biome name is case sensitive and whitespace sensitive. Don't type a space after the comma.
-
-`IceBiomes:Ice Plains`
-
-> The biomes used in the ice biome algorithm. The name is a little misleading: adding biomes to this section won't make them frozen, the `BiomeTemperature` settings in the [[BiomeConfigs]] can do that instead. Biome name is case sensitive.
-
-`IsleBiomes:MushroomIsland,Ice Mountains,DesertHills,ForestHills,TaigaHills,River,JungleHills`
+`IsleBiomes: Deep Ocean, MushroomIsland, Ice Mountains, DesertHills, ForestHills, Forest, TaigaHills, JungleHills, Cold Taiga Hills, Birch Forest Hills, Extreme Hills+, Mesa Plateau, Mesa Plateau F, Mesa Plateau M, Mesa Plateau F M, Mesa (Bryce), Mega Taiga Hills, Mega Spruce Taiga Hills`
 
 > Biomes which used as isles. Biome name is case sensitive. Inside the biome config of the biome you can decide in which biome this isle should spawn. Please note that the Hills-biomes are actually 'islands' inside a biome. [Jeb_](/jebox) has done this in Minecraft 1.1 to make the terrain generator more interesting: players were complaining that the biomes were too flat.
 
-`BorderBiomes:MushroomIslandShore,Beach,Extreme Hills Edge`
+`BorderBiomes: MushroomIslandShore, Beach, Extreme Hills Edge, Desert, Taiga`
 
 > Biomes that are used as borders. Biome name is case sensitive. In the biome config of the biome you can specify next to which biome this border should spawn. You can also set there next to which biome this border should **not** spawn.
 
-### Landmass settings (for NormalBiomes)
+### Landmass settings
 
-`LandRarity:97`
+`LandRarity: 97`
 
 > Land rarity from 100 to 1. Higher numbers give more land. Values are quite sensitive, look at the image. Set it to 100 to completely disable oceans.
 
@@ -116,33 +137,32 @@ The *WorldConfig.ini* is the main settings file used by the TerrainControl plugi
 
 > As you can see the oceans are completely gone with `LandRarity:100`.
 
-`LandSize:0`
+`LandSize: 0`
 
 > Land size from 0 to `GenerationDepth`. Making `LandSize` larger will make the size of the land smaller.
 
-`LandFuzzy:6`
+`LandFuzzy: 6`
 
 > Generates more lakes (=small ocean biomes) at the edge of the continent. As a side effect, the continent will also get a bit larger. Must be from 0 to `GenerationDepth` - `LandSize`. Map of the edge of a continent:
 
 > ![Comparing...](http://i.imgur.com/lQXiJ.png)
 
-### Ice area settings (for IceBiomes)
-
-`IceRarity:90`
-
-> Ice areas rarity from 100 to 1. This setting controls the rarity of the `IceBiomes`. It doesn't control the `NormalBiomes` that have a low temperature, like Taiga in the default settings. Comparing `IceRarity:90` with `IceRarity:97` gives this result:
-
-> ![Comparing...](http://i.imgur.com/5CFVQ.png)
-
-`IceSize:3`
-
-> Ice area size from 0 to `GenerationDepth`. Making `IceSize` smaller will make the size of the areas where the `IceBiomes` spawn larger, but rarer (it generates them on another zoom level). It doesn't control the `NormalBiomes` that have a low temperature, like Taiga in the default settings. Comparing `IceSize:3` with `IceSize:1` gives this result:
-
-> ![Comparing...](http://i.imgur.com/I5Dbm.png)
+### Ice area settings
 
 `FrozenOcean:true`
 
-> Make the oceans near an `IceBiome` frozen. By default, Taiga is added as a `NormalBiome` (not an `IceBiome`!), so oceans near taigas are not frozen, even if you set this to true.
+> Make the water of the oceans near a cold biome frozen. The exact definition of 'cold' is controlled by the next setting.
+
+`OceanFreezingTemperature: 0.15`
+
+> This is the maximum biome temperature when a biome is still considered cold. Water in oceans nearby cold biomes freezes if `FrozenOcean` is set to true.
+> Temperature reference from vanilla Minecraft: < 0.15 for snow, 0.15 - 0.95 for rain, or > 1.0 for dry
+
+`FreezeAllBiomesInColdGroup: false`
+
+> If the average of all biome temperatures in a biome group is less than "OceanFreezingTemperature", then:
+> * When this setting is true, all biomes in the group will have frozen oceans
+> * When this setting is false, only individual biomes with a temperature below "OceanFreezingTemperature" will have frozen oceans
 
 ### River settings
 
@@ -239,21 +259,21 @@ The *WorldConfig.ini* is the main settings file used by the TerrainControl plugi
 
 > ![Comparing](http://i.imgur.com/OEjLh.png)
 
-`DisableBedrock:false`
+`DisableBedrock: false`
 
 > Disable bottom of map bedrock generation.
 
-`CeilingBedrock:false`
+`CeilingBedrock: false`
 
 > Enable ceiling of map bedrock generation.
 
-`FlatBedrock:false`
+`FlatBedrock: false`
 
 > Make bottom layer of bedrock flat.
 
-`BedrockobBlock:7`
+`BedrockobBlock: BEDROCK`
 
-> Block id used as bedrock. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for possible values.
+> Block used as bedrock. See [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values) for possible values.
 
 `PopulationBoundsCheck: true`
 
