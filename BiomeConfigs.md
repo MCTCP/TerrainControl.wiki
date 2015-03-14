@@ -1,4 +1,4 @@
-Here the biome config file is explained. Each biome has it's own config file. You can find the biome config files of a world in `/plugins/TerrainControl/worlds/_worldname_/WorldBiomes`. There's also a `GlobalBiomes` folder in `/plugins/TerrainControl/GlobalBiomes/` that allows you to share biomes across multiple worlds on the same server.
+<a name="top"></a>Here the biome config file is explained. Each biome has it's own config file. You can find the biome config files of a world in `/plugins/TerrainControl/worlds/_worldname_/WorldBiomes`. There's also a `GlobalBiomes` folder in `/plugins/TerrainControl/GlobalBiomes/` that allows you to share biomes across multiple worlds on the same server.
 
 ## Jump to
 
@@ -15,8 +15,6 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 * [Structures](#structures)
 * [Mob spawning](#mob-spawning)
 
-[topp](#topp)
-
 ## Biome inheritance
 *[Back to top](#top)*
 
@@ -28,16 +26,25 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 > Biome inheritance solves this problem. An example: you create one biome config with all settings of the biome. For this example, we call that biome `MyForest`. You then create another biome config called `MyForestMountains` that is completely empty. At the top of that file, you add `BiomeExtends: MyForest`. The biome `MyForestMountains` will now copy all settings from the `MyForest` biome. You can then add `BiomeVolatility: 0.5` to `MyForestMountains` to make it more hilly. All settings from `MyForest` are still in the `MyForestMountains` biome, except the `BiomeVolatility` setting, which was overridden by the `MyForestMountains` biome. If you make a change to one of the other settings in `MyForest`, `MyForestMountains` will have those changes included too.
 
+`ResourceInheritance: true`
+
+> When set to true, all resources of the parent biome (if any) will be copied
+> to the resources queue of this biome. If a resource in the parent biome looks
+> very similar to that of a child biome (for example, two ores of the same type)
+> it won't be copied.
+
 ## Biome placement
 *[Back to top](#top)*
 
-`BiomeSize:4`
+`BiomeSize: 4`
 
-> Size of the biome. [[Read More|Biome Placement#biome-size]]
+> Size of the biome when spawned by a [[BiomeGroup|WorldConfig#biome-groups]]. [[Read More|Biome Placement#biome-size]]
+> See also `BiomeSizeWhenIsle` and `BiomeSizeWhenBorder` below.
 
 `BiomeRarity:100`
 
-> Probability of the biome. [[Read More|Biome Placement#biome-rarity]]
+> Probability of the biome when spawned by a [[BiomeGroup|WorldConfig#biome-groups]]. [[Read More|Biome Placement#biome-rarity]]
+> See also `BiomeRarityWhenIsle` below.
 
 `BiomeColor:0x999900`
 
@@ -53,6 +60,15 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 
 > Determines in which biome this biome will spawn as island. [[Read More|Biome Placement#isle-in-biome]]
 
+`BiomeSizeWhenIsle: 6`
+> Size of this biome when spawned as an ilse biome.
+> Valid values range from 0 to GenerationDepth.
+> Larger numbers give *smaller* islands. The biome must be smaller than the biome it's going
+> to spawn in, so the BiomeSizeWhenIsle number must be larger than the BiomeSize of the other biome.
+
+`BiomeRarityWhenIsle: 97`
+> Rarity of this biome when spawned as an ilse biome. Seems to have an logaritmetic scale: a rarity of 100 makes the biome spawn everywhere in the parent biome, 99 only on 50% of the biome, and so on.
+
 ### Border biomes only
 
 `BiomeIsBorder:`
@@ -62,6 +78,12 @@ Here the biome config file is explained. Each biome has it's own config file. Yo
 `NotBorderNear:`
 
 > This setting determines next to which biome a **border biome** should not spawn. [[Read More|Biome Placement#not-border-near]]
+
+BiomeSizeWhenBorder: 8
+> Size of this biome when spawned as a border biome.
+> Valid values range from 0 to GenerationDepth.
+> Larger numbers give *smaller* borders. The biome must be smaller than the biome it's going
+> to spawn in, so the BiomeSizeWhenBorder number must be larger than the BiomeSize of the other biome.
 
 ## Terrain height and volatility
 *[Back to top](#top)*
