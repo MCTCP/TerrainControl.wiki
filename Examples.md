@@ -5,6 +5,7 @@
 * [Ocean world](#ocean-world)
 * [Skylands](#skylands)
 * [Vanilla world](#vanilla)
+* [Amplified biome](#amplified)
 * [Diamond-Rich Mountains](#diamond-rich-mountains)
 
 ## Shaping Your World
@@ -48,6 +49,7 @@ Sometimes you just need to change one thing of the generator (add a BO2 for exam
 Instead, you should set `BiomeMode` to `Default` and `TerrainMode` to `Normal`. If you don't change the [[BiomeConfigs]] the terrain settings will already look almost like vanilla. Biome placement is even with the default settings different from vanilla, but because `BiomeMode` is set to `Default` the terrain generator will use the biomes of vanilla.
 
 ###<a name="amplified"></a> Amplified biome
+*[Back to top](#top)*
 
 "Amplified" is a world type available in vanilla Minecraft. In Terrain Control, you can make any biome amplified by applying the following formula:
 
