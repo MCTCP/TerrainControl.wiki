@@ -388,6 +388,15 @@ BiomeGroup(Mega TaigaBiomes, 1, 40, Mega Taiga, Mega Spruce Taiga)
 
 > Random offset from each corner of the grid defined by `OceanMonumentGridSize` in chunks, on both the x and z axis. May not be smaller than 0, and may not be larger than OceanMonumentGridSize.
 
+### Custom structures
+`MaximumCustomStructureRadius: 5`
+
+> Maximum radius of custom structures in chunks.
+
+> Using the [[CustomStructure resource|Resources-queue#customstructure]] (see biome configuration files) and BO3s, you can create your own structures. Just like Minecraft's structures, they are too big to fit in a chunk, so they must be placed in parts. The CustomStructure resource searches nearby chunks for unfinished structures. The more chunks are searched, the larger a structure can be, but the slower structure generation becomes.
+
+> The radius is of a square, so a radius of 5 allows custom structures to be up to 10x10 chunks.
+
 ### Other structures
 
 `MineshaftsEnabled:true`
