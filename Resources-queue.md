@@ -116,7 +116,7 @@ Secondly it finishes existing structures branching from other chunks. It will ig
 
 `CustomStructure` usually uses more resources than `CustomObject` or `Tree` since the objects it spawns are usually much more complex and because it has to search nearby chunks for unfinished structures.
 
-It searches in a square with a 5-chunk radius around the current chunk. This means that structures can be up to 11x11 (`(5+1+5) x (5+1+5)`) chunks large, which makes structures have a maximum size of 176x256x176 blocks.
+It searches in a square with a 5-chunk radius around the current chunk. This means that structures can be up to 11x11 (`(5+5) x (5+5)`) chunks large, which makes structures have a maximum size of 160x256x160 blocks. You can change this radius in the [[WorldConfig]] using the ` MaximumCustomStructureRadius` setting.
 
 ##<a name="tree"></a>Tree
 *[Back to top](#top)*
