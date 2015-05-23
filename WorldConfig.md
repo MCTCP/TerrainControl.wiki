@@ -261,7 +261,7 @@ BiomeGroup(Mega TaigaBiomes, 1, 40, Mega Taiga, Mega Spruce Taiga)
 
 `DisableBedrock: false`
 
-> Disable bottom of map bedrock generation.
+> Disable bottom of map bedrock generation. Doesn't affect ceiling bedrock.
 
 `CeilingBedrock: false`
 
@@ -269,7 +269,11 @@ BiomeGroup(Mega TaigaBiomes, 1, 40, Mega Taiga, Mega Spruce Taiga)
 
 `FlatBedrock: false`
 
-> Make bottom layer of bedrock flat.
+> Toggles whether bedrock is generated as a single, flat layer.
+
+> Normally, the amount of bedrock decreases gradually from layers y=0 to y=5. When set to `true`, there will be only one solid bedrock layer at y=0.
+
+> As of Terrain Control version 2.7.1, this setting also a affects the ceiling. Previously, the bedrock at the ceiling would always be flat.
 
 `BedrockobBlock: BEDROCK`
 
