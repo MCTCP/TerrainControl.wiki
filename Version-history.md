@@ -7,6 +7,7 @@
 * [Biome Mod](#bm)
 
 ##<a name="recommended-builds"></a>Recommended build for each Minecraft version
+- [2.7.1 for MC 1.8.6](#tc-2-7-1)
 - [2.7.0 for MC 1.8.3](#tc-2-7-0) 
 - [2.6.4 for MC 1.8](#tc-2-6-4) 
 - [2.6.3 for MC 1.7.10](#tc-2-6-3) 
@@ -28,6 +29,15 @@
 
 Around October 2011 Khoorn renamed the old PhoenixTerrainMod to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added.
 
+###<a name="tc-2-7-1"></a>2.7.1 for Spigot 1.8.4, 1.8.5 and 1.8.6 and Forge 1.8.0
+* Updated to be compatible with Spigot 1.8.4, 1.8.5 and 1.8.6. Spigot 1.8.3 and older are no longer supported.
+* Improved performance a bit.
+* Ceiling bedrock is no longer generated as a single, flat layer when FlatBedrock is set to false.
+* Added `MaximumCustomStructureRadius`, to increase the maximum radius a BO3 structure can have.
+
+[Download for Spigot](http://www.spigotmc.org/resources/terraincontrol.2214/download?version=27808)  
+[Download for Forge](https://github.com/MCTCP/TerrainControl/releases/download/v2.7.1/TerrainControl-Forge.jar)
+
 ###<a name="tc-2-7-0"></a>2.7.0 for Spigot 1.8.3 and Forge 1.8.0
 
 * Updated to Spigot 1.8.3. Spigot 1.8.0 is no longer supported.
@@ -41,7 +51,7 @@ Around October 2011 Khoorn renamed the old PhoenixTerrainMod to Terrain Control.
 * Worlds called `test` will work again.
 * Custom trees (BO2 or BO3) with a 2x2 trunk are now rotated correctly, so that the trunk aligns with the four saplings.
 
-[Download for Spigot](http://www.spigotmc.org/resources/terraincontrol.2214/download?version=16997)
+[Download for Spigot](http://www.spigotmc.org/resources/terraincontrol.2214/download?version=16997)  
 [Download for Forge](https://github.com/MCTCP/TerrainControl/releases/download/v2.7.0/TerrainControl-Forge.jar)
 
 ###<a name="tc-2-6-4"></a>2.6.4 for Minecraft 1.8
