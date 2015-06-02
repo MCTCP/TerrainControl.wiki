@@ -6,7 +6,7 @@
 [[Installation instructions]]  
 [[Version history]]
 
-[[Stable version (2.7.0, MC 1.8.3)|Version history#tc-2-7-0]]  
+[[Stable version (2.7.1, Spigot 1.8.6, Forge 1.8.0)|Version history#tc-2-7-1]]  
 [Build server](http://build.mctcp.com/job/TerrainControl%20-%20Master%20-%20Gradle/default/)
 
 ----
