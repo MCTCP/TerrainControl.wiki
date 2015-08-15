@@ -11,7 +11,7 @@ You can still create BO2 objects using one of the following tools:
 Alternatively, you can download hundreds of premade BO2 objects here:
 
 * [BO2 objects at MassiveCraft](http://massivecraft.com/plugins/terraincontrol)
-* [BO2 objects by mysource](http://www.kartwork.de/bukkit/)
+* [Resources index on the forums](http://forum.mctcp.com/t/resources-index/18)
 
 ##<span id="placing">Placing the BO2s in your world</span>
 Spawning BO2s works almost like [[spawning BO3s|BO3 Objects#wiki-placing-bo3s]]. However, BO2s don't have an `ExcludedBiomes` option. Instead, they have `spawnInBiome` which is basically the inversed setting. See the description of the setting below for more information.
