@@ -14,9 +14,9 @@ As of Terrain Control version **2.6.3** a new setting has been added. The settin
 
 WorldPainter has two brushes that appear to place biomes. The `Deciduous`, `Swamp` and `Pine` buttons place premade trees and paint the biome. The `Biomes` button only paints the biome, but leaves the terrain empty for Terrain Control to populate.
 
-Don't forget to mark the chunks that you want Terrain Control using the `Populate` button, otherwise they won't be populated. It may sound obvious, but it's easy to forget. If you want the whole world to be populated you can also use a setting for that in the WorldPainter export menu.
+Don't forget to mark the chunks that you want Terrain Control to populate using the `Populate` button, otherwise they won't be populated. It may sound obvious, but it's easy to forget. If you want the whole world to be populated you can also use a setting for that in the WorldPainter export menu.
 
-Make sure that things like ores aren't generated twice on survival servers (once by WorldPainter, once by Terrain Control). Either don't paint `Resources` using WorldPainter on areas that are going to be populated by Terrain Cotnrol, or remove ores from the [[resources queue]] in the BiomeConfigs.
+Make sure that things like ores aren't generated twice on survival servers (once by WorldPainter, once by Terrain Control). Either don't paint `Resources` using WorldPainter on areas that are going to be populated by Terrain Control, or remove things like ores from the [[resources queue]] in the BiomeConfigs.
 
 On the other hand, caves and ravines are not part of terrain population - they are generated much earlier in the 
 generation process so Terrain Control's populator cannot place them. You need to use the cave generator of WorldPainter if you want to have caves in your world.
