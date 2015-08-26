@@ -7,9 +7,10 @@
 * [Biome Mod](#bm)
 
 ##<a name="recommended-builds"></a>Recommended build for each Minecraft version
-- [2.7.1 for MC 1.8.6](#tc-2-7-1)
-- [2.7.0 for MC 1.8.3](#tc-2-7-0) 
-- [2.6.4 for MC 1.8](#tc-2-6-4) 
+- [2.7.2 for Spigot 1.8.8 and Forge 1.8.0](#tc-2-7-2)
+- [2.7.1 for Spigot 1.8.4 to 1.8.7](#tc-2-7-1)
+- [2.7.0 for Spigot 1.8.3](#tc-2-7-0) 
+- [2.6.4 for Spigot 1.8](#tc-2-6-4) 
 - [2.6.3 for MC 1.7.10](#tc-2-6-3) 
 - [2.5.3 for MC 1.7.2](#tc-2-5-2-dev) 
 - [2.5.1-SNAPSHOT for MCPC+ 1.6.4](http://mctcp.com:8900/job/TerrainControl/52/com.khorn.terraincontrol$terraincontrol-release/)
@@ -29,8 +30,15 @@
 
 Around October 2011 Khoorn renamed the old PhoenixTerrainMod to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added.
 
-###<a name="tc-2-7-1"></a>2.7.1 for Spigot 1.8.4, 1.8.5 and 1.8.6 and Forge 1.8.0
-* Updated to be compatible with Spigot 1.8.4, 1.8.5 and 1.8.6. Spigot 1.8.3 and older are no longer supported.
+###<a name="tc-2-7-2"></a>2.7.2 for Spigot 1.8.8 and Forge 1.8.0
+* Fixed an important bug on Forge where material names could not be written correctly to the config files.
+* Now requires a Spigot 1.8.8 build, compiled in august 2015 or later. This new Spigot build allowed us to add/fix the following things:
+* `SurfaceBlock`, `GroundBlock`, `StoneBlock`, `WaterBlock`, `IceBlock` and `BedrockobBlock` now support block data (like `STONE:5`).
+* `SurfaceAndGroundControl` is now applied during initial terrain generation, instead of just before population. This results in a speed improvement and makes the setting also work below terrain overhangs.
+* Improved performance for the Spigot version.
+
+###<a name="tc-2-7-1"></a>2.7.1 for Spigot 1.8.4 - 1.8.8 and Forge 1.8.0
+* Updated to be compatible with Spigot 1.8.4 to 1.8.8. Spigot 1.8.3 and older are no longer supported.
 * Improved performance a bit.
 * Ceiling bedrock is no longer generated as a single, flat layer when FlatBedrock is set to false.
 * Added `MaximumCustomStructureRadius`, to increase the maximum radius a BO3 structure can have.
