@@ -101,9 +101,7 @@ Generates those circles at the bottom of water lakes.
 
 Spawns all custom objects in the list. You can use the keywords [[UseBiome|BO3 Objects#wiki-keywords]] and [[UseWorld|BO3 Objects#wiki-keywords]].
 
-Note: before Terrain Control 2.3 the syntax was simply `CustomObject()`. It spawned one of the objects that was in the `BOBPlugins` folder, the predecessor of the `WorldObjects` folder. Terrain Control 2.3  will automatically replace `CustomObject()` with `CustomObject(UseWorld)`, which does exactly the same as the old `CustomObject()` did.
-
-Note<sup>2</sup>: it won't spawn the branches of the object. Use the [CustomStructure](#customstructure) resource.
+Note: it won't spawn the branches of the object. Use the [CustomStructure](#customstructure) resource.
 
 ##<a name="customstructure"></a>CustomStructure
 *[Back to top](#top)*
@@ -123,7 +121,25 @@ It searches in a square with a 5-chunk radius around the current chunk. This mea
 
 `Tree(Frequency,TreeType,TreeType_Chance[,Additional_TreeType,Additional_TreeType_Chance.....])`
 
-Generates a tree. Possible tree types are `Tree` (the standard Minecraft tree), `BigTree`, `Birch`, `TallBirch` (taller birch tree), `HugeMushroom` (not a tree, but also generated using the tree generator), `SwampTree`, `Taiga1`, `Taiga2`, `HugeTaiga1`, `HugeTaiga2`, `JungleTree` (big Jungle tree), `CocoaTree` (small Jungle tree, usually with some cocoa plants), `Acacia`, `DarkOak` and `GroundBush` (also not a tree, but generated using the tree generator).
+Generates a tree. Possible tree types are:
+
+* `Tree` The standard Minecraft tree.
+* `BigTree` Big oak tree.
+* `Birch` Normal birch tree.
+* `TallBirch` Taller birch tree.
+* `HugeMushroom` Not a tree, but also generated using the tree generator. 50% chance to be red, 50% to be brown.
+* `HugeRedMushroom` Only exists in TerrainControl 2.7.3 and newer.
+* `HugeBrownMushroom` Only exists in TerrainControl 2.7.3 and newer.
+* `SwampTree` Like oak, but with vines and can spawn in shallow water.
+* `Taiga1`
+* `Taiga2`
+* `HugeTaiga1`
+* `HugeTaiga2`
+* `JungleTree` Big Jungle tree.
+* `CocoaTree` Small Jungle tree, usually with some cocoa plants.
+* `Acacia`
+* `DarkOak`
+* `GroundBush` Not a tree, but generated using the tree generator.
 
 ![All tree types](http://i.imgur.com/LWKUc3z.png)  
 *All tree types you can use.*
@@ -137,8 +153,6 @@ Please note that a 100% chance does not guarantee a tree generates, there still 
 You can limit a tree type to certain height values by appending `(MinHeight=number;MaxHeight=number)` to the tree type. For example, `Tree(10,Forest(MinHeight=70),20,BigTree(MinHeight=80;MaxHeight=130),50,Tree,100)` will make the big trees only spawn between y=80 and y=130 and the birch trees only above y=70, while normal trees will still spawn at all altitudes. As you can see from the example, you don't need to specify both the `MinHeight` and `MaxHeight`, writing only one of the two is also valid. Please note that the `;` instead of a `,` is not a typo.
 
 See the [[BO3 objects]] page for more information about keywords like `UseWorld` and a syntax to override BO2/BO3 settings.
-
-Note: before Terrain Control 2.3 you couldn't use custom object names in the Tree resource.
 
 ##<a name="plant"></a>Plant
 *[Back to top](#top)*
