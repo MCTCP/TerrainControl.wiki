@@ -42,6 +42,7 @@ To learn more, check out [[<b>all of Terrain Control's features</b>|Features]]!
 * [[PluginConfig]]
 * [[BO2 Objects]]
 * [[BO3 Objects]]
+* [Land Fuzzy](http://forum.mctcp.com/t/explained-landfuzzy-setting/539)
 
 ## Other pages
 * [[Examples page|Examples]]
