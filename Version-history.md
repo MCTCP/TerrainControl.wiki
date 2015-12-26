@@ -37,6 +37,9 @@ Around October 2011 Khoorn renamed the old PhoenixTerrainMod to Terrain Control.
 * `SurfaceAndGroundControl` is now applied during initial terrain generation, instead of just before population. This results in a speed improvement and makes the setting also work below terrain overhangs.
 * Improved performance for the Spigot version.
 
+[Download for Spigot](https://www.spigotmc.org/resources/terraincontrol.2214/download?version=41506)  
+[Download for Forge](https://github.com/MCTCP/TerrainControl/releases/download/v2.7.2/TerrainControl-Forge.jar)
+
 ###<a name="tc-2-7-1"></a>2.7.1 for Spigot 1.8.4 - 1.8.8 and Forge 1.8.0
 * Updated to be compatible with Spigot 1.8.4 to 1.8.8. Spigot 1.8.3 and older are no longer supported.
 * Improved performance a bit.
