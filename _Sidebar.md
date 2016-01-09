@@ -20,8 +20,8 @@
 ----
 
 ### External links
-[BukkitDev](http://dev.bukkit.org/bukkit-plugins/terrain-control/)  
 [Spigot resource](http://www.spigotmc.org/resources/terraincontrol.2214/)  
+[CurseForge](http://minecraft.curseforge.com/projects/terraincontrol)  
 [Forum](http://forum.mctcp.com/)  
 [Source code](https://github.com/MCTCP/TerrainControl)  
 [Issue tracker](https://github.com/MCTCP/TerrainControl/issues)  
