@@ -147,6 +147,8 @@ BiomeGroup(Mega TaigaBiomes, 1, 40, Mega Taiga, Mega Spruce Taiga)
 
 > ![Comparing...](http://i.imgur.com/lQXiJ.png)
 
+> See also [this forum topic](http://forum.mctcp.com/t/explained-landfuzzy-setting/539) about the setting.
+
 ### Ice area settings
 
 `FrozenOcean:true`
