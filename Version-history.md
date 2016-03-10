@@ -28,7 +28,7 @@
 ##<a name="tc"></a>Terrain Control
 *[Back to top](#top)*
 
-Around October 2011 Khoorn renamed the old PhoenixTerrainMod to Terrain Control. When Terrain Control 2.0 was released around March 2012, single player support was re-added.
+TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just called "PhoenixTerrainMod", after the mod it was based on. Around October 2011 Khoorn renamed it to TerrainControl. When TerrainControl 2.0 was released around March 2012, single player support was re-added. Near the end of 2012, Rutger joined the project and halfway 2013 Timethor joined. At the end of 2013, Khoorn left the TerrainControl project.
 
 ###<a name="tc-2-7-2"></a>2.7.2 for Spigot 1.8.8 and Forge 1.8.0
 * Fixed an important bug on Forge where material names could not be written correctly to the config files.
@@ -666,7 +666,7 @@ Around October 2011 Khoorn renamed the old PhoenixTerrainMod to Terrain Control.
 ##<a name="ptm"></a> Phoenix Terrain Mod
 *[Back to top](#top)*
 
-Somewhere around Minecraft Beta 1.4, R-T-B renamed the project to Phoenix Terrain Mod (see [the forum thread](http://www.minecraftforum.net/topic/313991-phoenixterrainmod/)). I couldn't find a changelog for this versions. Because of a death in his family when Minecraft Beta 1.8 was released he did not have enough time to update it to the completely new terrain generator of 1.8. But luckily Khoorn had the already ported the project to be a Bukkit plugin (R-T-B had already created a Bukkit mod) some time ago, and he updated the Bukkit version to Beta 1.8. [Here](http://forums.bukkit.org/threads/phoenixterrainmod.28520/) is a link to the original thread of the Bukkit port and [here](http://dev.bukkit.org/server-mods/phoenix-terrain/) to the project on BukkitDev. Below is a changelog of the Bukkit plugin version.
+Somewhere around Minecraft Beta 1.4, R-T-B renamed the project to Phoenix Terrain Mod (see [the forum thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1273651-1-7-3-phoenixterrainmod-new-status-update-11-03)). I couldn't find a changelog for this versions. Because of a death in his family when Minecraft Beta 1.8 was released he did not have enough time to update it to the completely new terrain generator of 1.8. But luckily Khoorn had the already ported the project to be a Bukkit plugin (R-T-B had already created a Bukkit mod) some time ago, and he updated the Bukkit version to Beta 1.8. [Here](http://forums.bukkit.org/threads/phoenixterrainmod.28520/) is a link to the original thread of the Bukkit port and [here](http://dev.bukkit.org/bukkit-plugins/phoenix-terrain/) to the project on BukkitDev. Below is a changelog of the Bukkit plugin version.
 
 ###<a name="ptm-0-9-6"></a>0.9.6
 
@@ -758,7 +758,7 @@ without height factor.
 ##<a name="btm"></a> BiomeTerrain Mod
 *[Back to top](#top)*
 
-During Minecraft Alpha, Bucyruss developed the mod that would once become Terrain Control. After version 3 he renamed the project to BiomeTerrain Mod. Multiplayer support was added in version 10. Read the original topic [here](http://www.minecraftforum.net/topic/71565-bucyruss-biometerrainmod/). When Minecraft Beta was released, Bucyruss disappeared ([in this post he explains why](http://www.minecraftforum.net/topic/127432-v14-01-biometerrainmod-update-re-read-readme/page__st__2300#entry3777947)) and R-T-B [took over the project](http://www.minecraftforum.net/topic/127432-rtb-biometerrainmod/) ([view on Google code](http://code.google.com/p/biometerrainmod/)). Shown below is the changelog of Bucyruss' BiomeTerrainMod.
+During Minecraft Alpha, Bucyruss developed the mod that would once become Terrain Control. After version 3 he renamed the project to BiomeTerrain Mod. Multiplayer support was added in version 10. Read the original topic [here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/mods-discussion/1342631-biometerrain-mod-v11-2_3-12-5-smp-updated). When Minecraft Beta was released, Bucyruss disappeared ([in this post he explains why](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1272376-v1-4_01-biometerrainmod-update-re-read-readme?comment=2303)) and R-T-B [took over the project](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1272376-v1-4_01-biometerrainmod-update-re-read-readme) ([view on Google code](http://code.google.com/p/biometerrainmod/)). Shown below is the changelog of Bucyruss' BiomeTerrainMod.
 
 ### 11.2_3 (SSP only)
 
@@ -845,7 +845,7 @@ During Minecraft Alpha, Bucyruss developed the mod that would once become Terrai
 ##<a name="bm"></a>Biome mod
 *[Back to top](#top)*
 
-During Minecraft Alpha, Bucyruss developed the mod that would once become Terrain Control. The mod was single player only, and at first the only thing it did was controlling the biome sizes. Read the original topic [here](http://www.minecraftforum.net/topic/71565-biometerrain-mod-v112-3-125-smp-updated/). 
+During Minecraft Alpha, Bucyruss developed the mod that would once become Terrain Control. The mod was single player only, and at first the only thing it did was controlling the biome sizes. Read the original topic [here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/mods-discussion/1342631-biometerrain-mod-v11-2_3-12-5-smp-updated). 
 
 ### 3.2a
 
