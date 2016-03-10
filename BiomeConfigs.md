@@ -333,7 +333,7 @@ Well(BaseBlock[:Data],HalfSlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,Mi
 
 `RareBuildingType: disabled`
 
-> The type of the rare building in this biome. Can be `desertPyramid`, `jungleTemple`, `swampHut` or `disabled`. Values are case-sensitive.
+> The type of the rare building in this biome. Can be `desertPyramid`, `jungleTemple`, `swampHut`, `igloo` (new in TerrainControl 2.8) or `disabled`. Values are case-sensitive.
 
 ## Mob spawning
 *[Back to top](#top)*
