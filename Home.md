@@ -7,6 +7,7 @@ Terrain Control is an advanced world generator. Through various configuration fi
 * Generating biome maps from images
 * Control the size of biomes, islands and continents
 * Custom biomes
+* Custom Caves
 * Many options for caves, canyons
 * Control vanilla structures like mineshafts, strongholds and villages
 * Full control of ores, plants, dungeons, ponds and many more
