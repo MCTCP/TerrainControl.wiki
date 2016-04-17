@@ -28,7 +28,26 @@
 ##<a name="tc"></a>Terrain Control
 *[Back to top](#top)*
 
-TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just called "PhoenixTerrainMod", after the mod it was based on. Around October 2011 Khoorn renamed it to TerrainControl. When TerrainControl 2.0 was released around March 2012, single player support was re-added. Near the end of 2012, Rutger joined the project and halfway 2013 Timethor joined. At the end of 2013, Khoorn left the TerrainControl project.
+TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just called "PhoenixTerrainMod", after the mod it was based on. Around October 2011 Khoorn renamed the plugin to TerrainControl. When TerrainControl 2.0 was released around March 2012, single player support was re-added. Near the end of 2012, Rutger joined the project and halfway 2013 Timethor joined. At the end of 2013, Khoorn left the TerrainControl project.
+
+###<a name="tc-2-8-0"></a>2.8.0 for Spigot 1.9.2
+* Updated to Spigot 1.9.2
+* Fixed HugeMushroom always spawning only one kind of mushroom (which kind was decided randomly at server startup).
+* Fixed `ReplacedBlocks: (LEAVES,AIR)` being turned into `ReplacedBlocks: (LEAVES:0,AIR)`
+* Custom biomes should now be recognized by other plugins. (Use the uppercase name of the biome with spaces replaced with underscores, so `My Custom Biome` becomes `MY_CUSTOM_BIOME`.)
+* Added igloo support.
+* Added `UseTemperatureForSnowHeight` to generate more layers of snow on lower temperatures.
+* Added `BetterSnowFall` to generate snow below tree leaves.
+* Added `FullyFreezeLakes` to freeze all water blocks of lakes that are only partially exposed to air.
+* Added `CooledLavaBlock` that is generated instead of lava above ground in frozen biomes.
+* Fixed Eye of Enders not pointing towards strongholds
+* Added config file for new vanilla biome `The Void`. This biome has id 127, so you cannot use this biome id anymore for custom biomes.
+* Worlds with a lot of isle biomes are now generated faster.
+* Fixed `BiomeMode:BeforeGroups` being sent as `Unknown/Other` to MCStats.
+* Fixed ocean monuments generating water up to y=63 instead of the actual `WaterLevelMax`.
+
+[Download for Spigot](https://www.spigotmc.org/resources/terraincontrol.2214/download?version=83525)
+*The Forge version contained too many bugs at the time for a release.*
 
 ###<a name="tc-2-7-2"></a>2.7.2 for Spigot 1.8.8 and Forge 1.8.0
 * Fixed an important bug on Forge where material names could not be written correctly to the config files.
