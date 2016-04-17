@@ -7,6 +7,7 @@
 * [Biome Mod](#bm)
 
 ##<a name="recommended-builds"></a>Recommended build for each Minecraft version
+- [2.8.0 for Spigot 1.9.2](#tc-2-8-0)
 - [2.7.2 for Spigot 1.8.8 and Forge 1.8.0](#tc-2-7-2)
 - [2.7.1 for Spigot 1.8.4 to 1.8.7](#tc-2-7-1)
 - [2.7.0 for Spigot 1.8.3](#tc-2-7-0) 
