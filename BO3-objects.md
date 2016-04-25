@@ -81,7 +81,7 @@ There are several keywords available which can be used as a special object name 
 
 `SpawnHeight:highestBlock`
 
-> The spawn height of the BO3 - `randomY`, `highestBlock` or `highestSolidBlock`. Case-sensitive.
+> The spawn height of the BO3 - `atMinY`, `randomY`, `highestBlock` or `highestSolidBlock`. Case-sensitive.
 
 `MinHeight:0`
 
