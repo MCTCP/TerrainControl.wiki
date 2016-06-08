@@ -7,6 +7,7 @@
 * [Biome Mod](#bm)
 
 ##<a name="recommended-builds"></a>Recommended build for each Minecraft version
+- [2.8.1 for Spigot 1.9.4](#tc-2-8-1)
 - [2.8.0 for Spigot 1.9.2](#tc-2-8-0)
 - [2.7.2 for Spigot 1.8.8 and Forge 1.8.0](#tc-2-7-2)
 - [2.7.1 for Spigot 1.8.4 to 1.8.7](#tc-2-7-1)
@@ -30,6 +31,15 @@
 *[Back to top](#top)*
 
 TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just called "PhoenixTerrainMod", after the mod it was based on. Around October 2011 Khoorn renamed the plugin to TerrainControl. When TerrainControl 2.0 was released around March 2012, single player support was re-added. Near the end of 2012, Rutger joined the project and halfway 2013 Timethor joined. At the end of 2013, Khoorn left the TerrainControl project.
+
+###<a name="tc-2-8-1"></a>2.8.1 for Spigot 1.9.4
+* Updated to be compatible with Spigot 1.9.4 - no longer compatible with Spigot 1.9.2.
+* Added Author and Description settings to WorldConfig - contributed by @PG85 
+* Fixed a compatiblity issue with configs from TC 2.6 - contributed by @PG85 
+* Fixed an error when adding a BO2 to a BO3 structure
+* Added `SpawnHeight: atMinY` to BO3s.
+
+[Download for Spigot](https://www.spigotmc.org/resources/terraincontrol.2214/download?version=94753)
 
 ###<a name="tc-2-8-0"></a>2.8.0 for Spigot 1.9.2
 * Updated to Spigot 1.9.2
