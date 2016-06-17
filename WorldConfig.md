@@ -14,8 +14,16 @@ The *WorldConfig.ini* is the main settings file used by the TerrainControl plugi
 * [Canyon variables](#canyon-variables)
 * [Settings for BiomeMode:OldGenerator](#settings-for-biomemodeoldgenerator)
 
-## Generator modes
+## General settings
 *[Back to top](#top)*
+
+`Author: `
+
+> You can add your name here. This setting is useful when sharing the file. This name is displayed in the `/tc` commands.
+
+`Description: `
+
+> You can add a description of your world here. This is displayed in the `/tc` commands.
 
 `SettingsMode: WriteAll`
 
@@ -24,6 +32,9 @@ The *WorldConfig.ini* is the main settings file used by the TerrainControl plugi
 > * WriteAll - Autoupdate settings from old versions, order them, add comments, reset invalid settings and remove custom comments.
 > * WriteWithoutComments - Same as WriteAll, but removes all comments, both the ones of Terrain Control and your own.
 > * WriteDisable - Don't write to the comment files. Errors are not corrected, old settings are read, but they are also not corrected. Custom comments won't be removed with this mode.
+
+## Generator modes
+*[Back to top](#top)*
 
 `TerrainMode: Normal`
 
