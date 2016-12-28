@@ -11,6 +11,7 @@
 * [UnderWaterOre](#underwaterore)
 * [CustomObject](#customobject)
 * [CustomStructure](#customstructure)
+* [SurfacePatch](#surfacepatch)
 * [Tree](#tree)
 * [Plant](#plant)
 * [Grass](#grass)
@@ -21,6 +22,8 @@
 * [Vines](#vines)
 * [Vein](#vein)
 * [Well](#well)
+* [Boulder](#boulder)
+* [IceSpike](#icespike)
 
 ##<a name="example"></a>Example
 *[Back to top](#top)*
@@ -115,6 +118,13 @@ Secondly it finishes existing structures branching from other chunks. It will ig
 `CustomStructure` usually uses more resources than `CustomObject` or `Tree` since the objects it spawns are usually much more complex and because it has to search nearby chunks for unfinished structures.
 
 It searches in a square with a 5-chunk radius around the current chunk. This means that structures can be up to 11x11 (`(5+5) x (5+5)`) chunks large, which makes structures have a maximum size of 160x256x160 blocks. You can change this radius in the [[WorldConfig]] using the ` MaximumCustomStructureRadius` setting.
+
+##<a name="surfacepatch"></a>SurfacePatch
+*[Back to top](#top)*
+
+`SurfacePatch(BlockName,DecorationBlockName,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])`
+
+Generates a patchy surface variation, where surface block is replaced and potentially has decoration added in space above. Used in default Swampland configuration to generate surface water one block deep with lily pads.
 
 ##<a name="tree"></a>Tree
 *[Back to top](#top)*
@@ -244,3 +254,23 @@ Block[.Data], OreSize, OreFrequency, OreRarity, MinAltitude, MaxAltitude and Blo
 Generates a well. Used to generate the desert wells in the default settings. You can use any block for the well, not just sandstone and water, but also for example netherbrick and lava.
 
 On each place attempt the resource picks a random x, y and z position and scans down until it finds a block. If the block type is one of the `SourceBlocks` the well will be placed. This means that wells can generate underground.
+
+##<span id="boulder">Boulder</span>
+*[Back to top](#top)*
+
+`Boulder(BlockName,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,..])`
+
+Generates boulders, like ones made of mossy cobblestone in Mega Tiaga biomes.
+
+##<span id="icespike">IceSpike</span>
+*[Back to top](#top)*
+
+`IceSpike(BlockName,IceSpikeType,Frequency,Rarity,MinAltitude,MaxAltitude,Blocksource[,BlockSource2,...])`
+
+Generates spike formations. Three types of spikes are available.
+
+* `Basement` Goes from surface to underground a few layers, does not necessarily line up with other types.
+* `SmallSpike` Creates only small, egg-like spikes.
+* `HugeSpike` Creates spikes with tendency towards tallness.
+
+All three types are used in the default Ice Plains Spikes biome.
