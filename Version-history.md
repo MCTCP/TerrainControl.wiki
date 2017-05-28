@@ -7,6 +7,8 @@
 * [Biome Mod](#bm)
 
 ##<a name="recommended-builds"></a>Recommended build for each Minecraft version
+- [Build 176 for Spigot 1.11.2](http://build.mctcp.com/job/TerrainControl%20-%20Master%20-%20Gradle/176/default/)
+- [Build 164 for Spigot 1.10](http://build.mctcp.com/job/TerrainControl%20-%20Master%20-%20Gradle/164/default/)
 - [2.8.1 for Spigot 1.9.4](#tc-2-8-1)
 - [2.8.0 for Spigot 1.9.2](#tc-2-8-0)
 - [2.7.2 for Spigot 1.8.8 and Forge 1.8.0](#tc-2-7-2)
