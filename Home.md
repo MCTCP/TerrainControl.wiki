@@ -1,6 +1,6 @@
 ## Terrain Control Wiki
 
-Terrain Control is an advanced world generator. Through various configuration files it gives the user control over almost every aspect of Minecraft terrain generation, with no knowledge of Java required. It can be used on Bukkit or Forge servers and on singleplayer with Forge. Terrain Control is the successor to the old [PhoenixTerrainMod](http://www.minecraftforum.net/topic/313991-phoenixterrainmod/), which was based on the popular [BiomeTerrainMod](http://www.minecraftforum.net/topic/71565-biomemod/). Terrain Control is maintained by [Khoorn](http://dev.bukkit.org/profiles/Khoorn/) (known as [Wickth](/Wickth) on GitHub).
+Terrain Control is an advanced world generator. Through various configuration files it gives the user control over almost every aspect of Minecraft terrain generation, with no knowledge of Java required. It can be used on Spigot servers, and for Forge servers [a similar mod exists](http://openterraingenerator.com/). Terrain Control is the successor to the old [PhoenixTerrainMod](http://www.minecraftforum.net/topic/313991-phoenixterrainmod/), which was based on the popular [BiomeTerrainMod](http://www.minecraftforum.net/topic/71565-biomemod/). Terrain Control is maintained by [Rutger](/rutgerkok) and [Timethor](/Timethor).
 
 * Control horizontal and vertical noise of terrain generation
 * Control terrain height and volatility per biome
