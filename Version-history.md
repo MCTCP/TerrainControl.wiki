@@ -29,12 +29,12 @@
 - [2.2.4 for MC 1.3.1](#tc-2-2-4) 
 - [2.1.8 for MC 1.2.5](#tc-2-1-8)
 
-##<a name="tc"></a>Terrain Control
+## <a name="tc"></a>Terrain Control
 *[Back to top](#top)*
 
 TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just called "PhoenixTerrainMod", after the mod it was based on. Around October 2011 Khoorn renamed the plugin to TerrainControl. When TerrainControl 2.0 was released around March 2012, single player support was re-added. Near the end of 2012, Rutger joined the project and halfway 2013 Timethor joined. At the end of 2013, Khoorn left the TerrainControl project.
 
-###<a name="tc-2-8-1"></a>2.8.1 for Spigot 1.9.4
+### <a name="tc-2-8-1"></a>2.8.1 for Spigot 1.9.4
 * Updated to be compatible with Spigot 1.9.4 - no longer compatible with Spigot 1.9.2.
 * Added Author and Description settings to WorldConfig - contributed by @PG85 
 * Fixed a compatiblity issue with configs from TC 2.6 - contributed by @PG85 
@@ -43,7 +43,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Spigot](https://www.spigotmc.org/resources/terraincontrol.2214/download?version=94753)
 
-###<a name="tc-2-8-0"></a>2.8.0 for Spigot 1.9.2
+### <a name="tc-2-8-0"></a>2.8.0 for Spigot 1.9.2
 * Updated to Spigot 1.9.2
 * Fixed HugeMushroom always spawning only one kind of mushroom (which kind was decided randomly at server startup).
 * Fixed `ReplacedBlocks: (LEAVES,AIR)` being turned into `ReplacedBlocks: (LEAVES:0,AIR)`
@@ -62,7 +62,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 [Download for Spigot](https://www.spigotmc.org/resources/terraincontrol.2214/download?version=83525)
 *The Forge version contained too many bugs at the time for a release.*
 
-###<a name="tc-2-7-2"></a>2.7.2 for Spigot 1.8.8 and Forge 1.8.0
+### <a name="tc-2-7-2"></a>2.7.2 for Spigot 1.8.8 and Forge 1.8.0
 * Fixed an important bug on Forge where material names could not be written correctly to the config files.
 * Now requires a Spigot 1.8.8 build, compiled in august 2015 or later. This new Spigot build allowed us to add/fix the following things:
 * `SurfaceBlock`, `GroundBlock`, `StoneBlock`, `WaterBlock`, `IceBlock` and `BedrockobBlock` now support block data (like `STONE:5`).
@@ -72,7 +72,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 [Download for Spigot](https://www.spigotmc.org/resources/terraincontrol.2214/download?version=41506)  
 [Download for Forge](https://github.com/MCTCP/TerrainControl/releases/download/v2.7.2/TerrainControl-Forge.jar)
 
-###<a name="tc-2-7-1"></a>2.7.1 for Spigot 1.8.4 - 1.8.8 and Forge 1.8.0
+### <a name="tc-2-7-1"></a>2.7.1 for Spigot 1.8.4 - 1.8.8 and Forge 1.8.0
 * Updated to be compatible with Spigot 1.8.4 to 1.8.8. Spigot 1.8.3 and older are no longer supported.
 * Improved performance a bit.
 * Ceiling bedrock is no longer generated as a single, flat layer when FlatBedrock is set to false.
@@ -81,7 +81,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 [Download for Spigot](http://www.spigotmc.org/resources/terraincontrol.2214/download?version=27808)  
 [Download for Forge](https://github.com/MCTCP/TerrainControl/releases/download/v2.7.1/TerrainControl-Forge.jar)
 
-###<a name="tc-2-7-0"></a>2.7.0 for Spigot 1.8.3 and Forge 1.8.0
+### <a name="tc-2-7-0"></a>2.7.0 for Spigot 1.8.3 and Forge 1.8.0
 
 * Updated to Spigot 1.8.3. Spigot 1.8.0 is no longer supported.
 * Changed to biome generator to support grouping of biomes.
@@ -97,7 +97,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 [Download for Spigot](http://www.spigotmc.org/resources/terraincontrol.2214/download?version=16997)  
 [Download for Forge](https://github.com/MCTCP/TerrainControl/releases/download/v2.7.0/TerrainControl-Forge.jar)
 
-###<a name="tc-2-6-4"></a>2.6.4 for Minecraft 1.8
+### <a name="tc-2-6-4"></a>2.6.4 for Minecraft 1.8
 
 * Updated to Spigot 1.8.
 * Added support and settings for ocean monuments.
@@ -108,7 +108,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Spigot](http://www.spigotmc.org/resources/terraincontrol.2214/download?version=7405)
 
-###<a name="tc-2-6-3"></a>2.6.3 for Minecraft 1.7.10
+### <a name="tc-2-6-3"></a>2.6.3 for Minecraft 1.7.10
 
 * Forge version: fixed calling events like DecorateBiomeEvent with the wrong coordinates.
 * Forge version: fixed help text not appearing next to generator type selection button in the singleplayer world creation screen.
@@ -125,7 +125,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/36-terrain-control-v2-6-3/) | [Download for Forge](http://build.mctcp.com/job/TerrainControl%20-%20Master%20-%20Gradle/default/52/)
 
-###<a name="tc-2-6-2"></a>2.6.2 for Minecraft 1.7.10
+### <a name="tc-2-6-2"></a>2.6.2 for Minecraft 1.7.10
 * Rewrote a lot of code that reads and writes the config files.
 * Colors are now written to the config files in the notation  #FFFFFF  instead of  0xFFFFFF .
 * Lists in the config files now have spaces around their elements:  This: Foo, Bar  
@@ -138,7 +138,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/35-terrain-control-v2-6-2/) *Not for Forge*
 
-###<a name="tc-2-6-1"></a>2.6.1 for Minecraft 1.7.9
+### <a name="tc-2-6-1"></a>2.6.1 for Minecraft 1.7.9
 * Updated to be compatible with CraftBukkit 1.7.8 and 1.7.9.
 * Restricted population to a 2x2 chunk area. This makes sure that the terrain generates in the same way, no matter in which direction you are exploring. Set `PopulationBoundsCheck` (WorldConfig) to false to disable this.
 * Fixed `ReplacedBlocks` not working in virtual biomes.
@@ -147,7 +147,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/34-terrain-control-v2-6-1/)
 
-###<a name="tc-2-6-0"></a>2.6.0 for Minecraft 1.7.5
+### <a name="tc-2-6-0"></a>2.6.0 for Minecraft 1.7.5
 * Biome inheritance
     * If a biome has a value for `BiomeExtends`, it will copy all missing settings from the biome listed in `BiomeExtends`.
     * If you have a lot of similar biomes, you now only need to specify the settings that are actually different. If you change one setting in the parent biome, all child biomes too will have the setting aplied to them .
@@ -175,14 +175,14 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/33-terrain-control-v2-6-0/)
 
-###<a name="tc-2-5-3"></a>2.5.3 for Minecraft 1.7.2
+### <a name="tc-2-5-3"></a>2.5.3 for Minecraft 1.7.2
 * Terrain Control now works again on Minecraft Forge!
 * Mesa beaches now change their height based on the water level of the biome (instead of always being around y=64, even when the water level of the biome was changed).
 * Fixed cave and ravine generation when using `WorldHeightScaleBits:7` and `WorldHeightCapBits:7`.
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/32-terrain-control-v2-5-3/)
 
-###<a name="tc-2-5-2-dev"></a>2.5.2 (development version) for Minecraft 1.7.2
+### <a name="tc-2-5-2-dev"></a>2.5.2 (development version) for Minecraft 1.7.2
 * Added default settings for all new biomes.
 * Updated default settings for all existing biomes.
 * Updated the default settings of the cave generator to match vanilla 1.7.2.
@@ -195,7 +195,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/31-terrain-control-v2-5-2/)
 
-###<a name="tc-2-5-1-dev"></a>2.5.1 (development version) for Minecraft 1.7.2
+### <a name="tc-2-5-1-dev"></a>2.5.1 (development version) for Minecraft 1.7.2
 * Updated to Minecraft 1.7.2.
 * Added simple config files for all new biomes. Most of them are still unfinished. However:
   * Birch Forest and Savanna (variants of both biomes included) are finished.
@@ -208,7 +208,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/30-terrain-control-v2-5-1/)
 
-###<a name="tc-2-5-0"></a>2.5.0 for Minecraft 1.6.4
+### <a name="tc-2-5-0"></a>2.5.0 for Minecraft 1.6.4
 * Added `RandomRivers` to control whether rivers follow biome borders.
 * Added `SmoothRadius` to control height transitions between biomes.
 * Added `ImprovedRivers`. When this is enabled...
@@ -223,7 +223,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/28-terrain-control-v2-5/)
 
-###<a name="tc-2-4-14"></a>2.4.14 for Minecraft 1.6.2
+### <a name="tc-2-4-14"></a>2.4.14 for Minecraft 1.6.2
 * Removed the small water lakes from the desert in the default configs. This is to reflect a change made by Mojang to the vanilla generator.
 * Hay blocks and birch/spruce/jungle wooden stairs now rotate correctly in rotated BO2s and BO3s.
 * Fixed skylight calculation for BO2s and BO3s (was broken in 2.4.13).
@@ -231,13 +231,13 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/27-terrain-control-v2-4-14/)
 
-###<a name="tc-2-4-13-dev"></a>2.4.13 (development version) for Minecraft 1.6.1
+### <a name="tc-2-4-13-dev"></a>2.4.13 (development version) for Minecraft 1.6.1
 * Included Metrics, which sends some stats to mcstats.org. Find more information about it [here (thread in TC forums)](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/54743-tc-to-be-added-to-mcstats/) and [here (wiki page)](https://github.com/Wickth/TerrainControl/wiki/Metrics).
 * Updated to Minecraft 1.6.1.
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/bukkit-plugins/terrain-control/files/24-terrain-control-v2-4-13/)
 
-###<a name="tc-2-4-12"></a>2.4.12 for Minecraft 1.5.2
+### <a name="tc-2-4-12"></a>2.4.12 for Minecraft 1.5.2
 * Fixed torches/redstone dust/etc. popping off in BO3s.
 * Fixed /tc spawn spawning things in blocks instead of on blocks.
 * Fixed problems in snow/ice/tall grass generation of Forge.
@@ -246,17 +246,17 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/server-mods/terrain-control/files/23-terrain-control-v2-4-12/)
 
-###<a name="tc-2-4-11"></a>2.4.11 for Minecraft 1.5.2
+### <a name="tc-2-4-11"></a>2.4.11 for Minecraft 1.5.2
 * Updated to be compatible with CraftBukkit 1.5.2.
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/server-mods/terrain-control/files/22-terrain-control-v2-4-11/)
 
-###<a name="tc-2-4-10-1-dev"></a>2.4.10.1 (development version) for Minecraft 1.5.1
+### <a name="tc-2-4-10-1-dev"></a>2.4.10.1 (development version) for Minecraft 1.5.1
 * Fixed compability with MCPC+.
 
 [Download for Bukkit](https://dl.dropboxusercontent.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.10.1dev.jar)
 
-###<a name="tc-2-4-10"></a>2.4.10 for Minecraft 1.5.1
+### <a name="tc-2-4-10"></a>2.4.10 for Minecraft 1.5.1
 * `GroundBlock` and `SurfaceBlock` now also accept block ids 128-255.
 * Added some stuff which Rutger will need for BO3Tools to save tile entities.
 * Fixed BO2 and BO3 light checks, they will now always spawn like it's day, ignoring the night.
@@ -268,14 +268,14 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/server-mods/terrain-control/files/21-terrain-control-v2-4-10/)
 
-###<a name="tc-2-4-9"></a>2.4.9 for Minecraft 1.5.1
+### <a name="tc-2-4-9"></a>2.4.9 for Minecraft 1.5.1
 * Updated to Minecraft 1.5.1.
 * Fixed BO3s not placing tile entities.
 * Fixed crash bug with NBT files that had tags in the root of the file.
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/server-mods/terrain-control/files/20-terrain-control-v2-4-9/)
 
-###<a name="tc-2-4-8"></a>2.4.8 for Minecraft 1.5.0
+### <a name="tc-2-4-8"></a>2.4.8 for Minecraft 1.5.0
 * Updated to Minecraft 1.5.
 * Fixed `Sapling(0,...` not converting to `Sapling(Oak,`.
 * Fixed crash with unnamed NBT tags in the root of the NBT file.
@@ -283,7 +283,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/server-mods/terrain-control/files/18-terrain-control-v2-4-8/)
 
-###<a name="tc-2-4-7"></a>2.4.7 for Minecraft 1.4.7
+### <a name="tc-2-4-7"></a>2.4.7 for Minecraft 1.4.7
 #### Changes since [2.4.6-dev](#tc-2-4-6-dev)
 * Fixed a lot of BO3 rotation bugs.
 * Added desert wells.
@@ -306,7 +306,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](http://dev.bukkit.org/server-mods/terrain-control/files/17-terrain-control-v2-4-7/)
 
-###<a name="tc-2-4-6-dev"></a>2.4.6 (development version) for Minecraft 1.4.7
+### <a name="tc-2-4-6-dev"></a>2.4.6 (development version) for Minecraft 1.4.7
 * ReplacedBlocks syntax changed slightly - now using material names and it also now includes the last layer. Auto-converts.
 * Updated to Minecraft 1.4.7.
 * Fixed server sending corrupted packets resulting in a black sky on the client.
@@ -318,14 +318,14 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.6dev.jar)
 
-###<a name="tc-2-3-7"></a>2.3.7 for Minecraft 1.4.7
+### <a name="tc-2-3-7"></a>2.3.7 for Minecraft 1.4.7
 *As the version number suggests, this build is based on [2.3.6](#tc-2-3-6), and not on 2.4.5. Changes made in 2.4 aren't included.*
 
 * Updated the Bukkit version to Minecraft 1.4.7. The Forge version didn't need an update, so you should still use [2.3.6](#tc-2-3-6) on Forge.
 
 [Download for Bukkit](http://dev.bukkit.org/server-mods/terrain-control/files/16-terrain-control-v2-3-7/)
 
-###<a name="tc-2-4-5-dev"></a>2.4.5 (development version) for Minecraft 1.4.6
+### <a name="tc-2-4-5-dev"></a>2.4.5 (development version) for Minecraft 1.4.6
 
 * Changed the BO3 block syntax. ***Breaks all current BO3s.*** It's now:
   * `Block(x,y,z,id[:data][,nbtfile.nbt])`
@@ -344,7 +344,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.5dev.jar)
 
-###<a name="tc-2-4-4-dev"></a>2.4.4 (development version) for Minecraft 1.4.6
+### <a name="tc-2-4-4-dev"></a>2.4.4 (development version) for Minecraft 1.4.6
 
 * Added settings for all the stuctures.
 * Started restructuring the config files. Feedback is greatly appreciated.
@@ -360,7 +360,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.4dev.jar)
 
-###<a name="tc-2-4-3-dev"></a>2.4.3 (development version) for Minecraft 1.4.6
+### <a name="tc-2-4-3-dev"></a>2.4.3 (development version) for Minecraft 1.4.6
 *Based on [2.4.2-dev](#tc-2-4-2-dev)*
 
 * Updated to Minecraft 1.4.6.
@@ -373,7 +373,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.3dev.jar)
 
-###<a name="tc-2-3-6"></a>2.3.6 for Minecraft 1.4.6
+### <a name="tc-2-3-6"></a>2.3.6 for Minecraft 1.4.6
 *As the version number suggests, this build is based on [2.3.5](#tc-2-3-5-dev), and not on 2.4.2. Changes made in 2.4 aren't included.*
 
 * Updated to Minecraft 1.4.6.
@@ -382,7 +382,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Forge](https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20FORGE%20v.2.3.6.zip)
 
-###<a name="tc-2-4-2-dev"></a>2.4.2 (development version) for Minecraft 1.4.5
+### <a name="tc-2-4-2-dev"></a>2.4.2 (development version) for Minecraft 1.4.5
 *Based on both 2.3.5 and 2.4.1.*
 
 * BO3s can now spawn (along with metadata). See the [[BO3 Objects]] page.
@@ -392,7 +392,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](https://dl.dropbox.com/u/23288978/tcdownloads/TerrainControl%20v.2.4.2dev.jar)
 
-###<a name="tc-2-3-5-dev"></a>2.3.5 (development version) for Minecraft 1.4.5
+### <a name="tc-2-3-5-dev"></a>2.3.5 (development version) for Minecraft 1.4.5
 *As the version number suggests, this dev build is based on [2.3.4](#tc-2-3-4), and not on 2.4.1. Changes made in 2.4 aren't included.*
 
 * Updated to be compatible with CraftBukkit build 2513 and newer.
@@ -401,7 +401,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.5dev.jar)
 
-###<a name="tc-2-4-1-dev"></a>2.4.1 (development version) for Minecraft 1.4.5
+### <a name="tc-2-4-1-dev"></a>2.4.1 (development version) for Minecraft 1.4.5
 * Don't allow UseBiome in BiomeObjects
 * Let UseWorld properly check for the biome
 * Some small changes to the documentation of the BO3s
@@ -413,7 +413,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.4.1dev.jar)
 
-###<a name="tc-2-4-0-dev"></a>2.4.0 (development version) for Minecraft 1.4.5
+### <a name="tc-2-4-0-dev"></a>2.4.0 (development version) for Minecraft 1.4.5
 * Many code refactored. So new bugs are added, but those will hopefully be fixed soon. There seems to be a bug with the trees.
 * BO2s cannot spawn in groups anymore. Will be fixed soon.
 * Started with the BO3s. Create an empty file name.bo3, start Terrain Control, and notice that TC has added the default settings, along with some comment. BO3s are non-functional, as there is no block list yet.
@@ -421,7 +421,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.4.0dev.jar)
 
-###<a name="tc-2-3-4"></a>2.3.4 for Minecraft 1.4.5
+### <a name="tc-2-3-4"></a>2.3.4 for Minecraft 1.4.5
 *Identical to 2.3.4-dev. Changes since [2.2.4](#tc-2-2-4) are:*
 
 * Updated CraftBukkit version to 1.4.5.
@@ -450,14 +450,14 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Forge](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20FORGE%20v.2.3.4.zip)
 
-###<a name="tc-2-3-4-dev"></a>2.3.4 (development version) for Minecraft 1.4.5
+### <a name="tc-2-3-4-dev"></a>2.3.4 (development version) for Minecraft 1.4.5
 * All biome objects are now stored in one setting: `BiomeObjects`.
 * CustomObject(..) will now spawn custom trees in UseWorld and UseBiome.
 * Fix reeds not spawning.
 
 [Download for Bukkit and Forge](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.4dev.jar)
 
-###<a name="tc-2-3-3-dev"></a>2.3.3 (development version) for Minecraft 1.4.5
+### <a name="tc-2-3-3-dev"></a>2.3.3 (development version) for Minecraft 1.4.5
 * Custom biomes can now have ids up to 255 instead of 127.
 * Added a static TerrainControl class for plugin developers to use.
 * Ore max size is now 128 (was 32).
@@ -468,7 +468,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.3dev.jar)
 
-###<a name="tc-2-3-2-dev"></a>2.3.2 (development version) for Minecraft 1.4.5
+### <a name="tc-2-3-2-dev"></a>2.3.2 (development version) for Minecraft 1.4.5
 * Updated Bukkit version to 1.4.5 
 * Added rotations for most blocks released after 1.3. Skulls are an exception: they store their rotation in a Tile Entity instead of the normal block data. 
 * Removed the Modloader singleplayer version and added a Forge version. Forge server support is also added. 
@@ -477,7 +477,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for Bukkit and Forge](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.2dev.jar)
 
-###<a name="tc-2-3-1-dev"></a>2.3.1 (development version) for Minecraft 1.3.2 (MP also for 1.3.1)
+### <a name="tc-2-3-1-dev"></a>2.3.1 (development version) for Minecraft 1.3.2 (MP also for 1.3.1)
 **Warning: extremely experimental! Don't use this on live servers!**
 
 * Now there is two bo2 directories : GlobalObjects - store in plugin dir. and WorldObjects store in world dir.
@@ -496,7 +496,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.1dev.jar)
 
-###<a name="tc-2-3-0-dev"></a>2.3.0 (development version) for Minecraft 1.3.2 (MP also for 1.3.1)
+### <a name="tc-2-3-0-dev"></a>2.3.0 (development version) for Minecraft 1.3.2 (MP also for 1.3.1)
 **Warning: extremely experimental! Don't use this on live servers!**
 
 * BO2 files moved to a global folder: the CustomObjects folder.
@@ -512,7 +512,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.3.0dev.jar)
 
-###<a name="tc-2-2-5-dev"></a>2.2.5 (development version) for Minecraft 1.3.2 (MP also for 1.3.1)
+### <a name="tc-2-2-5-dev"></a>2.2.5 (development version) for Minecraft 1.3.2 (MP also for 1.3.1)
 
 * Update SSP version to 1.3.2 minecraft
 * Fix Reed and Abovewater resources
@@ -525,7 +525,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.5dev.jar)
 
-###<a name="tc-2-2-4"></a>2.2.4 for Minecraft 1.3.1
+### <a name="tc-2-2-4"></a>2.2.4 for Minecraft 1.3.1
 
 **Changes since [2.2.3-dev](#tc-2-2-3-dev):**
 
@@ -553,7 +553,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for multiplayer](http://dev.bukkit.org/server-mods/terrain-control/files/13-terrain-control-v2-2-4/)
 
-###<a name="tc-2-2-3-dev"></a>2.2.3 (development version) for Minecraft 1.3.1
+### <a name="tc-2-2-3-dev"></a>2.2.3 (development version) for Minecraft 1.3.1
 
 * Update to 1.3.1 minecraft.
 * Added emerald ore to defaults.
@@ -564,7 +564,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.3dev.jar)
 
-###<a name="tc-2-2-2-dev"></a>2.2.2 (development version) for Minecraft 1.2.5
+### <a name="tc-2-2-2-dev"></a>2.2.2 (development version) for Minecraft 1.2.5
 
 * Some update network protocol
 * Added new option - replace biome after all generations done. Check biome configs file.
@@ -573,7 +573,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.2dev.jar)
 
-###<a name="tc-2-2-1-dev"></a>2.2.1 (development version) for Minecraft 1.2.5
+### <a name="tc-2-2-1-dev"></a>2.2.1 (development version) for Minecraft 1.2.5
 
 * Added water levels and blocks to biome files, so now you may use different water levels for each biome.
 
@@ -581,7 +581,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v.2.2.1dev.jar)
 
-###<a name="tc-2-2-dev"></a>2.2 (development version) for Minecraft 1.2.5
+### <a name="tc-2-2-dev"></a>2.2 (development version) for Minecraft 1.2.5
 
 * Some improvements for tc map command - support coordinates ( Thanks raegenhere )
 * Map command rotation 0° is now considered north ( Thanks raegenhere )
@@ -594,7 +594,7 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for multiplayer](https://github.com/downloads/Wickth/TerrainControl/TerrainControl%20v2.2dev.jar)
 
-###<a name="tc-2-1-8"></a>2.1.8 for Minecraft 1.2.5
+### <a name="tc-2-1-8"></a>2.1.8 for Minecraft 1.2.5
 
 * Added new biome generation mode. Now you can generate biomes from png image map.
 * Fix NPE custom ores.
@@ -604,12 +604,12 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 
 [Download for multiplayer](http://dev.bukkit.org/server-mods/terrain-control/files/12-terrain-control-v2-1-8/)
 
-###<a name="tc-2-1-7"></a>2.1.7 for Minecraft 1.2.3
+### <a name="tc-2-1-7"></a>2.1.7 for Minecraft 1.2.3
 
 * Fix ModeTerrain OldGenerator
 * Fix NPE with wrong commands.
 
-###<a name="tc-2-1-6"></a>2.1.6 for Minecraft 1.2.3
+### <a name="tc-2-1-6"></a>2.1.6 for Minecraft 1.2.3
 
 * Added option for control mob spawn per biome
 * Added biome id option for custom biomes. Now you may choose what id to use
@@ -618,12 +618,12 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 * Fix bo2 not spawn in 128 height.
 * Small help improvement.
 
-###<a name="tc-2-1-5"></a>2.1.5 for Minecraft 1.2.3
+### <a name="tc-2-1-5"></a>2.1.5 for Minecraft 1.2.3
 
 * Update max biomes to 256
 * Fix ModeBiome Default.
 
-###<a name="tc-2-1-4"></a>2.1.4 for Minecraft 1.2.3
+### <a name="tc-2-1-4"></a>2.1.4 for Minecraft 1.2.3
 * Updated for 1.2.3 minecraft. ( thanks massivecraft.com ! )
 * Added permissions support for commands. ( thanks massivecraft.com ! )
 * Added new options WorldHeightBit
@@ -633,13 +633,13 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 * Added: jungle trees, ground bush and vines.
 * Fixed many bugs.
 
-###<a name="tc-2-0-6"></a>2.0.6 for Minecraft 1.1
+### <a name="tc-2-0-6"></a>2.0.6 for Minecraft 1.1
 * Added support for Height Mod in single
 * Fixed some crashes when client connect to server
 * Grass and foliage colors now works, but changing color is strange
 * RemoveSurfaceStone - now disable stone noise what appears on surface sometimes
 
-###<a name="tc-2-0-1"></a>2.0.1 for Minecraft 1.1
+### <a name="tc-2-0-1"></a>2.0.1 for Minecraft 1.1
 
 * Many code reworked. So fix old bugs and add new :/
 * Allow send biome config to clients ( only biome place settings )
@@ -647,19 +647,19 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 * TC mod for SSP
 * You can create TC worlds with SPP minecraft choosing world type in world creation options.
 
-###<a name="tc-1-2-14"></a>1.2.14 for Minecraft 1.1
+### <a name="tc-1-2-14"></a>1.2.14 for Minecraft 1.1
 
 * Fix /tc check command
 * Fix replacement block data.
 
-###<a name="tc-1-2-13"></a>1.2.13 for Minecraft 1.1
+### <a name="tc-1-2-13"></a>1.2.13 for Minecraft 1.1
 
 * Add block data for replace, like ores before ( Thanks Raws! )
 * Add BiomeRarityScale ( Thanks Raws!)
 * Fix custom biome cause IllegalArgumentException, now custom biome is ocean biome for other plugins.
 * Fix not delete sapling when custom tree grow
 
-###<a name="tc-1-2-12"></a>1.2.12 for Minecraft 1.1
+### <a name="tc-1-2-12"></a>1.2.12 for Minecraft 1.1
 
 * Rename WaterLevel to WaterLevelMax (automatically)
 * Delete CustomTreeMinTime and CustomTreeMaxTime now use only customTreeChance
@@ -667,51 +667,51 @@ TerrainControl was founded by Khoorn as a Bukkit plugin. At first, it was just c
 * New option in biome files NotBorderNear
 * Make default config looks like normal 1.1 minecraft.
 
-###<a name="tc-1-2-10"></a>1.2.10 for Minecraft 1.0.1
+### <a name="tc-1-2-10"></a>1.2.10 for Minecraft 1.0.1
 
 * New biome manager
 * Added resources from 1.0.1 minecraft
 * New command /tc map for fast biome map creation
 * Many small fixes.
 
-###<a name="tc-1-1-2"></a>1.1.2 for Minecraft Beta 1.8.1
+### <a name="tc-1-1-2"></a>1.1.2 for Minecraft Beta 1.8.1
 
 * Fix canyonMaxLength. 
 * Fix underWaterOre. 
 * Small hack for lighting
 
-###<a name="tc-1-1-1"></a>1.1.1 for Minecraft Beta 1.8.1
+### <a name="tc-1-1-1"></a>1.1.1 for Minecraft Beta 1.8.1
 
 * Fix bug with not reading settings
 
-###<a name="tc-1-1"></a>1.1 for Minecraft Beta 1.8.1
+### <a name="tc-1-1"></a>1.1 for Minecraft Beta 1.8.1
 
 * Remove some deprecated settings in world config.
 * Better documentations for world config.
 
-###<a name="tc-1-0"></a>1.0 for Minecraft Beta 1.8.1
+### <a name="tc-1-0"></a>1.0 for Minecraft Beta 1.8.1
 
 * Reworked resource system. This changes explained in biome config files.
 * Replace blocks now have height settings
 * Many small fixes.
 
-##<a name="ptm"></a> Phoenix Terrain Mod
+## <a name="ptm"></a> Phoenix Terrain Mod
 *[Back to top](#top)*
 
 Somewhere around Minecraft Beta 1.4, R-T-B renamed the project to Phoenix Terrain Mod (see [the forum thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1273651-1-7-3-phoenixterrainmod-new-status-update-11-03)). I couldn't find a changelog for this versions. Because of a death in his family when Minecraft Beta 1.8 was released he did not have enough time to update it to the completely new terrain generator of 1.8. But luckily Khoorn had the already ported the project to be a Bukkit plugin (R-T-B had already created a Bukkit mod) some time ago, and he updated the Bukkit version to Beta 1.8. [Here](http://forums.bukkit.org/threads/phoenixterrainmod.28520/) is a link to the original thread of the Bukkit port and [here](http://dev.bukkit.org/bukkit-plugins/phoenix-terrain/) to the project on BukkitDev. Below is a changelog of the Bukkit plugin version.
 
-###<a name="ptm-0-9-6"></a>0.9.6
+### <a name="ptm-0-9-6"></a>0.9.6
 
 * Fix bo2 plugins.
 * Remake /ptm check command - now this check or create config files 
 * Added custom biomes settings.
 * Sky and Hell biomes - now available too
 
-###<a name="ptm-0-9-5"></a>0.9.5
+### <a name="ptm-0-9-5"></a>0.9.5
 
 * Fix NoClass bug.
 
-###<a name="ptm-0-9-2"></a>0.9.2
+### <a name="ptm-0-9-2"></a>0.9.2
 
 * Fix for 1.8 added additional
 * Water and lava source fix. 
@@ -720,27 +720,27 @@ Somewhere around Minecraft Beta 1.4, R-T-B renamed the project to Phoenix Terrai
 * Split ObjectsEnabled settings to per object 
 * Added canyons settings.
 
-###<a name="ptm-0-8-2"></a>0.8.2
+### <a name="ptm-0-8-2"></a>0.8.2
 
 * Fix custom objects biomes.
 
-###<a name="ptm-0-8-1"></a>0.8.1
+### <a name="ptm-0-8-1"></a>0.8.1
 * fix: bo2 all biome
 * fix: bo2 half spawn
 * Added grow from sapling
 
-###<a name="ptm-0-8"></a>0.8
+### <a name="ptm-0-8"></a>0.8
 
 * Added spawn command.
 * Added DefaultSettings.ini on start
 * Added Default BOBPlugins folder on start
 * Added BOB list command for world
 
-###<a name="ptm-0-7-1"></a>0.7.1
+### <a name="ptm-0-7-1"></a>0.7.1
 
 * Fix custom objects biomes.
 
-###<a name="ptm-0-7"></a>0.7
+### <a name="ptm-0-7"></a>0.7
 
 * Fix dungeon settings.
 * Add check command.
@@ -750,44 +750,44 @@ Somewhere around Minecraft Beta 1.4, R-T-B renamed the project to Phoenix Terrai
 without height factor.
 * Add CustomHeightControl - list of custom height factor, 17 double entries, each entire control of 7 blocks height from down. Positive entry - better chance of spawn blocks, negative - smaller.
 
-###<a name="ptm-0-6-7"></a>0.6.7
+### <a name="ptm-0-6-7"></a>0.6.7
 
 * Forgot to add copying from old folders to new, sorry.
 
-###<a name="ptm-0-6-6"></a>0.6.6
+### <a name="ptm-0-6-6"></a>0.6.6
 
 * Add reload and biome commands.
 
-###<a name="ptm-0-6-5"></a>0.6.5
+### <a name="ptm-0-6-5"></a>0.6.5
 
 * Better replacement, some fix with plugin init.
 
-###<a name="ptm-0-6-4"></a>0.6.4
+### <a name="ptm-0-6-4"></a>0.6.4
 
 * Fix underground lakes.
 
-###<a name="ptm-0-6-3"></a>0.6.3
+### <a name="ptm-0-6-3"></a>0.6.3
 
 * Remove oldgen.
 
-###<a name="ptm-0-6-2"></a>0.6.2
+### <a name="ptm-0-6-2"></a>0.6.2
 
 * Fix flowing bug.
 
-###<a name="ptm-0-6-1"></a>0.6.1
+### <a name="ptm-0-6-1"></a>0.6.1
 
 * Fix replacement.
 
-###<a name="ptm-0-6"></a>0.6
+### <a name="ptm-0-6"></a>0.6
 
 * Some code clean up.
 * Fix regen and may be wrong generation after restart.
 
-###<a name="ptm-0-5"></a>0.5
+### <a name="ptm-0-5"></a>0.5
 
 * Convert older bukkit version to be a plugin.
 
-##<a name="btm"></a> BiomeTerrain Mod
+## <a name="btm"></a> BiomeTerrain Mod
 *[Back to top](#top)*
 
 During Minecraft Alpha, Bucyruss developed the mod that would once become Terrain Control. After version 3 he renamed the project to BiomeTerrain Mod. Multiplayer support was added in version 10. Read the original topic [here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/mods-discussion/1342631-biometerrain-mod-v11-2_3-12-5-smp-updated). When Minecraft Beta was released, Bucyruss disappeared ([in this post he explains why](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1272376-v1-4_01-biometerrainmod-update-re-read-readme?comment=2303)) and R-T-B [took over the project](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1272376-v1-4_01-biometerrainmod-update-re-read-readme) ([view on Google code](http://code.google.com/p/biometerrainmod/)). Shown below is the changelog of Bucyruss' BiomeTerrainMod.
@@ -874,7 +874,7 @@ During Minecraft Alpha, Bucyruss developed the mod that would once become Terrai
 
 * Added water level, average max height/depth, volatility parameters, tree densities, waterless deserts (thanks Wickity), and desert dirt
 
-##<a name="bm"></a>Biome mod
+## <a name="bm"></a>Biome mod
 *[Back to top](#top)*
 
 During Minecraft Alpha, Bucyruss developed the mod that would once become Terrain Control. The mod was single player only, and at first the only thing it did was controlling the biome sizes. Read the original topic [here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/mods-discussion/1342631-biometerrain-mod-v11-2_3-12-5-smp-updated). 
