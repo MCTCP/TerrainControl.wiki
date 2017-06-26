@@ -1,6 +1,6 @@
 <a name="wiki-top"></a>In each [[BiomeConfig|BiomeConfigs]] you will find the resources queue. Here most of the things that populate your biomes can be added, removed or modified.
 
-##Jump to
+## Jump to
 
 * [Example](#example)
 * [Arguments](#arguments)
@@ -25,7 +25,7 @@
 * [Boulder](#boulder)
 * [IceSpike](#icespike)
 
-##<a name="example"></a>Example
+## <a name="example"></a>Example
 *[Back to top](#top)*
 
 Here is an example resource queue of the Jungle biome:
@@ -55,33 +55,33 @@ Here is an example resource queue of the Jungle biome:
     Liquid(WATER,20,100,8,128,STONE)
     Liquid(LAVA,10,100,8,128,STONE)
 
-##<a name="arguments"></a>Arguments
+## <a name="arguments"></a>Arguments
 *[Back to top](#top)*
 
 Most resources share the same arguments. `Block` is the block name or id to be generated. `BlockData` is the block data of `Block`. For block ids and block data, see [the Minecraft Wiki](http://www.minecraftwiki.net/wiki/Data_values). `Frequency` is how many times Terrain Control tries to place that resource per chunk. `Rarity` is how much chance each attempt has. If the `Rarity` doesn't prevent Terrain Control from spawning the resource the terrain may still keep it from spawning. `MinAltitude` and `MaxAltitude` are the minimum and maximum y-coordinate where the resource should generate. However, resource placement doesn't include the top layer. `BlockSource` is the block which the resource needs to generate on or in. For example, ores are generated inside stone, and tall grass is generated on top of grass or dirt.
 
-##<a name="smalllake"></a>SmallLake
+## <a name="smalllake"></a>SmallLake
 *[Back to top](#top)*
 
 `SmallLake(Block[.BlockData],Frequency,Rarity,MinAltitude,MaxAltitude)`
 
 Generates a small lake like [this](http://www.minecraftwiki.net/wiki/Generated_Structures#Lakes) on the surface.
 
-##<a name="undergroundlake"></a>UnderGroundLake
+## <a name="undergroundlake"></a>UnderGroundLake
 *[Back to top](#top)*
 
 `UnderGroundLake(MinSize,MaxSize,Frequency,Rarity,MinAltitude,MaxAltitude)`
 
 Generates a small underground lake.
 
-##<a name="dungeon"></a>Dungeon
+## <a name="dungeon"></a>Dungeon
 *[Back to top](#top)*
 
 `Dungeon(Frequency,Rarity,MinAltitude,MaxAltitude)`
 
 Generates a small dungeon with a spawner and some loot.
 
-##<a name="ore"></a>Ore
+## <a name="ore"></a>Ore
 *[Back to top](#top)*
 
 `Ore(Block[.BlockData],Size,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])`
@@ -90,14 +90,14 @@ Generates a small ore vein. Note: underground dirt and gravel patches are also g
 
 If you are looking for larger areas where there will be more ores of a certain kind, use the `Vein` resource.
 
-##<a name="underwaterore"></a>UnderWaterOre
+## <a name="underwaterore"></a>UnderWaterOre
 *[Back to top](#top)*
 
 `UnderWaterOre(Block,Size,Frequency,Rarity,BlockSource[,BlockSource2,BlockSource3.....])`
 
 Generates those circles at the bottom of water lakes.
 
-##<a name="customobject"></a>CustomObject
+## <a name="customobject"></a>CustomObject
 *[Back to top](#top)*
 
 `CustomObject(Object[,AnotherObject,...])`
@@ -106,7 +106,7 @@ Spawns all custom objects in the list. You can use the keywords [[UseBiome|BO3 O
 
 Note: it won't spawn the branches of the object. Use the [CustomStructure](#customstructure) resource.
 
-##<a name="customstructure"></a>CustomStructure
+## <a name="customstructure"></a>CustomStructure
 *[Back to top](#top)*
 
 `CustomStructure([Object,Chance[,AnotherObject,Chance[,...]]])`
@@ -119,14 +119,14 @@ Secondly it finishes existing structures branching from other chunks. It will ig
 
 It searches in a square with a 5-chunk radius around the current chunk. This means that structures can be up to 11x11 (`(5+5) x (5+5)`) chunks large, which makes structures have a maximum size of 160x256x160 blocks. You can change this radius in the [[WorldConfig]] using the ` MaximumCustomStructureRadius` setting.
 
-##<a name="surfacepatch"></a>SurfacePatch
+## <a name="surfacepatch"></a>SurfacePatch
 *[Back to top](#top)*
 
 `SurfacePatch(BlockName,DecorationBlockName,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])`
 
 Generates a patchy surface variation, where surface block is replaced and potentially has decoration added in space above. Used in default Swampland configuration to generate surface water one block deep with lily pads.
 
-##<a name="tree"></a>Tree
+## <a name="tree"></a>Tree
 *[Back to top](#top)*
 
 `Tree(Frequency,TreeType,TreeType_Chance[,Additional_TreeType,Additional_TreeType_Chance.....])`
@@ -164,7 +164,7 @@ You can limit a tree type to certain height values by appending `(MinHeight=numb
 
 See the [[BO3 objects]] page for more information about keywords like `UseWorld` and a syntax to override BO2/BO3 settings.
 
-##<a name="plant"></a>Plant
+## <a name="plant"></a>Plant
 *[Back to top](#top)*
 
 `Plant(PlantName,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])`
@@ -179,7 +179,7 @@ It picks a completely random position in the chunk between MinAltitude (inclusiv
 
 <!-- Source: see line 15 and 18 of https://github.com/Wickth/TerrainControl/blob/4cf2ce7859abde08504ff0f7e94991bfcd184f29/common/src/com/khorn/terraincontrol/generator/resourcegens/PlantGen.java -->
 
-##<a name="grass"></a>Grass
+## <a name="grass"></a>Grass
 *[Back to top](#top)*
 
 `Grass(PlantName,(unused),Frequency,Rarity,BlockSource[,BlockSource2,BlockSource3.....])`
@@ -196,42 +196,42 @@ Keep in mind that, for historical reasons, the BlockData is a separate argument,
 
 <!-- Source: see line 20 and 24 of https://github.com/Wickth/TerrainControl/blob/4cf2ce7859abde08504ff0f7e94991bfcd184f29/common/src/com/khorn/terraincontrol/generator/resourcegens/GrassGen.java -->
 
-##<a name="reed"></a>Reed
+## <a name="reed"></a>Reed
 *[Back to top](#top)*
 
 `Reed(Block,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])`
 
 Generates a stack of blocks (usually reeds) next to the water, 1-3 blocks high. Didn't work in Terrain Control 2.2-2.3.3.
 
-##<a name="cactus"></a>Cactus
+## <a name="cactus"></a>Cactus
 *[Back to top](#top)*
 
 `Cactus(Block,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])`
 
 Generates a stack of blocks (usually a cactus).
 
-##<a name="liquid"></a>Liquid
+## <a name="liquid"></a>Liquid
 *[Back to top](#top)*
 
 `Liquid(Block,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,BlockSource3.....])`
 
 Generates a liquid block at the side of a wall.
 
-##<a name="abovewaterres"></a>AboveWaterRes
+## <a name="abovewaterres"></a>AboveWaterRes
 *[Back to top](#top)*
 
 `AboveWaterRes(Block,Frequency,Rarity)`
 
 Not found in the example above. Generates a block on the water, like the lily pads in the swamp biomes.
 
-##<a name="vines"></a>Vines
+## <a name="vines"></a>Vines
 *[Back to top](#top)*
 
 `Vines(Frequency,Rarity,MinAltitude,MaxAltitude)`
 
 This generates vines against hills, trees and inside caves. Most vines on the Jungle trees are generated by the tree itself.
 
-##<a name="vein"></a>Vein
+## <a name="vein"></a>Vein
 *[Back to top](#top)*
 
 `Vein(Block[:BlockData],MinRadius,MaxRadius,Rarity,OreSize,OreFrequency,OreRarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,..])`
@@ -246,7 +246,7 @@ Rarity is the percentage of the chunks holding a vein center. It supports decima
 
 Block[.Data], OreSize, OreFrequency, OreRarity, MinAltitude, MaxAltitude and BlockSource work the same as for Ore.
 
-##<span id="well">Well</span>
+## <span id="well">Well</span>
 *[Back to top](#top)*
 
 `Well(SandStoneBlock[:Data],SlabBlock[:Data],WaterBlock[:Data],Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2[,...]])`
@@ -255,14 +255,14 @@ Generates a well. Used to generate the desert wells in the default settings. You
 
 On each place attempt the resource picks a random x, y and z position and scans down until it finds a block. If the block type is one of the `SourceBlocks` the well will be placed. This means that wells can generate underground.
 
-##<span id="boulder">Boulder</span>
+## <span id="boulder">Boulder</span>
 *[Back to top](#top)*
 
 `Boulder(BlockName,Frequency,Rarity,MinAltitude,MaxAltitude,BlockSource[,BlockSource2,..])`
 
 Generates boulders, like ones made of mossy cobblestone in Mega Tiaga biomes.
 
-##<span id="icespike">IceSpike</span>
+## <span id="icespike">IceSpike</span>
 *[Back to top](#top)*
 
 `IceSpike(BlockName,IceSpikeType,Frequency,Rarity,MinAltitude,MaxAltitude,Blocksource[,BlockSource2,...])`
