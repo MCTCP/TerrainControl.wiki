@@ -1,6 +1,6 @@
 BO3 objects (also called custom biome objects (BOBs) version 3) are the successor of the [[BO2 objects]]. They are objects consisting of blocks that can spawn in your biomes. They can represent trees, ores, dungeons and many more things. Using the branch system, other BO3s can be attached to them, forming large structures. BO3s can also have NBT data attached to them to fill chests, furnaces, dispensers and other [Tile Entities](http://minecraft.gamepedia.com/Tile_entity). However, the main .bo3 files are plaintext. Notepad is able to open them.
 
-##<a name="getting-bo3s"></a>Getting BO3s
+## <a name="getting-bo3s"></a>Getting BO3s
 There are a few tools available to create BO3s:
 
 * [BO3-Tweaks](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/49145-bo3-tweaks/) by Elzaar and [LanToaster](/LanToaster). Command-line application to tweak BO3s.
@@ -9,7 +9,7 @@ There are a few tools available to create BO3s:
 
 Two simple example BO3s can be found [here](https://dl.dropbox.com/u/23288978/terraincontrol/BO3Test.zip).
 
-##<a name="placing-bo3s"></a>Placing the BO3s in your world
+## <a name="placing-bo3s"></a>Placing the BO3s in your world
 Placing the BO3 in your world consists of two steps. First you place the object file in one of the BOB folders and then you add it to one of the [[BiomeConfigs]].
 
 There are two different BOB folders. One folder is the global folder; all your Terrain Control worlds can use the BO3. On Bukkit it's path is `plugins/TerrainControl/GlobalObjects` and on Forge it is  `mods/TerrainControl/GlobalObjects`. The other folder is the local folder; only one world can use it. The path is `plugins/TerrainControl/worlds/*worldname*/WorldObjects` for Bukkit and `mods/TerrainControl/worlds/*worldname*/WorldObjects` for Forge. If you plan to use the BO3 in multiple worlds, you can better place it in the global folder.
@@ -22,10 +22,10 @@ After all the objects are placed in one of the folders you can add them to your 
 * Structures (BO3s which spawn other BO3s, forming structures) should use [[CustomStructure|Resources queue#wiki-customstructure]].
 * Everything else should use [[CustomObject|Resources queue#wiki-customobject]]. If you are not sure which resource you should use, you'll most likely need this one.
 
-###<span id="growing-from-saplings">Growing BO3s from saplings</span>
+### <span id="growing-from-saplings">Growing BO3s from saplings</span>
 One cool feature is that custom trees can be grown from saplings. You'll need to use the `Sapling` "resource" for this. `Sapling` is not a real resource, as it isn't used by the world generator. To make this more clear, it has its own section in the BiomeConfigs, instead of being in the resources queue. Just like `Tree`, it only accepts vanilla trees or objects which have `Tree` set to true. See [[here|BiomeConfigs#wiki-sapling-settings]] for more information about its syntax.
 
-###<a name="keywords"></a>Keywords
+### <a name="keywords"></a>Keywords
 There are several keywords available which can be used as a special object name in all the resources except `CustomStructure`:
 
 `UseWorld`, `UseWorldAll`, `UseBiome` and `UseBiomeAll`
@@ -157,7 +157,7 @@ There are several keywords available which can be used as a special object name 
 
 > Require a certain light level on a certain position. Light values are inclusive, so `LightCheck(0,0,0,5,7)` requires a light level of 5, 6 or 7 at the BO3 origin.
 
-###<a name="branches"></a>Branches
+### <a name="branches"></a>Branches
 When using the CustomStructure resource these objects ,called branches, will be attached to the current object. Those branches are also able to have branches. While individual objects cannot be larger than a chunk (16x256x16) structures can be much larger, up to 10x10 chunks.
 
 The y-coordinate won't do anything if the `SpawnHeight` of the object that started the structure is set to `highestBlock` or `highestSolidBlock`. Instead, all branches will spawn on the highest (solid) block.
@@ -199,7 +199,7 @@ There are two types of branching, `Branch(...)` and `WeightedBranch(...)`
 
 > This result in Branch1 having a 1.5 in 5 chance to spawn, Branch2 will have a 3.25 in 5 chance to spawn, and there is a 0.25 in 5 chance that nothing will spawn.
 
-##<span id="nbt">NBT</span>
+## <span id="nbt">NBT</span>
 Although BO3 files are plaintext files, attached Tile Entities need to be placed in NBT attachment files. Here are some editors:
 
 * [NBTExplorer](http://www.minecraftforum.net/topic/840677-nbtexplorer/) - stand-alone NBT editor.
