@@ -22,7 +22,7 @@ After all the objects are placed in one of the folders you can add them to your 
 * Structures (BO3s which spawn other BO3s, forming structures) should use [[CustomStructure|Resources queue#wiki-customstructure]].
 * Everything else should use [[CustomObject|Resources queue#wiki-customobject]]. If you are not sure which resource you should use, you'll most likely need this one.
 
-### <span id="growing-from-saplings">Growing BO3s from saplings</span>
+### <a name="growing-from-saplings"></a>Growing BO3s from saplings
 One cool feature is that custom trees can be grown from saplings. You'll need to use the `Sapling` "resource" for this. `Sapling` is not a real resource, as it isn't used by the world generator. To make this more clear, it has its own section in the BiomeConfigs, instead of being in the resources queue. Just like `Tree`, it only accepts vanilla trees or objects which have `Tree` set to true. See [[here|BiomeConfigs#wiki-sapling-settings]] for more information about its syntax.
 
 ### <a name="keywords"></a>Keywords
@@ -127,30 +127,38 @@ There are several keywords available which can be used as a special object name 
 
 > An ore should spawn in stone, so we set `SourceBlock` to 1, the id of stone. The ore shouldn't stick out of the stone, so we set `OutsideSourceBlock` to `dontPlace`. We don't mind only a small part of our ore spawning, so we set `MaxPercentageOutsideSourceBlock` to 90.
 
-### Blocks
+### Blocks and entities
 
 > All the blocks used in the BO3 are listed here. Blocks can have NBT files attached to them to provide extra data, like the contents of the chest or the instructions for a mob spawner. See [here](#nbt) for information on how to create the NBT files.
 
 > There are two block functions:
-> * `Block(x,y,z,id[:data][,nbtfile.nbt])`
-> * `RandomBlock(x,y,z,id[:data][,nbtfile.nbt],chance[,id[:data][,nbtfile.nbt],chance[,...]])`
+> * `Block(x,y,z,blockId[,NBT data])`
+> * `RandomBlock(x,y,z,blockId[,NBT data],chance[,blockId[,NBT data],chance[,...]])`
 
-> Example: `RandomBlock(0,0,0,CHEST,chest.nbt,50,CHEST,anotherchest.nbt,100)` will spawn a chest at the BO3 origin, and give it a 50% chance to have the contents of chest.nbt, or, if that fails, a 100% percent chance to have the contents of anotherchest.nbt.
+> `blockId` is the id of the block, for example `minecraft:stone`. `NBT data` can be the file name of an NBT file, or inline NBT, or a custom name for the block.
 
-> You can use relative paths in your BO3. So `chests/chest.nbt` will search for chest.nbt inside the chests folder, which should be placed next to the BO3. Absolute paths like `C:/Users/Bob/Minecraft/file.nbt` are not accepted, but it is possible to use `../` to move up one or more folders. Windows is case-insensitive (`Chest.nbt` and `chest.nbt` are the same) and also allows you to use both slashes (`\` and `/`), other operating systems are case-sensitive and only allow only the forward slash (`/`).
+> So `Block(0,0,0,minecraft:stone)` spawns a stone block at the BO3 origin.
+
+> Complex example: `RandomBlock(0,0,0,minecraft:chest,chest.nbt,50,minecraft:chest,anotherchest.nbt,100)` will spawn a chest at the BO3 origin, and give it a 50% chance to have the contents of chest.nbt, or, if that fails, a 100% percent chance to have the contents of anotherchest.nbt.
+
+> Besides blocks, you can also place entities.
+
+`Entity(x,y,z,entityId,groupSize[,NBT data])`
+
+> `entityId` is something like `minecraft:cow`. [See the Minecraft Wiki for a list of all entity ids](https://minecraft.gamepedia.com/Java_Edition_data_values/Entity_IDs)).
 
 ### BO3 checks
 
 > You can add as many checks to the BO3 as you want. If any of these checks fails, the BO3 will fail to spawn. Everything is checked before the BO3 spawns.
 
-<span id="blockcheck">`BlockCheck(x,y,z,id[.data][,id[.data][,...]])`</span>
+<a name="blockcheck"></a>`BlockCheck(x,y,z,blockId[,otherBlockId[,...]])`
 
 > Require a block to be on this location before the BO3 spawns there. Examples:
 
-> `BlockCheck(0,-1,0,GRASS,DIRT)` - require grass or dirt one block below the origin of the BO3.
+> `BlockCheck(0,-1,0,minecraft:grass,minecrat:dirt)` - require grass or dirt one block below the origin of the BO3.
 
->     BlockCheck(0,-1,0,GRASS)
->     BlockCheck(0,-2,0,DIRT)
+>     BlockCheck(0,-1,0,minecraft:grass)
+>     BlockCheck(0,-2,0,minecraft:dirt)
 > Require grass one block below the origin of the BO3, *and* dirt one block below that.
 
 `LightCheck(x,y,z,minLight,maxLight)`
@@ -200,14 +208,20 @@ There are two types of branching, `Branch(...)` and `WeightedBranch(...)`
 > This result in Branch1 having a 1.5 in 5 chance to spawn, Branch2 will have a 3.25 in 5 chance to spawn, and there is a 0.25 in 5 chance that nothing will spawn.
 
 ## <span id="nbt">NBT</span>
-Although BO3 files are plaintext files, attached Tile Entities need to be placed in NBT attachment files. Here are some editors:
+`Block(..)`, `RandomBlock(..)` and `Entity(..)` all take NBT data. There are multiple ways to define this data.
 
-* [NBTExplorer](http://www.minecraftforum.net/topic/840677-nbtexplorer/) - stand-alone NBT editor.
-* [PowerNBT](http://dev.bukkit.org/bukkit-plugins/powernbt/) - CraftBukkit plugin that provides a command based in-game NBT editor. Can export the Tile Entity you are looking at as a NBT file that is compatible with Terrain Control.
-* [In-Game NBTEdit](http://www.minecraftforum.net/topic/1558668-in-game-nbtedit/) - Forge mod that provides an in-game user interface for editing NBT files.
+If you provide some arbitrary text as NBT, like `Bobbie`, then that will become the custom name of the block/entity. Technically, `Bobbie` is translated to the structure `{CustomName:Bobbie,CustomNameVisible:1b}`.
 
-The NBT attachement file should contain [a properly structured](http://www.minecraftwiki.net/wiki/Chunk_format#Tile_Entity_Format) Tile Entity. Location data is ignored, so don't worry if your NBT editor adds it. The data can be placed directly in the root of the file, or wrapped in a compound tag.
+If you provide some text starting with a `{`, then it will be parsed in the same way as [NBT in Minecraft commands](https://minecraft.gamepedia.com/Tutorials/Command_NBT_tags), so like in /give, /summon, etc.
+
+And finally, if you provide a filename, like `extradata.nbt`, the file will be opened and the NBT inside will be read. You can navigate to another folder: `mydata/extradata.nbt` looks inside the `mydata` folder in the `GlobalObjects` or `WorldObjects` folder (even if the BO3 itself is placed in a subfolder of `GlobalObjects` or `WorldObjects`). You cannot use absolute paths; `C:\Users\Bob\somedata.nbt` is forbidden. However, you can use the `../`-[notation to go up folders](https://www.w3schools.com/html/html_filepaths.asp).
+
+You can either use binary NBT files (file name needs to end with `.nbt` or `.dat`) or textual NBT files (`.txt`). The binary files follow the same format as for example the player data files in your world. Those files can only be opened by specialized programs such as [NBTExplorer](http://www.minecraftforum.net/topic/840677-nbtexplorer/). The textual files follow the same format as the Minecraft commands, and can be edited by any text editor.
+ 
+The NBT attachment file should contain [a properly structured](http://www.minecraftwiki.net/wiki/Chunk_format#Tile_Entity_Format) Tile Entity. The "id", "x", "y" and "z" tags are ignored; TerrainControl overwrites them.
+
+The advantage of using a binary file over a text file is that once you have an NBT editor installed, you can get a nice overview of the contents of your file. Text files can get quite messy if they become big. An advantage of text files is that they do not require specialized software to open and edit them; any text editor will do.
 
 ![chest.nbt > Compound tag Data > some other tags. with (String) id set to Chest](http://i.imgur.com/1T31X.png)
 
-*Screenshot of a properly formatted chest. Here the data is wrapped in a compound tag called `Data`. It is also allowed to place the data directly in the root of the file.*
+*Screenshot of a properly formatted chest. Here the data is wrapped in a compound tag called `Data`. This is allowed for binary files, since Minecraft previously didn't allow multiple tags in the root of the file. Nowadays, this hack is no longer needed, and you can directly place the tags in the root of the file. For backwards compatibility, binary files structured like this can still be read.*
