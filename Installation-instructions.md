@@ -4,14 +4,14 @@ Terrain Control currently supports Spigot and Forge (even singleplayer). You can
 * [Instructions for Spigot servers](#multiplayer) (and CraftBukkit, Paper, etc.)
 * [Instructions for Forge servers](#forge-multiplayer)
 
-##<a name="singleplayer"></a>Forge (singleplayer)
+## <a name="singleplayer"></a>Forge (singleplayer)
 1. Make sure you have installed Forge.
 2. Download TerrainControl from [[this page|Version history]]. Make sure that the Minecraft version for the download matches your Minecraft version.
 3. Put the file in the `mods` folder inside the `.minecraft` folder.
 4. You can now create a new world with the world type `TerrainControl`. The mod only affects worlds created with this world type. If you don't customize the settings found in `.minecraft/mods/TerrainControl/worlds/YOUR_WORLD_NAME/`, the world will look like a default Minecraft world.
 5. Every time you change the settings, you must delete the `.minecraft/saves/YOUR_WORLD_NAME/region` folder to generate the world again. Changed settings won't magically affect already generated chunks! [[This tutorial|Beginners tutorial]] will teach you the first steps of customizing your world.
 
-##<a name="multiplayer"></a>Spigot (and Paper, CraftBukkit, Cauldron, etc.)
+## <a name="multiplayer"></a>Spigot (and Paper, CraftBukkit, Cauldron, etc.)
 1. Download TerrainControl from [[this page|Version history]]. Make sure that the Minecraft version for the download matches your Minecraft version.
 2. Simply put the jar file in the plugins folder to install, just like every other Bukkit plugin.
 3. After you have installed it, the plugin won't do anything yet. You must first activate it for your world. If you don't have a multiworld management plugin like Multiverse, add the following to your bukkit.yml to enable TerrainControl for that world (use spaces, not tabs!):
@@ -32,7 +32,7 @@ Terrain Control currently supports Spigot and Forge (even singleplayer). You can
 
 4. TerrainControl should now be activated for your world. If you don't customize the settings found in `plugins/TerrainControl/worlds/YOUR_WORLD_NAME/`, the world will look like a default Minecraft world. Each time you change the settings, you must delete the `YOUR_WORLD_NAME/region` folder to generate the world again. Changed settings won't magically affect already generated chunks! [[This tutorial|Beginners tutorial]] will teach you the first steps of customizing your world.
 
-##<a name="forge-multiplayer"></a>Forge servers
+## <a name="forge-multiplayer"></a>Forge servers
 1. Make sure that Forge is installed on the server.
 2. Download TerrainControl from [[this page|Version history]]. Make sure that the Minecraft version for the download matches your Minecraft version.
 3. Put TerrainControl in the mods folder.
