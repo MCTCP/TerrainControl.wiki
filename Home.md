@@ -51,13 +51,8 @@ To learn more, check out [[<b>all of Terrain Control's features</b>|Features]]!
 * [[Compatibility with WorldPainter|WorldPainter]]
 
 ## External tutorials
-* [TerrainControl tutorials](http://www.craftrealms.org/terrain-control-tutorials/) *by NLBlackEagle*
-* [General tutorial](http://kartwork.de/annocraft2165/html/tutorial.html) *by mysource*
-* [Effect of the seed on a map and working with higher (y&gt;128) worlds](http://kartwork.de/tutorial/) *by mysource*
-* [Achieve certain world styles](http://kartwork.de/tutorial/html/world_styles.html) *by mysource*
-* [Create a map by image](http://kartwork.de/tutorial/html/map_by_image.html) *by mysource*
-* [World merging](http://kartwork.de/tutorial/html/world_merging.html) *by mysource*
+* [TerrainControl tutorials](https://www.dregora.com/terrain-control-tutorials/) *by NLBlackEagle*
 * [Mountain biomes](http://www.craftrealms.org/mountain-biomes/) *by NLBlackEagle*
-* [How Terrain Control's biome generator works](http://dev.bukkit.org/server-mods/terrain-control/forum/29087-some-explanation) *by Khoorn*
-* [Cave variables explained](http://dev.bukkit.org/server-mods/terrain-control/forum/38018-cave-variables-explained/) *by thedeadlytao*
-* [GenerationDepth and LandSize/Rarity Explained](http://dev.bukkit.org/server-mods/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/) *by thedeadlytao*
+* [How Terrain Control's biome generator works](http://web.archive.org/web/20140911025659/http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/29087-some-explanation/) *by Khoorn*
+* [Cave variables explained](http://web.archive.org/web/20140909152141/http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/38018-cave-variables-explained/) *by thedeadlytao*
+* [GenerationDepth and LandSize/Rarity Explained](http://web.archive.org/web/20140909152140/http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/35885-generation-depth-and-land-size-rarity-explained/) *by thedeadlytao*
