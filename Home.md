@@ -49,6 +49,7 @@ To learn more, check out [[<b>all of Terrain Control's features</b>|Features]]!
 * [[Commands and Permissions]]
 * [[Compatibility with other mods|Mod compatibility]]
 * [[Compatibility with WorldPainter|WorldPainter]]
+* [[User-created content]]
 
 ## External tutorials
 * [TerrainControl tutorials](https://www.dregora.com/terrain-control-tutorials/) *by NLBlackEagle*
