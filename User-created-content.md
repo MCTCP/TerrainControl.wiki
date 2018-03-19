@@ -47,9 +47,9 @@ ___
 
 ⏺ Example: **/exportbo3 name --includeair** to export a worldedit selection and include the air of the selection.
 ___
-@Lantoaster's [Bo3_BulkEdit](http://forum.mctcp.com/t/bo3-bulkedit-a-tool-to-modify-all-your-bo3-files/1058) BO3_BuldEdit is a Python tool to edit and tweak all and/or many BO3 files at once.
+@Lantoaster's [[Bo3_BulkEdit]] BO3_BuldEdit is a Python tool to edit and tweak all and/or many BO3 files at once.
 ___
-[Ignirion's Bo3EntityTool](http://forum.mctcp.com/t/export-entities-with-bo3entitytool/1447) This tool can export entities and works the same as Bo3Tools.
+[Ignirion's Bo3EntityTool](https://www.spigotmc.org/resources/bo3entitytools.34484/) This tool can export entities and works the same as Bo3Tools.
 
 ⏺ Example: **/exportbo3entities name --includeair** to export an a worldedit selection + entities within and include the air of the selection.
 ___
