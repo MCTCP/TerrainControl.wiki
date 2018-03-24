@@ -3,8 +3,9 @@ BO3 objects (also called custom biome objects (BOBs) version 3) are the successo
 ## <a name="getting-bo3s"></a>Getting BO3s
 There are a few tools available to create BO3s:
 
-* [BO3-Tweaks](http://dev.bukkit.org/bukkit-plugins/terrain-control/forum/49145-bo3-tweaks/) by Elzaar and [LanToaster](/LanToaster). Command-line application to tweak BO3s.
 * [BO3Tools](http://dev.bukkit.org/bukkit-plugins/bo3tools/) by [Rutger Kok](/rutgerkok). Bukkit plugin to create BO3s from a WorldEdit selection.
+* [Bo3_BulkEdit](http://openterraingen.wikia.com/wiki/Bo3_BulkEdit) by [LanToaster](/LanToaster). BO3_BuldEdit is a Python tool to edit and tweak all and/or many BO3 files at once.
+* [Ignirion's Bo3EntityTool](https://www.spigotmc.org/resources/bo3entitytools.34484/) This tool can export entities and works the same as BO3Tools.
 * (Terrain Control itself will clean up the BO3 file if the `SettingsMode` isn't `WriteDisable`. It will add missing settings, reset the comments and remove everything it doesn't understand.)
 
 Two simple example BO3s can be found [here](https://dl.dropbox.com/u/23288978/terraincontrol/BO3Test.zip).
