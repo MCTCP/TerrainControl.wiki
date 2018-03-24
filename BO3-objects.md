@@ -8,7 +8,7 @@ There are a few tools available to create BO3s:
 * [Ignirion's Bo3EntityTool](https://www.spigotmc.org/resources/bo3entitytools.34484/) This tool can export entities and works the same as BO3Tools.
 * (Terrain Control itself will clean up the BO3 file if the `SettingsMode` isn't `WriteDisable`. It will add missing settings, reset the comments and remove everything it doesn't understand.)
 
-Two simple example BO3s can be found [here](https://dl.dropbox.com/u/23288978/terraincontrol/BO3Test.zip).
+Premade BO3s can be found on the [[User created content]]-page. Two simple example BO3s can be found [here](https://dl.dropboxusercontent.com/s/6via6dlapbkns36/BO3Test.zip?dl=0).
 
 ## <a name="placing-bo3s"></a>Placing the BO3s in your world
 Placing the BO3 in your world consists of two steps. First you place the object file in one of the BOB folders and then you add it to one of the [[BiomeConfigs]].
